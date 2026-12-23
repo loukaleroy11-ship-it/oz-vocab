@@ -4,6 +4,8 @@ export type FormState = {
   status: "idle" | "success" | "error";
   message?: string;
   fieldErrors?: Record<string, string>;
+  /** Page à proposer avec le message, par exemple une fiche qui existe déjà. */
+  link?: { href: string; label: string };
 };
 
 export const idleState: FormState = { status: "idle" };

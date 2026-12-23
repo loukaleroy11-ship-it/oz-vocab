@@ -159,7 +159,7 @@ it("empêche un membre de gérer le contenu ou de lire les brouillons", () =>
     const alice = await db.createUser();
     await createDraftWord(db);
     await db.as(alice, async () => {
-      expect(await db.query("select id from vocabulary_words")).toEqual([]);
+      expect(await db.query("select id from vocabulary_words where status <> 'published'")).toEqual([]);
       expect(await db.errorOf("insert into vocabulary_words (lemma, word_class) values ('hack', 'noun')")).toBe(FORBIDDEN);
       expect(await db.errorOf("select answer_key from placement_test_questions")).toBe(FORBIDDEN);
       expect(await db.errorOf("select prompt from placement_test_questions")).toBeNull();
@@ -176,7 +176,7 @@ it("laisse un éditeur gérer le catalogue, sans voir les mots personnels", () =
     const visible = await db.as(editor, () => db.query<{ id: string }>("select id from vocabulary_words"));
     expect(visible.map((word) => word.id)).toContain(shared);
     expect(visible.map((word) => word.id)).not.toContain(personal);
-    const own = await db.as(alice, () => db.query("select id from vocabulary_words"));
+    const own = await db.as(alice, () => db.query("select id from vocabulary_words where status <> 'published'"));
     expect(own).toEqual([{ id: personal }]);
   }));
 

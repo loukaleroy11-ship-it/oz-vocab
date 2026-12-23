@@ -2,7 +2,7 @@ import { expect, test } from "@playwright/test";
 import { expectNoOverflow, newEmail, onboard, signUp } from "./helpers";
 
 test("les pages privées exigent une connexion", async ({ page, request }) => {
-  for (const path of ["/dashboard", "/vocabulary", "/onboarding", "/reset-password"]) {
+  for (const path of ["/dashboard", "/vocabulary", "/placement", "/onboarding", "/reset-password"]) {
     await page.goto(path);
     await expect(page).toHaveURL(/\/login/);
   }

@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import Link from "next/link";
+import { buttonClass } from "@/components/ui/button";
 import { Panel } from "@/components/ui/panel";
 import { formatDuration, goalProgress, lastSevenDays, overallLevel } from "@/modules/dashboard/domain";
 import { getDashboard } from "@/modules/dashboard/queries";
@@ -18,7 +20,8 @@ export default async function DashboardPage() {
   ]);
   const goals = goalProgress(targets, activity.find((entry) => entry.day === stats.today));
   const level = overallLevel(levels);
-  const isNew = stats.total_sessions === 0;
+  const isNew = stats.total_sessions === 0 && stats.words_learning + stats.words_acquired === 0;
+  const isTested = levels.vocabulary !== undefined;
 
   const words = [
     { label: "En cours", value: stats.words_learning },
@@ -39,7 +42,7 @@ export default async function DashboardPage() {
         </h1>
         <p className="mt-2 max-w-prose text-muted">
           {isNew
-            ? "Ton compte est prêt. Les premières leçons arrivent avec le module Vocabulaire : tout ce que tu feras s'affichera ici."
+            ? "Ton compte est prêt. Commence par le test de niveau ou par quelques mots : tout ce que tu feras s'affichera ici."
             : "Voici où tu en es."}
         </p>
       </header>
@@ -51,6 +54,12 @@ export default async function DashboardPage() {
         <div className="grid content-start gap-6">
           <Panel title="Mes mots">
             <Figures items={words} />
+            <Link
+              href="/vocabulary?liste=suivis"
+              className="mt-4 inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4 hover:text-primary-hover"
+            >
+              Voir ma liste
+            </Link>
           </Panel>
           <Panel title="Ma régularité">
             <Figures items={habits} />
@@ -66,6 +75,12 @@ export default async function DashboardPage() {
           className="lg:col-span-2"
         >
           <SkillScale levels={levels} />
+          <Link
+            href={isTested ? "/placement/result" : "/placement"}
+            className={buttonClass(isTested ? "secondary" : "primary", "mt-6")}
+          >
+            {isTested ? "Voir mon résultat" : "Passer le test de niveau"}
+          </Link>
         </Panel>
         <Panel title="Temps d'apprentissage" className="lg:col-span-2">
           <WeekChart days={lastSevenDays(stats.today, activity)} />

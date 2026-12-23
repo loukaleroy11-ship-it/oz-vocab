@@ -24,13 +24,35 @@ pour que leurs relations et leurs règles d'accès soient testées dès maintena
 - **`user_statistics` est une vue.** Les chiffres sont recalculés à partir des données enregistrées,
   donc ils ne peuvent pas être faux ou périmés.
 - **Une fiche incomplète ne peut pas être publiée.** Un contrôle exige niveau, rang, fréquence
-  sourcée, prononciation, sens, exemple et associations.
+  sourcée, prononciation, sens, explications, exemple et associations. Seule exception : la fréquence
+  des expressions et des phrasal verbs, qu'aucune source libre ne mesure.
+- **Le contenu vient de `content/`.** `npm run content:build` produit `supabase/seed.sql`. Le relancer met
+  à jour les fiches sans toucher à la progression. Tant qu'il n'y a pas d'interface
+  d'administration, ces fichiers font référence : une correction faite dans la base serait écrasée.
 - **Une fréquence a toujours une source** (`vocabulary_frequencies.source_id`).
 - **Pas de doublon** pour un même mot et une même nature, tous niveaux confondus.
 - **Chaque modification de contenu archive l'ancienne version** dans `content_revisions`.
 - **Une réponse envoyée deux fois compte une fois**, grâce à `client_operation_id`.
 - **Une ligne ne peut pas pointer vers la donnée d'un autre utilisateur** : les clés étrangères
   incluent `user_id`.
+
+## Fonctions appelables par un utilisateur connecté
+
+| Fonction | Rôle |
+|---|---|
+| `start_word`, `stop_word` | Suivre un mot, ou le retirer (mis de côté s'il a déjà été révisé) |
+| `save_personal_word`, `delete_personal_word` | Gérer ses propres mots |
+| `start_placement_test`, `current_placement_question`, `answer_placement_question` | Passer le test de niveau |
+
+La vue `vocabulary_catalog` donne une ligne par mot visible, avec l'état d'apprentissage.
+
+## Test de niveau
+
+Il pose 7 questions de vocabulaire, 7 de grammaire et 5 de lecture, parmi 65. Il commence en A2 et
+change de difficulté d'un niveau à la fois. Le niveau retenu est le plus probable au vu des réponses,
+de A1 à C1. Sur 120 personnes simulées, qui se trompent parfois, il tombe juste deux fois sur trois
+et à un niveau près dans 99 % des cas. La difficulté des questions n'a pas encore été vérifiée avec de
+vrais élèves. La correction se fait dans la base : le navigateur ne reçoit jamais la bonne réponse.
 
 ## Droits
 

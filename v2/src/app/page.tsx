@@ -7,7 +7,7 @@ import { TextLink } from "@/modules/auth/auth-card";
 const PRINCIPLES = [
   {
     title: "Les mots qui servent d'abord",
-    text: "Le vocabulaire suit la fréquence réelle de l'anglais, du premier mot jusqu'au niveau avancé.",
+    text: "Le vocabulaire suit la fréquence réelle de l'anglais, des plus utiles aux plus rares.",
   },
   {
     title: "Revus juste avant l'oubli",
@@ -48,8 +48,8 @@ export default async function HomePage() {
           ))}
         </section>
         <p className="rounded-2xl bg-primary-soft p-5">
-          <strong>Oz Vocab est en construction.</strong> Tu peux déjà créer ton compte et fixer tes
-          objectifs. Le vocabulaire est la prochaine étape.
+          <strong>Oz Vocab est en construction.</strong> Tu peux déjà évaluer ton niveau à l&apos;écrit,
+          découvrir les premières fiches et ajouter tes propres mots. Les révisions sont la prochaine étape.
         </p>
       </main>
       <footer className="py-10">

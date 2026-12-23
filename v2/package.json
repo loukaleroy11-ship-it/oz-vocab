@@ -1,6 +1,6 @@
 {
   "name": "oz-vocab",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -10,7 +10,8 @@
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run --project unit",
     "test:db": "vitest run --project database",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "content:build": "node scripts/build-content.mjs"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

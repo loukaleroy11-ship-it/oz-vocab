@@ -10,6 +10,11 @@ max_rows = 1000
 [db]
 major_version = 17
 
+# Contenu pédagogique, généré par « npm run content:build ».
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
+
 [auth]
 site_url = "http://localhost:3000"
 additional_redirect_urls = ["http://localhost:3000/**"]

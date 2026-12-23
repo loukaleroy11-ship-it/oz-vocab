@@ -21,12 +21,16 @@ Aucun écart avec la stack demandée. Deux précisions :
 ```
 src/
   app/            Pages et routes. Assemblent les modules, sans logique métier.
-  modules/        Un dossier par domaine : auth, profile, goals, dashboard, navigation, roadmap.
+  modules/        Un dossier par domaine : auth, profile, goals, dashboard, navigation, roadmap,
+                  vocabulary, placement.
   components/ui/  Composants réutilisables, sans connaissance du métier.
   lib/            Outils communs : session, Supabase, configuration, sécurité.
   proxy.ts        Premier filtre de chaque requête.
+content/          Fiches de mots, questions du test et sources linguistiques.
+scripts/          Construction de supabase/seed.sql à partir de content/.
 supabase/
   migrations/     Schéma de la base, dans l'ordre.
+  seed.sql        Contenu pédagogique, généré.
   templates/      E-mails de confirmation et de mot de passe oublié.
 tests/            unit, database, e2e.
 ```
@@ -53,6 +57,12 @@ Autres protections :
 - **Redirections.** `safeNextPath` refuse toute adresse extérieure.
 - **Progression.** Les tables de révision, d'activité et de niveau sont en lecture seule depuis le
   navigateur. Seules des fonctions serveur les rempliront.
+
+## Prononciation
+
+L'écoute utilise les voix installées sur l'appareil : c'est gratuit et cela fonctionne sans
+connexion. Si l'accent demandé manque, la fiche dit lequel est lu à la place. Des enregistrements
+pourront les remplacer grâce à `vocabulary_pronunciations.audio_path`.
 
 ## Règles pour l'IA (phase 6)
 

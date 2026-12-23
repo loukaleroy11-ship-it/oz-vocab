@@ -43,6 +43,8 @@ export async function onboard(page: Page, name: string) {
   await page.getByText("Voyager", { exact: true }).click();
   await page.getByText("30 min", { exact: true }).click();
   await page.getByRole("button", { name: "Commencer" }).click();
+  await page.waitForURL("/placement");
+  await page.getByRole("link", { name: "Plus tard" }).click();
   await page.waitForURL("/dashboard");
 }
 

@@ -56,7 +56,7 @@ export async function completeOnboarding(_: FormState, formData: FormData): Prom
     .eq("id", user.id);
   if (profile.error) return saveFailed;
 
-  redirect("/dashboard");
+  redirect("/placement");
 }
 
 export async function updateProfile(_: FormState, formData: FormData): Promise<FormState> {

@@ -1,0 +1,184 @@
+# good | adjective
+fr: bon ; bien
+def: of a high quality, or nice
+exp: Qualifie ce qui est de qualité, agréable ou utile.
+use: Avant le nom, ou après « be ».
+gram: Comparatif : better. Superlatif : the best. L'adverbe est « well ».
+err: On dit « She speaks English well », pas « She speaks English good ».
+ex: This is a good restaurant. = C'est un bon restaurant.
+col: good at something = doué en quelque chose
+col: a good idea = une bonne idée
+ant: bad = mauvais
+
+# bad | adjective
+fr: mauvais
+def: not good, or not nice
+exp: Qualifie ce qui est de mauvaise qualité, désagréable ou grave.
+use: Avant le nom, ou après « be ».
+gram: Comparatif : worse. Superlatif : the worst.
+err: « Badder » n'est pas correct.
+ex: We had bad weather all week. = Nous avons eu du mauvais temps toute la semaine.
+col: bad news = une mauvaise nouvelle
+col: bad at something = mauvais en quelque chose
+ant: good = bon
+
+# big | adjective
+fr: grand ; gros
+def: large in size
+exp: Parle de la taille ou de l'importance.
+use: Avant le nom, ou après « be ». Moins formel que « large ».
+gram: Comparatif : bigger. Superlatif : the biggest.
+err: Pour la taille d'une personne, on emploie « tall ».
+ex: They have a big garden. = Ils ont un grand jardin.
+col: a big problem = un gros problème
+ant: small = petit
+
+# small | adjective
+fr: petit
+def: not large in size or amount
+exp: Parle de la taille ou de la quantité, de façon neutre.
+use: Avant le nom, ou après « be ».
+gram: Comparatif : smaller. Superlatif : the smallest.
+err: Pour la taille d'une personne, on emploie « short ».
+ex: I live in a small flat. = J'habite dans un petit appartement.
+col: a small town = une petite ville
+ant: big = grand
+
+# new | adjective
+fr: nouveau ; neuf
+def: made, bought or started a short time ago
+exp: Un seul mot pour « neuf » et « nouveau ».
+use: Avant le nom, ou après « be ».
+gram: Comparatif : newer. Superlatif : the newest.
+ex: I started a new job last week. = J'ai commencé un nouveau travail la semaine dernière.
+col: brand new = tout neuf
+ant: old = vieux, ancien
+
+# old | adjective
+fr: vieux ; âgé ; ancien
+def: having lived or existed for a long time
+exp: Parle de l'âge d'une personne ou d'une chose.
+use: Avant le nom, ou après une durée pour dire l'âge : ten years old.
+gram: Comparatif : older. Superlatif : the oldest.
+err: On dit « I am 30 years old », pas « I have 30 years ».
+ex: How old are you? = Quel âge as-tu ?
+col: an old friend = un ami de longue date
+ant: young = jeune
+ant: new = neuf
+
+# happy | adjective
+fr: heureux ; content
+def: feeling pleased and good
+exp: Exprime la joie ou la satisfaction.
+use: happy + about ou with + chose ; happy + to + verbe.
+gram: Comparatif : happier. Superlatif : the happiest.
+ex: I'm happy to see you. = Je suis content de te voir.
+col: Happy birthday! = Joyeux anniversaire !
+ant: sad = triste
+
+# tired | adjective
+fr: fatigué
+def: feeling that you need to rest or sleep
+exp: Décrit la fatigue physique ou mentale.
+use: Après « be », « feel » ou « look ».
+gram: « Tired of » signifie en avoir assez de.
+err: Ne confonds pas « tired » (fatigué) et « tiring » (fatigant).
+ex: I was tired after work. = J'étais fatigué après le travail.
+col: tired of something = lassé de quelque chose
+
+# easy | adjective
+fr: facile
+def: not difficult
+exp: Qui ne demande pas beaucoup d'effort.
+use: easy + to + verbe : easy to use.
+gram: Comparatif : easier. Superlatif : the easiest. Adverbe : easily.
+ex: This exercise is easy. = Cet exercice est facile.
+col: easy to use = facile à utiliser
+ant: difficult = difficile
+
+# difficult | adjective
+fr: difficile
+def: not easy to do or understand
+exp: Qui demande un effort. « Hard » a le même sens, en plus courant.
+use: difficult + to + verbe ; difficult + for + personne.
+gram: Comparatif : more difficult. Superlatif : the most difficult.
+ex: English spelling is difficult. = L'orthographe anglaise est difficile.
+col: a difficult decision = une décision difficile
+ant: easy = facile
+
+# important | adjective
+fr: important
+def: having a big effect or great value
+exp: Même sens qu'en français.
+use: important + to + verbe ; important + for + personne.
+gram: Comparatif : more important. Superlatif : the most important.
+err: Pour une grande quantité, on dit « large » : a large sum of money.
+ex: Sleep is important for your health. = Le sommeil est important pour la santé.
+col: an important meeting = une réunion importante
+
+# beautiful | adjective
+fr: beau ; belle ; magnifique
+def: very nice to look at or listen to
+exp: Exprime une admiration forte, pour un lieu, une personne ou une musique.
+use: Avant le nom, ou après « be ».
+gram: Comparatif : more beautiful. Superlatif : the most beautiful.
+err: Pour un homme, on dit plutôt « handsome ».
+ex: What a beautiful day! = Quelle belle journée !
+col: a beautiful view = une vue magnifique
+
+# hot | adjective
+fr: chaud ; très chaud
+def: having a high temperature
+exp: Plus fort que « warm », qui veut dire tiède ou agréablement chaud.
+use: Pour la météo : It's hot. Pour une sensation : I'm hot.
+gram: Comparatif : hotter. Superlatif : the hottest.
+err: « J'ai chaud » se dit « I'm hot », pas « I have hot ».
+ex: Be careful, the plate is hot. = Attention, l'assiette est chaude.
+col: a hot drink = une boisson chaude
+ant: cold = froid
+
+# cold | adjective
+fr: froid
+def: having a low temperature
+exp: Pour la météo, un objet ou une sensation.
+use: Pour la météo : It's cold. Pour une sensation : I'm cold.
+gram: Comparatif : colder. Superlatif : the coldest.
+err: « J'ai froid » se dit « I'm cold ». « I have a cold » veut dire « j'ai un rhume ».
+ex: It's cold outside. = Il fait froid dehors.
+col: a cold drink = une boisson fraîche
+ant: hot = chaud
+
+# free | adjective
+fr: libre
+def: not busy, or able to do what you want
+exp: Qui n'est pas occupé, ou qui n'est pas limité.
+use: Après « be » pour une disponibilité : Are you free tonight?
+gram: Comparatif : freer.
+ex: Are you free on Saturday? = Es-tu libre samedi ?
+col: free time = temps libre
+--
+fr: gratuit
+def: costing no money
+exp: Qui ne coûte rien.
+use: Avant le nom, ou après « be ».
+err: Un seul mot anglais pour « libre » et « gratuit » : le contexte fait la différence.
+ex: The museum is free on Sundays. = Le musée est gratuit le dimanche.
+col: free of charge = gratuitement
+
+# right | adjective
+fr: juste ; correct
+def: correct or true
+exp: Qui est exact ou qui convient.
+use: be right : avoir raison.
+err: « Tu as raison » se dit « You are right », pas « You have right ».
+ex: That's the right answer. = C'est la bonne réponse.
+col: be right = avoir raison
+ant: wrong = faux
+--
+fr: droit ; de droite
+def: on the side of the body away from the heart
+exp: Le côté opposé à la gauche.
+use: Avant le nom : my right hand.
+ex: She writes with her right hand. = Elle écrit de la main droite.
+col: on the right side = du côté droit
+ant: left = gauche

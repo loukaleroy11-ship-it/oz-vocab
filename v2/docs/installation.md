@@ -24,7 +24,8 @@ Les e-mails de test arrivent sur http://127.0.0.1:54324, jamais chez de vraies p
 ## Mise en ligne
 
 1. **Supabase.** Créer un projet, de préférence dans une région européenne.
-2. **Base.** `npx supabase link`, puis `npx supabase db push`.
+2. **Base.** `npx supabase link`, puis `npx supabase db push --include-seed`, qui charge aussi les fiches
+   et les questions. À relancer après chaque modification du contenu.
 3. **E-mails.** Dans Authentication > SMTP, renseigner un service d'envoi. L'envoi intégré à Supabase
    ne livre qu'aux membres de l'équipe et se limite à 2 e-mails par heure.
 4. **Modèles d'e-mail.** Dans Authentication > Email Templates, coller `supabase/templates/confirmation.html`

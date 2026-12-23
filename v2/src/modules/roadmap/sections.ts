@@ -1,15 +1,5 @@
 /** Sections dont le module n'est pas encore construit. À retirer au fil des phases. */
 export const UPCOMING_SECTIONS = {
-  vocabulary: {
-    title: "Vocabulaire",
-    phase: 3,
-    summary: "Les mots les plus utiles de l'anglais, classés par niveau et par fréquence réelle.",
-    features: [
-      "Une fiche complète par mot : sens, prononciation, exemples, pièges",
-      "Des filtres par niveau, fréquence et catégorie",
-      "L'ajout de tes propres mots",
-    ],
-  },
   review: {
     title: "Réviser",
     phase: 4,
