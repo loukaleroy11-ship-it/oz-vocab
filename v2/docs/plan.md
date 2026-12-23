@@ -8,7 +8,7 @@
 | 2 | Comptes, profil, tableau de bord, navigation, design | Faite |
 | 3 | Vocabulaire : fiches, fréquence, niveaux, écoute, mots personnels | Faite, avec un premier lot de 138 fiches |
 | 3 bis | Test de niveau adaptatif : vocabulaire, grammaire, lecture | Fait |
-| 4 | Révision espacée : sessions de 20 mots, algorithme adaptatif | À faire |
+| 4 | Révision espacée : sessions de 20 mots, algorithme adaptatif, bilan | Faite |
 | 5 | Grammaire et conjugaison | À faire |
 | 6 | Professeur IA, à l'écrit et à la voix, propositions pour les mots personnels | À faire |
 | 7 | Compréhension et expression, parties orale et rédaction du test de niveau | À faire |

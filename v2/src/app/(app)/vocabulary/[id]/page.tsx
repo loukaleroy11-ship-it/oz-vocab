@@ -5,6 +5,8 @@ import { BackLink } from "@/components/ui/back-link";
 import { buttonClass } from "@/components/ui/button";
 import { Panel } from "@/components/ui/panel";
 import { getAccount } from "@/modules/profile/queries";
+import { describeReviewDate } from "@/modules/review/domain";
+import { getNextReview } from "@/modules/review/queries";
 import { describeWord, frequencyBand, REGISTERS, type Accent } from "@/modules/vocabulary/domain";
 import { FollowButton } from "@/modules/vocabulary/follow-button";
 import { Pronunciation } from "@/modules/vocabulary/listen";
@@ -18,6 +20,8 @@ export async function generateMetadata({ params }: PageProps<"/vocabulary/[id]">
 export default async function WordPage({ params }: PageProps<"/vocabulary/[id]">) {
   const [word, account] = await Promise.all([getWord((await params).id), getAccount()]);
   const next = word.learning_rank === null ? null : await getNextWord(word.learning_rank);
+
+  const nextReview = word.isFollowed ? await getNextReview(word.id) : null;
 
   // L'accent préféré de l'utilisateur d'abord.
   const accents: Accent[] = ["en-GB", "en-US", "en-AU"];
@@ -60,6 +64,13 @@ export default async function WordPage({ params }: PageProps<"/vocabulary/[id]">
             </Link>
           )}
         </div>
+        {word.isFollowed && (
+          <p>
+            {nextReview
+              ? `Prochaine révision : ${describeReviewDate(nextReview, account.timezone)}.`
+              : "Ce mot sera au programme d'une prochaine session de révision."}
+          </p>
+        )}
         {word.vocabulary_senses.map((sense, index) => (
           <SenseSheet
             key={sense.id}

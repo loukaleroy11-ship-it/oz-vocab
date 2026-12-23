@@ -43,6 +43,7 @@ pour que leurs relations et leurs règles d'accès soient testées dès maintena
 | `start_word`, `stop_word` | Suivre un mot, ou le retirer (mis de côté s'il a déjà été révisé) |
 | `save_personal_word`, `delete_personal_word` | Gérer ses propres mots |
 | `start_placement_test`, `current_placement_question`, `answer_placement_question` | Passer le test de niveau |
+| `review_overview`, `start_review_session`, `current_review_session`, `submit_review` | Réviser |
 
 La vue `vocabulary_catalog` donne une ligne par mot visible, avec l'état d'apprentissage.
 
@@ -53,6 +54,23 @@ change de difficulté d'un niveau à la fois. Le niveau retenu est le plus proba
 de A1 à C1. Sur 120 personnes simulées, qui se trompent parfois, il tombe juste deux fois sur trois
 et à un niveau près dans 99 % des cas. La difficulté des questions n'a pas encore été vérifiée avec de
 vrais élèves. La correction se fait dans la base : le navigateur ne reçoit jamais la bonne réponse.
+
+## Révision espacée
+
+- **Parcours initial** : apprentissage le jour 1, puis révisions les jours 3, 7 et 21. « Difficile »
+  répète l'étape deux fois plus tôt, « parfaitement » en saute une sans éviter celle du jour 21, un
+  oubli ramène le mot le lendemain et recommence le parcours.
+- **Ensuite**, l'algorithme public FSRS-6 prend le relais, avec ses paramètres par défaut. Il
+  redemande un mot quand la probabilité de s'en souvenir descend à 90 %. Un test compare ses
+  résultats à ceux de la bibliothèque de référence `py-fsrs`.
+- **Acquis** : un mot l'est une fois le jour 21 réussi. Oublié, il redevient « en cours » jusqu'à ce
+  que son intervalle atteigne de nouveau 14 jours.
+- **Session** : 20 mots au plus. Les révisions dues passent d'abord, classées par retard, difficulté,
+  fréquence, niveau et solidité du souvenir. S'il reste de la place, jusqu'à 10 nouveaux mots
+  s'ajoutent : ceux que l'utilisateur a choisis, puis ceux de son niveau dans la limite de son
+  objectif du jour. Une session interrompue se reprend pendant 24 heures.
+- **Réglages** : table `private.review_settings`, modifiable sans toucher au code.
+- **Doublons** : chaque réponse porte un identifiant créé par l'appareil, qui ne compte qu'une fois.
 
 ## Droits
 

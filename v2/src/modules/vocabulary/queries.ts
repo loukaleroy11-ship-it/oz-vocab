@@ -47,7 +47,8 @@ export async function getCatalog(filters: CatalogFilters) {
       count: "exact",
     });
 
-  if (filters.list === "suivis") query = query.in("learning_status", ["learning", "acquired"]);
+  if (filters.list === "suivis") query = query.eq("learning_status", "learning");
+  if (filters.list === "acquis") query = query.eq("learning_status", "acquired");
   if (filters.list === "perso") query = query.eq("is_personal", true);
   if (filters.level) query = query.eq("cefr_level", filters.level);
   if (filters.frequency) query = query.eq("frequency_band", filters.frequency);

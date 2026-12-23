@@ -54,12 +54,17 @@ export default async function DashboardPage() {
         <div className="grid content-start gap-6">
           <Panel title="Mes mots">
             <Figures items={words} />
-            <Link
-              href="/vocabulary?liste=suivis"
-              className="mt-4 inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4 hover:text-primary-hover"
-            >
-              Voir ma liste
-            </Link>
+            <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2">
+              <Link href="/review" className={buttonClass(isNew ? "secondary" : "primary")}>
+                Réviser
+              </Link>
+              <Link
+                href="/vocabulary?liste=suivis"
+                className="inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4 hover:text-primary-hover"
+              >
+                Voir ma liste
+              </Link>
+            </div>
           </Panel>
           <Panel title="Ma régularité">
             <Figures items={habits} />

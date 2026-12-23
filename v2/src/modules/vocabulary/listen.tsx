@@ -6,7 +6,7 @@ import { buttonClass } from "@/components/ui/button";
 import { ACCENT_LABELS, type Accent } from "./domain";
 import { speak, useVoices } from "./speech";
 
-function useListen() {
+export function useListen() {
   useVoices();
   const [message, setMessage] = useState("");
   const listen = (text: string, accent: Accent) => {

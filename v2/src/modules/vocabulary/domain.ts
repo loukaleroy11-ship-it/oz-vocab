@@ -45,11 +45,12 @@ export const ACCENT_LABELS = {
 } as const;
 export type Accent = keyof typeof ACCENT_LABELS;
 
-/** Listes du catalogue : tout, mots suivis, mots ajoutés par l'utilisateur. */
+/** Listes du catalogue : tout, mots en cours, mots acquis, mots ajoutés par l'utilisateur. */
 export const WORD_LISTS = [
   { value: "tous", label: "Tous" },
-  { value: "suivis", label: "J'apprends" },
-  { value: "perso", label: "Mes ajouts" },
+  { value: "suivis", label: "En cours" },
+  { value: "acquis", label: "Acquis" },
+  { value: "perso", label: "Ajoutés" },
 ] as const;
 export type WordList = (typeof WORD_LISTS)[number]["value"];
 

@@ -22,7 +22,7 @@ Aucun écart avec la stack demandée. Deux précisions :
 src/
   app/            Pages et routes. Assemblent les modules, sans logique métier.
   modules/        Un dossier par domaine : auth, profile, goals, dashboard, navigation, roadmap,
-                  vocabulary, placement.
+                  vocabulary, placement, review.
   components/ui/  Composants réutilisables, sans connaissance du métier.
   lib/            Outils communs : session, Supabase, configuration, sécurité.
   proxy.ts        Premier filtre de chaque requête.

@@ -1,15 +1,5 @@
 /** Sections dont le module n'est pas encore construit. À retirer au fil des phases. */
 export const UPCOMING_SECTIONS = {
-  review: {
-    title: "Réviser",
-    phase: 4,
-    summary: "Des sessions de 20 mots, choisis selon ce que tu risques d'oublier.",
-    features: [
-      "Un premier parcours à 1, 3, 7 et 21 jours",
-      "Des intervalles qui s'adaptent ensuite à ta mémoire",
-      "Un bilan à la fin de chaque session",
-    ],
-  },
   grammar: {
     title: "Grammaire",
     phase: 5,

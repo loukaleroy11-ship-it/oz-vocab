@@ -1,0 +1,78 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { redirect } from "next/navigation";
+import { buttonClass } from "@/components/ui/button";
+import { PageHeader } from "@/components/ui/page-header";
+import { Panel } from "@/components/ui/panel";
+import { getAccount } from "@/modules/profile/queries";
+import { describeReviewDate, describeTime } from "@/modules/review/domain";
+import { getNextReview, getReviewOverview, getSummary } from "@/modules/review/queries";
+import { StartReviewButton } from "@/modules/review/start-button";
+
+export const metadata: Metadata = { title: "Bilan de la session" };
+
+export default async function ReviewSummaryPage({ params }: PageProps<"/review/[id]">) {
+  const [summary, overview, next, account] = await Promise.all([
+    getSummary((await params).id),
+    getReviewOverview(),
+    getNextReview(),
+    getAccount(),
+  ]);
+  if (!summary) redirect("/review");
+  const canContinue = overview.due + overview.new + overview.open_remaining > 0;
+  const figures = [
+    { label: summary.reviewed > 1 ? "Mots révisés" : "Mot révisé", value: summary.reviewed },
+    { label: "Bonnes réponses", value: `${summary.correct} sur ${summary.checked}` },
+    { label: "Difficiles", value: summary.hard.length },
+    { label: "À retravailler", value: summary.again.length },
+    { label: "Temps", value: describeTime(summary.seconds) },
+  ];
+  return (
+    <>
+      <PageHeader title="Session terminée" description="Tes réponses ont fixé la prochaine date de chaque mot." />
+      <div className="space-y-6">
+        <dl className="grid grid-cols-2 gap-x-4 gap-y-6 rounded-2xl border border-line bg-surface p-5 sm:grid-cols-3 sm:p-6 lg:grid-cols-5">
+          {figures.map(({ label, value }) => (
+            <div key={label} className="flex flex-col-reverse justify-end">
+              <dt className="text-base leading-snug text-muted">{label}</dt>
+              <dd className="font-display text-3xl font-bold tabular-nums">{value}</dd>
+            </div>
+          ))}
+        </dl>
+        {summary.again.length > 0 && <WordPanel title="À retravailler" words={summary.again} />}
+        {summary.hard.length > 0 && <WordPanel title="Difficiles" words={summary.hard} />}
+        <Panel title="Prochaine session">
+          <p className="mb-5">
+            {canContinue
+              ? "Il reste des mots à voir : tu peux continuer maintenant, ou revenir plus tard."
+              : next
+                ? `Reviens ${describeReviewDate(next, account.timezone)}.`
+                : "Choisis de nouveaux mots pour continuer."}
+          </p>
+          <div className="flex flex-wrap items-start gap-3">
+            {canContinue && <StartReviewButton label="Continuer" />}
+            <Link href="/dashboard" className={buttonClass("secondary", canContinue ? "min-h-14" : undefined)}>
+              Retour à l&apos;accueil
+            </Link>
+          </div>
+        </Panel>
+      </div>
+    </>
+  );
+}
+
+function WordPanel({ title, words }: { title: string; words: Array<{ id: string; lemma: string }> }) {
+  return (
+    <Panel title={title}>
+      <ul className="flex flex-wrap gap-2">
+        {words.map((word) => (
+          <li key={word.id}>
+            <Link href={`/vocabulary/${word.id}`} lang="en" className={buttonClass("secondary", "px-4")}>
+              {word.lemma}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </Panel>
+  );
+}

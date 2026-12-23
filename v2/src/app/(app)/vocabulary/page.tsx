@@ -44,7 +44,9 @@ function EmptyList({ filters }: { filters: Filters }) {
     ? "Aucun mot ne correspond à ces filtres."
     : filters.list === "perso"
       ? "Tu n'as pas encore ajouté de mot. Note ici ceux que tu croises."
-      : "Ta liste est vide. Ouvre une fiche et appuie sur « Apprendre ce mot ».";
+      : filters.list === "acquis"
+        ? "Aucun mot acquis pour l'instant. Un mot le devient après la révision du 21e jour."
+        : "Ta liste est vide. Ouvre une fiche et appuie sur « Apprendre ce mot ».";
   const action = isFiltered
     ? { href: catalogHref({ list: filters.list }), label: "Effacer les filtres" }
     : filters.list === "perso"
