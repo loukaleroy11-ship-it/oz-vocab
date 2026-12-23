@@ -44,6 +44,7 @@ pour que leurs relations et leurs règles d'accès soient testées dès maintena
 | `save_personal_word`, `delete_personal_word` | Gérer ses propres mots |
 | `start_placement_test`, `current_placement_question`, `answer_placement_question` | Passer le test de niveau |
 | `review_overview`, `start_review_session`, `current_review_session`, `submit_review` | Réviser |
+| `grammar_series`, `answer_grammar_exercise` | Faire les exercices de grammaire |
 
 La vue `vocabulary_catalog` donne une ligne par mot visible, avec l'état d'apprentissage.
 
@@ -71,6 +72,15 @@ vrais élèves. La correction se fait dans la base : le navigateur ne reçoit ja
   objectif du jour. Une session interrompue se reprend pendant 24 heures.
 - **Réglages** : table `private.review_settings`, modifiable sans toucher au code.
 - **Doublons** : chaque réponse porte un identifiant créé par l'appareil, qui ne compte qu'une fois.
+
+## Grammaire
+
+- Une série compte 10 exercices au plus : ceux qui ne sont pas encore réussis d'abord, du plus facile
+  au plus difficile.
+- La base corrige. Le navigateur ne reçoit la solution qu'après la réponse. Les majuscules, la
+  ponctuation et le choix entre forme contractée et forme complète ne comptent pas.
+- La vue `grammar_progress` donne les résultats par leçon. Un exercice est réussi si sa dernière réponse
+  est juste ; une leçon est acquise à 80 %.
 
 ## Droits
 

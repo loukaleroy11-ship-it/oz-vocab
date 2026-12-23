@@ -47,3 +47,30 @@ export function readSection(section, where, { required = [], optional = [], repe
   for (const key of required) if (!result[key]) throw new Error(`${where} : « ${key} » manque`);
   return result;
 }
+
+const CONTRACTIONS = [
+  [/\bcannot\b/gi, "can't"],
+  [/\bwill not\b/gi, "won't"],
+  [/\b(do|does|did|is|are|was|were|have|has|had|would|should|could|must) not\b/gi, "$1n't"],
+  [/\b(I) am\b/gi, "$1'm"],
+  [/\b(you|we|they) are\b/gi, "$1're"],
+  [/\b(I|you|we|they) have\b/gi, "$1've"],
+  [/\b(I|you|he|she|it|we|they) will\b/gi, "$1'll"],
+  [/\bcan't\b/gi, "cannot"],
+  [/\bwon't\b/gi, "will not"],
+  [/\b(do|does|did|is|are|was|were|have|has|had|would|should|could|must)n't\b/gi, "$1 not"],
+  [/\b(I)'m\b/gi, "$1 am"],
+  [/\b(you|we|they)'re\b/gi, "$1 are"],
+  [/\b(I|you|we|they)'ve\b/gi, "$1 have"],
+  [/\b(I|you|he|she|it|we|they)'ll\b/gi, "$1 will"],
+];
+
+/**
+ * Accepte la forme contractée et la forme complète d'une même réponse.
+ * @param {string[]} answers
+ */
+export function withContractions(answers) {
+  const all = new Set(answers);
+  for (const answer of all) for (const [from, to] of CONTRACTIONS) all.add(answer.replace(/** @type {RegExp} */ (from), /** @type {string} */ (to)));
+  return [...all];
+}

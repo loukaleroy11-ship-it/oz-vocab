@@ -1,0 +1,359 @@
+# present-simple | tense | A1 | Le présent simple | Present simple
+fr: On l'emploie pour une habitude, une vérité générale ou un état. Le verbe reste à sa forme de base, sauf avec he, she et it, où il prend un -s.
+en: Use it for habits, facts and things that are always true.
+aff: I / you / we / they + verbe = They live in Perth.
+aff: he / she / it + verbe + s = She works in a café.
+neg: sujet + don't / doesn't + verbe = He doesn't eat meat.
+int: Do / Does + sujet + verbe ? = Do you speak French?
+use: Une habitude = I get up at seven every day.
+use: Une vérité générale = Water boils at 100 degrees.
+use: Un goût, une opinion ou un état = She likes this song.
+time: always ; usually ; often ; sometimes ; never ; every day ; on Mondays
+ex: My brother plays football on Sundays. = Mon frère joue au football le dimanche.
+ex: We don't work at the weekend. = On ne travaille pas le week-end.
+ex: Does this bus go to the beach? = Est-ce que ce bus va à la plage ?
+err: She work here. = She works here. = Avec he, she et it, le verbe prend un -s.
+err: He doesn't likes tea. = He doesn't like tea. = Le -s est déjà dans doesn't.
+--
+d: 1
+ask: Complète la phrase.
+q: My sister ___ in a hospital.
+a: works
+a: work
+a: working
+why: My sister, c'est she : le verbe prend un -s.
+--
+d: 1
+ask: Complète la phrase.
+q: I ___ like coffee.
+a: don't
+a: doesn't
+a: am not
+why: Avec I, la négation se fait avec don't.
+--
+d: 1
+ask: Complète la phrase.
+q: ___ you live near here?
+a: Do
+a: Are
+a: Does
+why: Une question au présent simple commence par Do avec you.
+--
+d: 2
+ask: Mets le verbe à la bonne forme.
+q: He ___ (watch) TV every evening.
+ok: watches
+why: Après -ch, -sh, -s, -x et -o, on ajoute -es.
+--
+d: 2
+ask: Mets le verbe à la forme négative.
+q: She ___ (not / drive) to work. She takes the train.
+ok: doesn't drive
+why: Avec she : doesn't, puis le verbe sans -s.
+--
+d: 2
+ask: Remets les mots dans l'ordre.
+order: where does your friend live?
+why: Mot interrogatif, puis does, puis le sujet, puis le verbe sans -s.
+--
+d: 3
+ask: Remets les mots dans l'ordre.
+order: he never drinks coffee in the evening.
+why: Never se place juste avant le verbe.
+ok: in the evening he never drinks coffee
+--
+d: 3
+ask: Mets le verbe à la bonne forme.
+q: My son ___ (study) maths at university.
+ok: studies
+why: Une consonne suivie de -y donne -ies : study, studies.
+
+# present-continuous | tense | A1 | Le présent continu | Present continuous
+fr: On l'emploie pour une action en train de se passer, ou pour une situation temporaire. Il se forme avec be au présent et le verbe en -ing.
+en: Use it for something that is happening now, or for a temporary situation.
+aff: am / is / are + verbe en -ing = I'm cooking dinner.
+neg: am / is / are + not + verbe en -ing = She isn't working today.
+int: Am / Is / Are + sujet + verbe en -ing ? = Are you listening?
+use: Une action en cours = Look! It's raining.
+use: Une situation temporaire = He's staying with friends this week.
+use: Un projet déjà organisé = We're flying to Sydney tomorrow.
+time: now ; right now ; at the moment ; today ; this week ; Look! ; Listen!
+ex: The children are playing outside. = Les enfants jouent dehors.
+ex: I'm not using the computer. = Je ne me sers pas de l'ordinateur.
+ex: What are you doing? = Qu'est-ce que tu fais ?
+err: I working now. = I'm working now. = Il faut toujours be avant le verbe en -ing.
+err: I'm knowing the answer. = I know the answer. = Know, like, want ou need décrivent un état : on les met au présent simple.
+--
+d: 1
+ask: Complète la phrase.
+q: Be quiet! The baby ___.
+a: is sleeping
+a: sleeps
+a: sleeping
+why: L'action a lieu maintenant : is + verbe en -ing.
+--
+d: 1
+ask: Complète la phrase.
+q: What ___ you doing at the moment?
+a: are
+a: do
+a: is
+why: Avec you, be devient are.
+--
+d: 1
+ask: Complète la phrase.
+q: I usually walk to work, but today I ___ the bus.
+a: am taking
+a: take
+a: takes
+why: Usually annonce une habitude, today une exception temporaire.
+--
+d: 2
+ask: Mets le verbe au présent continu.
+q: They ___ (swim) in the pool.
+ok: are swimming ; they're swimming
+why: Swim double son m devant -ing : swimming.
+--
+d: 2
+ask: Mets le verbe à la forme négative.
+q: He ___ (not / listen) to me.
+ok: isn't listening ; is not listening
+why: Is + not, puis le verbe en -ing.
+--
+d: 2
+ask: Remets les mots dans l'ordre.
+order: why are you wearing a coat?
+why: Dans une question, be passe devant le sujet.
+--
+d: 3
+ask: Complète la phrase.
+q: I ___ what you mean.
+a: understand
+a: am understanding
+a: understanding
+why: Understand décrit un état, pas une action en cours : présent simple.
+--
+d: 3
+ask: Mets le verbe à la bonne forme.
+q: She ___ (write) an email at the moment.
+ok: is writing ; she's writing
+why: Le -e final disparaît devant -ing : writing.
+
+# past-simple | tense | A1 | Le prétérit | Past simple
+fr: On l'emploie pour une action terminée, à un moment précis du passé. Les verbes réguliers prennent -ed ; les verbes irréguliers ont leur propre forme.
+en: Use it for finished actions at a specific time in the past.
+aff: verbe + ed, ou forme irrégulière = I visited Rome. We went by train.
+neg: didn't + verbe = She didn't call.
+int: Did + sujet + verbe ? = Did you sleep well?
+use: Une action terminée = He bought a car last month.
+use: Une suite d'actions = I got up, had a shower and left.
+use: Une habitude passée = We lived near the sea when I was a child.
+time: yesterday ; last night ; last week ; two days ago ; in 2019 ; when I was a child
+ex: I saw a kangaroo yesterday. = J'ai vu un kangourou hier.
+ex: They didn't like the film. = Ils n'ont pas aimé le film.
+ex: Where did you go last summer? = Où es-tu allé l'été dernier ?
+err: Yesterday I go to the beach. = Yesterday I went to the beach. = Yesterday demande le prétérit.
+err: I didn't went out. = I didn't go out. = Après did et didn't, le verbe reste à sa forme de base.
+--
+d: 1
+ask: Complète la phrase.
+q: We ___ a good film last night.
+a: watched
+a: watch
+a: have watched
+why: Last night est un moment précis et terminé : prétérit.
+--
+d: 1
+ask: Complète la phrase.
+q: ___ you see Tom yesterday?
+a: Did
+a: Do
+a: Were
+why: Une question au prétérit commence par Did.
+--
+d: 1
+ask: Complète la phrase.
+q: She ___ tired this morning.
+a: was
+a: were
+a: did
+why: Be a deux formes au prétérit : was avec I, he, she et it, were avec les autres.
+--
+d: 2
+ask: Mets le verbe au prétérit.
+q: I ___ (go) to bed early.
+ok: went
+why: Go est irrégulier : went.
+--
+d: 2
+ask: Mets le verbe à la forme négative du prétérit.
+q: He ___ (not / come) to the party.
+ok: didn't come
+why: Didn't, puis le verbe à sa forme de base.
+--
+d: 2
+ask: Mets le verbe au prétérit.
+q: The train ___ (stop) in every town.
+ok: stopped
+why: Stop double son p : stopped.
+--
+d: 3
+ask: Remets les mots dans l'ordre.
+order: what time did you arrive yesterday?
+why: Mot interrogatif, did, sujet, verbe à la forme de base.
+--
+d: 3
+ask: Complète la phrase.
+q: I ___ my keys two days ago.
+a: lost
+a: have lost
+a: lose
+why: Ago situe l'action dans un passé terminé : prétérit, jamais present perfect.
+
+# present-perfect | tense | A2 | Le present perfect | Present perfect
+fr: Il relie le passé au présent : une expérience, un résultat visible maintenant, ou une situation qui dure encore. Il se forme avec have ou has et le participe passé. Il ne s'emploie pas avec un moment terminé comme yesterday.
+en: Use it to connect the past with now: experiences, results, and things that are still true.
+aff: have / has + participe passé = I've finished my book.
+neg: haven't / hasn't + participe passé = She hasn't arrived yet.
+int: Have / Has + sujet + participe passé ? = Have you ever been to Japan?
+use: Une expérience, sans dire quand = I've tried surfing.
+use: Un résultat présent = He's lost his keys, so he can't get in.
+use: Une situation qui dure encore = We've lived here for five years.
+time: ever ; never ; already ; yet ; just ; for two years ; since 2020 ; recently
+ex: Have you eaten? = Est-ce que tu as mangé ?
+ex: I've known her since 2015. = Je la connais depuis 2015.
+ex: They haven't decided yet. = Ils n'ont pas encore décidé.
+err: I have seen him yesterday. = I saw him yesterday. = Avec un moment terminé, on emploie le prétérit.
+err: I live here since 2020. = I've lived here since 2020. = « Depuis » avec une situation qui continue : present perfect.
+--
+d: 1
+ask: Complète la phrase.
+q: She ___ never eaten sushi.
+a: has
+a: have
+a: is
+why: Avec she, l'auxiliaire est has.
+--
+d: 1
+ask: Complète la phrase.
+q: I ___ here for ten years, and I still love it.
+a: have lived
+a: live
+a: am living
+why: La situation a commencé dans le passé et continue : present perfect.
+--
+d: 2
+ask: Choisis for ou since.
+q: We've been friends ___ 2012.
+a: since
+a: for
+a: from
+why: Since introduit un point de départ, for une durée.
+--
+d: 2
+ask: Mets le verbe au present perfect.
+q: I ___ (lose) my phone. Can I use yours?
+ok: have lost ; I've lost ; 've lost
+why: Le résultat compte maintenant. Lose, lost, lost.
+--
+d: 2
+ask: Remets les mots dans l'ordre.
+order: have you ever been to Australia?
+why: Have, sujet, ever, puis le participe passé.
+--
+d: 2
+ask: Complète la phrase.
+q: He ___ to London last year.
+a: went
+a: has gone
+a: has been
+why: Last year est terminé : prétérit.
+--
+d: 3
+ask: Mets le verbe à la forme négative.
+q: They ___ (not / finish) yet.
+ok: haven't finished
+why: Haven't, puis le participe passé. Yet se place à la fin.
+--
+d: 3
+ask: Complète la phrase.
+q: Where's Anna? She's ___ to the shops. She'll be back soon.
+a: gone
+a: been
+a: went
+why: Gone : elle y est encore. Been voudrait dire qu'elle y est allée et qu'elle est revenue.
+
+# future | tense | A2 | Le futur avec will et going to | Future: will and going to
+fr: Going to annonce une intention déjà décidée ou une prévision fondée sur un indice. Will sert à décider sur le moment, à promettre, à proposer ou à dire ce que l'on pense de l'avenir.
+en: Use going to for plans and will for quick decisions, promises and predictions.
+aff: will + verbe = I'll call you tonight.
+aff: am / is / are going to + verbe = We're going to buy a van.
+neg: won't + verbe, ou be + not going to + verbe = It won't take long.
+int: Will + sujet + verbe ? ou Be + sujet + going to + verbe ? = Are you going to stay?
+use: Une intention déjà décidée = I'm going to learn to surf.
+use: Une décision prise sur le moment = I'm cold. I'll close the window.
+use: Une promesse ou une offre = I'll help you.
+use: Une prévision fondée sur un indice = Look at those clouds! It's going to rain.
+time: tomorrow ; next week ; soon ; later ; tonight ; in two days
+ex: I think you'll love this city. = Je pense que tu vas adorer cette ville.
+ex: She's going to start a new job in May. = Elle va commencer un nouveau travail en mai.
+ex: Will you be at home tonight? = Tu seras à la maison ce soir ?
+err: I will to call you. = I will call you. = Après will, le verbe n'a pas de to.
+err: When I will arrive, I'll text you. = When I arrive, I'll text you. = Après when, if ou as soon as, on met le présent.
+--
+d: 1
+ask: Complète la phrase.
+q: The phone's ringing. I ___ it!
+a: 'll answer
+a: 'm going to answer
+a: answer
+why: La décision est prise à l'instant : will.
+--
+d: 1
+ask: Complète la phrase.
+q: We've already bought the tickets. We ___ visit Melbourne.
+a: are going to
+a: will
+a: go to
+why: Le projet est déjà décidé : going to.
+--
+d: 1
+ask: Complète la phrase.
+q: She will ___ here at six.
+a: be
+a: is
+a: to be
+why: Après will, le verbe est à sa forme de base, sans to.
+--
+d: 2
+ask: Complète la phrase.
+q: Be careful! You ___ fall!
+a: are going to
+a: will to
+a: go
+why: On voit le danger arriver : prévision fondée sur un indice.
+--
+d: 2
+ask: Mets le verbe à la forme négative avec will.
+q: Don't worry. I ___ (not / forget).
+ok: won't forget
+why: Will not se contracte en won't.
+--
+d: 2
+ask: Remets les mots dans l'ordre.
+order: what are you going to do tonight?
+why: Be passe devant le sujet, puis going to et le verbe.
+--
+d: 3
+ask: Complète la phrase.
+q: I'll call you when I ___ home.
+a: get
+a: will get
+a: got
+why: Après when, on emploie le présent pour parler du futur.
+--
+d: 3
+ask: Mets le verbe à la bonne forme avec going to.
+q: He ___ (sell) his car next month.
+ok: is going to sell ; he's going to sell ; 's going to sell
+why: Is going to, puis le verbe à sa forme de base.

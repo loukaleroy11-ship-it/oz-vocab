@@ -22,11 +22,11 @@ Aucun écart avec la stack demandée. Deux précisions :
 src/
   app/            Pages et routes. Assemblent les modules, sans logique métier.
   modules/        Un dossier par domaine : auth, profile, goals, dashboard, navigation, roadmap,
-                  vocabulary, placement, review.
+                  vocabulary, placement, review, grammar.
   components/ui/  Composants réutilisables, sans connaissance du métier.
   lib/            Outils communs : session, Supabase, configuration, sécurité.
   proxy.ts        Premier filtre de chaque requête.
-content/          Fiches de mots, questions du test et sources linguistiques.
+content/          Fiches de mots, leçons, questions du test et sources linguistiques.
 scripts/          Construction de supabase/seed.sql à partir de content/.
 supabase/
   migrations/     Schéma de la base, dans l'ordre.

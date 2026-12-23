@@ -3,9 +3,9 @@
 Plateforme d'apprentissage de l'anglais pour francophones : vocabulaire par fréquence, révision
 espacée, grammaire et professeur IA, avec une progression enregistrée par compte.
 
-**État : phases 1 à 4 terminées.** Comptes, profil, objectifs, tableau de bord, vocabulaire (138 fiches,
-mots personnels, écoute), test de niveau écrit et révision espacée fonctionnent. Les sections
-Prof IA, Grammaire, Pratique et Progrès annoncent leur contenu mais ne sont pas encore construites.
+**État : phases 1 à 5 terminées.** Comptes, profil, objectifs, tableau de bord, vocabulaire (138 fiches,
+mots personnels, écoute), test de niveau écrit, révision espacée et grammaire fonctionnent.
+Les sections Prof IA, Pratique et Progrès annoncent leur contenu mais ne sont pas encore construites.
 
 | Document | Contenu |
 |---|---|

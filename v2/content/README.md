@@ -42,3 +42,30 @@ fiche l'indique à l'utilisateur.
 
 Voir `placement/questions.txt`. La première réponse est toujours la bonne : l'ordre est mélangé à la
 construction. La bonne réponse n'est jamais envoyée au navigateur.
+
+## Une leçon de grammaire
+
+Un fichier par partie du parcours, dans `grammar/`. L'ordre des leçons est celui du fichier.
+
+```
+# adresse | tense, structure, modal ou style | niveau | titre français | titre anglais
+fr: l'essentiel en français
+en: l'essentiel en anglais simple
+aff: construction = exemple      aussi neg (négation) et int (question), facultatifs
+use: emploi = exemple            facultatif
+rule: règle = exemple            facultatif
+time: mot ; mot                  repères de temps, facultatif
+ex: phrase = traduction          au moins deux
+err: faux = juste = explication  au moins deux
+--
+d: difficulté de 1 à 3
+ask: consigne
+q: phrase avec ___
+a: réponse juste, puis les fausses
+why: explication
+```
+
+Il faut au moins six exercices. À la place des `a:`, on peut mettre `ok: réponse ; autre réponse` pour
+une réponse écrite, ou remplacer `q:` par `order: phrase` pour des mots à remettre dans l'ordre. Dans
+ce cas, `ok:` donne les autres ordres acceptés. Les formes contractées et complètes sont ajoutées
+automatiquement. Les exercices sur les verbes irréguliers viennent de `irregular-verbs.tsv`.

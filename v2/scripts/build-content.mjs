@@ -3,7 +3,7 @@
 import { createHash } from "node:crypto";
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
-import { parseBlocks, readSection, splitPair } from "./content-parser.mjs";
+import { parseBlocks, readSection, splitPair, withContractions } from "./content-parser.mjs";
 import { fromBritfone, fromCmudict } from "./ipa.mjs";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
@@ -251,6 +251,123 @@ function buildQuestion({ where, header, sections }) {
 const questions = parseFolder("placement").map(buildQuestion);
 if (new Set(questions.map(({ id }) => id)).size !== questions.length) throw new Error("Code de question en double");
 
+// Grammaire ----------------------------------------------------------------------
+
+const TOPICS = ["tense", "structure", "modal", "style"];
+const GRAMMAR_FILES = [
+  { file: "1-temps.txt", section: "tenses" },
+  { file: "2-debutant.txt", section: "beginner" },
+  { file: "3-intermediaire.txt", section: "intermediate" },
+  { file: "4-avance.txt", section: "advanced" },
+];
+
+function buildExercise(section, where, slug, position) {
+  const fields = readSection(section, where, { required: ["d", "ask", "why"], optional: ["q", "ok", "order"], repeated: ["a"] });
+  const at = section[0].where;
+  const difficulty = Number(fields.d);
+  if (![1, 2, 3].includes(difficulty)) throw new Error(`${at} : difficulté inconnue`);
+  const base = { position, difficulty, explanation: fields.why };
+  const alternatives = fields.ok?.split(" ; ") ?? [];
+
+  if (fields.order) {
+    const sentence = fields.order.replace(/[.?!]$/, "");
+    const words = sentence.replaceAll(",", "").split(" ");
+    const shuffled = words
+      .map((word, index) => ({ word, key: stableId(`${fields.order}|${index}`) }))
+      .sort((a, b) => (a.key < b.key ? -1 : 1))
+      .map(({ word }) => word);
+    if (shuffled.join(" ") === words.join(" ")) shuffled.reverse();
+    return {
+      ...base, id: stableId(`grammar|${slug}|${fields.order}`), type: "order",
+      prompt: { instruction: fields.ask, question: null, options: shuffled, end: fields.order.slice(sentence.length) },
+      answers: [fields.order, ...alternatives],
+    };
+  }
+  if (!fields.q) throw new Error(`${at} : question manquante`);
+  const id = stableId(`grammar|${slug}|${fields.q}`);
+  const options = fields.a.map(({ value }) => value);
+  if (options.length) {
+    if (fields.ok || options.length < 3 || new Set(options).size !== options.length) {
+      throw new Error(`${at} : il faut au moins 3 réponses différentes`);
+    }
+    const shuffled = options.toSorted((a, b) => (stableId(`${id}${a}`) < stableId(`${id}${b}`) ? -1 : 1));
+    return { ...base, id, type: "choice", prompt: { instruction: fields.ask, question: fields.q, options: shuffled }, answers: [options[0]] };
+  }
+  if (!alternatives.length) throw new Error(`${at} : réponse manquante`);
+  return { ...base, id, type: "write", prompt: { instruction: fields.ask, question: fields.q, options: [] }, answers: withContractions(alternatives) };
+}
+
+function buildLesson({ where, header, sections: [lesson, ...exercises] }, section, position) {
+  const [slug, topic, level, titleFr, titleEn] = header;
+  if (!TOPICS.includes(topic) || !LEVELS.includes(level) || !titleEn) throw new Error(`${where} : leçon mal formée`);
+  const fields = readSection(lesson, where, {
+    required: ["fr", "en"], optional: ["time"], repeated: ["aff", "neg", "int", "use", "rule", "ex", "err"],
+  });
+  const pairs = (key) => fields[key].map(splitPair).map(([text, example]) => ({ text, example }));
+  if (fields.ex.length < 2 || fields.err.length < 2 || exercises.length < 6) {
+    throw new Error(`${where} : il faut 2 exemples, 2 erreurs et 6 exercices`);
+  }
+  return {
+    slug, topic, level, title_fr: titleFr, title_en: titleEn, position,
+    content: {
+      section, explanation_fr: fields.fr, explanation_en: fields.en,
+      affirmative: pairs("aff"), negative: pairs("neg"), question: pairs("int"),
+      uses: pairs("use"), rules: pairs("rule"), markers: fields.time?.split(" ; ") ?? [],
+      examples: fields.ex.map(splitPair).map(([en, fr]) => ({ en, fr })),
+      mistakes: fields.err.map(({ value, where: at }) => {
+        const [wrong, right, why, extra] = value.split(" = ");
+        if (!why || extra) throw new Error(`${at} : attendu « faux = juste = explication »`);
+        return { wrong, right, why };
+      }),
+    },
+    exercises: exercises.map((exercise, index) => buildExercise(exercise, where, slug, index + 1)),
+  };
+}
+
+const lessons = GRAMMAR_FILES.flatMap(({ file, section }, part) =>
+  parseBlocks(read(`grammar/${file}`), `grammar/${file}`).map((block, index) =>
+    buildLesson(block, section, part * 100 + index + 1),
+  ),
+);
+
+const verbs = lines("grammar/irregular-verbs.tsv").slice(1).map((line, index) => {
+  const [base, past, participle, fr] = line.split("\t");
+  if (!fr) throw new Error(`irregular-verbs.tsv:${index + 2} : colonne manquante`);
+  return {
+    base, fr, past: past.split("/"), participle: participle.split("/"),
+    level: levels.get(`${base}|verb`)?.level ?? null, position: index + 1,
+  };
+});
+
+// Les exercices sur les verbes irréguliers découlent du tableau.
+lessons.push({
+  slug: "irregular-verbs", topic: "tense", level: "A2", position: 99,
+  title_fr: "Les verbes irréguliers", title_en: "Irregular verbs",
+  content: {
+    section: "tenses",
+    explanation_fr: `Le prétérit et le participe passé de ces ${verbs.length} verbes ne suivent pas la règle en -ed. Les premiers de la liste sont les plus utiles : apprends-les par petits groupes, à voix haute.`,
+    explanation_en: "These verbs do not take -ed in the past. Learn the most useful ones first.",
+    affirmative: [], negative: [], question: [], uses: [], rules: [], markers: [],
+    examples: [
+      { en: "I went home early.", fr: "Je suis rentré tôt." },
+      { en: "She has written a book.", fr: "Elle a écrit un livre." },
+    ],
+    mistakes: [],
+  },
+  exercises: verbs.flatMap((verb, index) =>
+    [["past", "Écris le prétérit."], ["participle", "Écris le participe passé."]].map(([form, instruction], offset) => ({
+      id: stableId(`grammar|irregular-verbs|${verb.base}|${form}`), type: "write",
+      position: index * 2 + offset + 1, difficulty: Math.min(3, 1 + Math.floor((index * 3) / verbs.length)),
+      prompt: { instruction, question: `to ${verb.base} (${verb.fr.replace(/ \((.+)\)$/, ", $1")})`, options: [] },
+      answers: verb[form],
+      explanation: `${verb.base}, ${verb.past.join(" ou ")}, ${verb.participle.join(" ou ")}.`,
+    })),
+  ),
+});
+
+const exerciseIds = lessons.flatMap((lesson) => lesson.exercises.map(({ id }) => id));
+if (new Set(exerciseIds).size !== exerciseIds.length) throw new Error("Exercice de grammaire en double");
+
 // Sortie ------------------------------------------------------------------------
 
 const TAG = "$contenu$";
@@ -270,6 +387,10 @@ select private.import_vocabulary(
   ${TAG}${list(words)}${TAG}::jsonb
 );
 select private.import_placement_questions(${TAG}${list(questions)}${TAG}::jsonb);
+select private.import_grammar(
+  ${TAG}${list(lessons)}${TAG}::jsonb,
+  ${TAG}${list(verbs)}${TAG}::jsonb
+);
 `,
 );
 
@@ -277,3 +398,4 @@ const count = (items, key) =>
   Object.entries(Object.groupBy(items, (item) => item[key])).map(([name, group]) => `${name} ${group.length}`).join(", ");
 console.log(`${words.length} fiches : ${count(words, "level")}`);
 console.log(`${questions.length} questions : ${count(questions, "level")}`);
+console.log(`${lessons.length} leçons, ${exerciseIds.length} exercices, ${verbs.length} verbes irréguliers`);

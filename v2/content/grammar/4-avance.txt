@@ -1,0 +1,172 @@
+# conditionals | structure | B1 | Les conditionnels | Conditionals
+fr: Une phrase avec if a deux parties. Le temps employé après if dépend de la probabilité : présent pour une condition possible, prétérit pour une situation imaginaire, past perfect pour un passé que l'on ne peut plus changer.
+en: Conditionals talk about real, imaginary or impossible situations and their results.
+rule: Toujours vrai : if + présent, présent = If you heat ice, it melts.
+rule: Possible : if + présent, will = If it rains, we'll stay at home.
+rule: Imaginaire : if + prétérit, would = If I had more time, I would travel.
+rule: Passé impossible à changer : if + had + participe, would have + participe = If I had known, I would have called.
+ex: What would you do if you won the lottery? = Que ferais-tu si tu gagnais au loto ?
+ex: If I were you, I'd accept. = À ta place, j'accepterais.
+err: If I will see him, I'll tell him. = If I see him, I'll tell him. = Après if, on met le présent, pas will.
+err: If I would have money, I'd buy it. = If I had money, I'd buy it. = Après if, on met le prétérit, pas would.
+--
+d: 1
+ask: Complète la phrase.
+q: If you ___ now, you'll catch the bus.
+a: leave
+a: will leave
+a: left
+why: Condition possible : présent après if.
+--
+d: 1
+ask: Complète la phrase.
+q: If I had a car, I ___ to work.
+a: would drive
+a: will drive
+a: drove
+why: Situation imaginaire : would dans l'autre partie.
+--
+d: 2
+ask: Mets le verbe à la bonne forme.
+q: If I ___ (know) the answer, I would tell you.
+ok: knew
+why: Situation imaginaire : prétérit après if.
+--
+d: 2
+ask: Complète la phrase.
+q: If I ___ you, I'd talk to her.
+a: were
+a: am
+a: would be
+why: If I were you est la forme habituelle pour conseiller.
+--
+d: 3
+ask: Complète la phrase.
+q: If we had left earlier, we ___ the train.
+a: wouldn't have missed
+a: wouldn't miss
+a: won't miss
+why: Passé impossible à changer : would have + participe passé.
+--
+d: 3
+ask: Mets le verbe à la bonne forme.
+q: If she ___ (study) more, she would have passed.
+ok: had studied ; she'd studied ; 'd studied
+why: Condition passée non réalisée : had + participe passé.
+
+# passive | structure | B1 | La voix passive | The passive
+fr: Le passif met en avant ce qui subit l'action, quand on ignore ou que l'on ne précise pas qui l'a faite. Il se forme avec be au temps voulu et le participe passé.
+en: Use the passive when the action matters more than the person who does it.
+rule: Présent : am / is / are + participe passé = English is spoken here.
+rule: Prétérit : was / were + participe passé = The bridge was built in 1932.
+rule: Futur et modaux : will be, can be + participe passé = The work will be finished soon.
+rule: By introduit celui qui agit = The book was written by a doctor.
+ex: My bike was stolen last night. = On m'a volé mon vélo hier soir.
+ex: Lunch is served at noon. = Le déjeuner est servi à midi.
+err: The house built in 1900. = The house was built in 1900. = Il faut be avant le participe passé.
+err: This song was wrote by her. = This song was written by her. = Il faut le participe passé, pas le prétérit.
+--
+d: 1
+ask: Complète la phrase.
+q: Coffee ___ in Brazil.
+a: is grown
+a: grows by
+a: is growing
+why: Présent passif : is + participe passé.
+--
+d: 1
+ask: Complète la phrase.
+q: The letters ___ yesterday.
+a: were sent
+a: was sent
+a: sent
+why: Pluriel, au passé : were + participe passé.
+--
+d: 2
+ask: Mets le verbe au passif, au prétérit.
+q: This photo ___ (take) in 1950.
+ok: was taken
+why: Was, puis le participe passé taken.
+--
+d: 2
+ask: Remets les mots dans l'ordre.
+order: the car was repaired by my uncle.
+why: Sujet, be, participe passé, puis by.
+--
+d: 3
+ask: Complète la phrase.
+q: The results will ___ tomorrow.
+a: be announced
+a: announce
+a: been announced
+why: Après will : be + participe passé.
+--
+d: 3
+ask: Mets la phrase au passif.
+q: Someone cleans the rooms every day. The rooms ___ every day.
+ok: are cleaned
+why: Les chambres deviennent le sujet : are + participe passé.
+
+# reported-speech | structure | B2 | Le discours indirect | Reported speech
+fr: Pour rapporter des paroles au passé, on recule en général le temps d'un cran : le présent devient prétérit, will devient would. Les pronoms et les repères de temps changent aussi. Tell est suivi de la personne, say ne l'est pas.
+en: To report what someone said, move the verb one step back in the past.
+rule: Présent, prétérit = « I'm tired. » He said he was tired.
+rule: Prétérit ou present perfect, past perfect = « I lost it. » She said she had lost it.
+rule: Will, would ; can, could = « I'll help. » He said he would help.
+rule: Tell + personne, say sans personne = She told me. She said that.
+rule: Question : ordre normal, avec if si la réponse est oui ou non = He asked if I was ready.
+rule: Ordre : tell ou ask + personne + to + verbe = She told me to wait.
+ex: He said he didn't know. = Il a dit qu'il ne savait pas.
+ex: They asked me where I lived. = Ils m'ont demandé où j'habitais.
+err: She said me that it was late. = She told me that it was late. = Avec une personne : tell.
+err: He asked me where did I live. = He asked me where I lived. = Dans une question rapportée, l'ordre est celui d'une phrase normale.
+--
+d: 1
+ask: Complète la phrase.
+q: Tom ___ me that he was busy.
+a: told
+a: said
+a: asked
+why: Avec une personne juste après : tell.
+--
+d: 1
+ask: Rapporte ces paroles : « I like it. »
+q: She said she ___ it.
+a: liked
+a: likes to
+a: would like
+why: Le présent simple devient prétérit.
+--
+d: 2
+ask: Rapporte ces paroles : « I will call you. »
+q: He said he ___ call me.
+ok: would ; he'd ; 'd
+why: Will devient would.
+--
+d: 2
+ask: Rapporte cette question : « Are you hungry? »
+q: She asked me if I ___ hungry.
+ok: was
+why: Am ou are devient was avec I.
+--
+d: 3
+ask: Rapporte cette question : « Where do you work? »
+q: He asked me where I ___.
+a: worked
+a: do work
+a: did work
+why: Pas d'auxiliaire, et le présent devient prétérit.
+--
+d: 3
+ask: Rapporte cet ordre : « Don't touch it! »
+q: She told me ___ it.
+a: not to touch
+a: to not touching
+a: don't touch
+why: Ordre négatif : not to + verbe.
+--
+d: 3
+ask: Rapporte ces paroles : « I have finished. »
+q: He said he ___ (finish).
+ok: had finished ; he'd finished ; 'd finished
+why: Le present perfect devient past perfect.

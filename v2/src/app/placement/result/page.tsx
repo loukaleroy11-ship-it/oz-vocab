@@ -74,6 +74,9 @@ export default async function PlacementResultPage() {
             <Link href={total > 0 ? catalogHref(levelFilters) : "/vocabulary"} className={buttonClass()}>
               {total > 0 ? `Voir les mots ${vocabulary.level}` : "Voir le vocabulaire"}
             </Link>
+            <Link href="/grammar" className={buttonClass("secondary")}>
+              Voir la grammaire
+            </Link>
             <StartButton label="Refaire le test" variant="secondary" />
           </div>
         </Panel>

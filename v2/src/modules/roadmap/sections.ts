@@ -1,15 +1,5 @@
 /** Sections dont le module n'est pas encore construit. À retirer au fil des phases. */
 export const UPCOMING_SECTIONS = {
-  grammar: {
-    title: "Grammaire",
-    phase: 5,
-    summary: "Les cinq temps prioritaires, puis un parcours du débutant à l'avancé.",
-    features: [
-      "Des explications en français et en anglais simple",
-      "Des exercices progressifs",
-      "Les verbes irréguliers et les modaux",
-    ],
-  },
   tutor: {
     title: "Prof IA",
     phase: 6,

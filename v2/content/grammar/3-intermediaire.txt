@@ -1,0 +1,390 @@
+# comparatives | structure | A2 | Les comparatifs | Comparatives
+fr: Pour comparer deux choses, on ajoute -er à un adjectif court et on place more devant un adjectif long. « Que » se dit than.
+en: Use -er or more to compare two things.
+rule: Adjectif court + er + than = Sydney is bigger than Perth.
+rule: More + adjectif long + than = This book is more interesting than that one.
+rule: Irréguliers = good, better ; bad, worse ; far, further
+rule: As + adjectif + as : « aussi … que » = She's as tall as me.
+ex: It's cheaper to take the bus. = C'est moins cher de prendre le bus.
+ex: Today is not as cold as yesterday. = Il fait moins froid qu'hier.
+err: more easy = easier = Easy est court et finit par -y : easier.
+err: He is taller that me. = He is taller than me. = « Que » se dit than dans une comparaison.
+--
+d: 1
+ask: Mets l'adjectif au comparatif.
+q: My bag is ___ (heavy) than yours.
+ok: heavier
+why: Le -y devient -i devant -er.
+--
+d: 1
+ask: Complète la phrase.
+q: This exercise is ___ than the first one.
+a: more difficult
+a: difficulter
+a: most difficult
+why: Difficult est un adjectif long : more.
+--
+d: 1
+ask: Complète la phrase.
+q: She's older ___ her husband.
+a: than
+a: that
+a: as
+why: Après un comparatif : than.
+--
+d: 2
+ask: Mets l'adjectif au comparatif.
+q: The weather is ___ (good) today.
+ok: better
+why: Good est irrégulier : better.
+--
+d: 2
+ask: Remets les mots dans l'ordre.
+order: my flat is not as big as yours.
+why: Not as + adjectif + as : « pas aussi … que ».
+ok: yours is not as big as my flat
+--
+d: 3
+ask: Mets l'adjectif au comparatif.
+q: It's ___ (hot) here than in France.
+ok: hotter
+why: Hot double son t : hotter.
+
+# superlatives | structure | A2 | Les superlatifs | Superlatives
+fr: Le superlatif désigne l'élément qui dépasse tous les autres d'un groupe. On dit the + -est pour un adjectif court, the most pour un adjectif long.
+en: Use the + -est or the most to compare one thing with all the others.
+rule: The + adjectif court + est = the oldest house in the street
+rule: The most + adjectif long = the most expensive hotel
+rule: Irréguliers = good, the best ; bad, the worst ; far, the furthest
+rule: In devant un lieu ou un groupe = the highest mountain in the world
+ex: It's the best beach in the area. = C'est la meilleure plage de la région.
+ex: What's the most useful word? = Quel est le mot le plus utile ?
+err: the most big city = the biggest city = Big est court : -est.
+err: the best restaurant of the city = the best restaurant in the city = Devant un lieu, on emploie in.
+--
+d: 1
+ask: Mets l'adjectif au superlatif.
+q: This is the ___ (cheap) room we have.
+ok: cheapest
+why: Adjectif court : + est.
+--
+d: 1
+ask: Complète la phrase.
+q: It was the ___ day of my life.
+a: most beautiful
+a: beautifullest
+a: more beautiful
+why: Beautiful est long : the most.
+--
+d: 1
+ask: Complète la phrase.
+q: He's the tallest player ___ the team.
+a: in
+a: of
+a: than
+why: Devant un groupe ou un lieu : in.
+--
+d: 2
+ask: Mets l'adjectif au superlatif.
+q: That was the ___ (bad) film I've ever seen.
+ok: worst
+why: Bad est irrégulier : the worst.
+--
+d: 2
+ask: Remets les mots dans l'ordre.
+order: what is the biggest city in Australia?
+why: Mot interrogatif, be, puis le superlatif.
+--
+d: 3
+ask: Mets l'adjectif au superlatif.
+q: Monday is the ___ (busy) day of the week.
+ok: busiest
+why: Le -y devient -i devant -est.
+
+# modals | modal | A2 | Les verbes modaux | Modal verbs
+fr: Can, could, must, should, may et might ajoutent une idée au verbe : capacité, permission, obligation, conseil ou probabilité. Ils sont invariables et suivis du verbe sans to.
+en: Modal verbs add meaning such as ability, advice, obligation or possibility.
+rule: Capacité : can au présent, could au passé = I can swim. I could swim when I was five.
+rule: Demande polie : could, would = Could you help me?
+rule: Obligation : must ou have to = You must wear a helmet. I have to work tomorrow.
+rule: Interdiction : mustn't. Absence d'obligation : don't have to = You mustn't park here. You don't have to pay.
+rule: Conseil : should = You should see a doctor.
+rule: Probabilité : may, might = It might rain.
+ex: Can I sit here? = Je peux m'asseoir ici ?
+ex: She shouldn't drive so fast. = Elle ne devrait pas conduire si vite.
+err: He cans swim. = He can swim. = Un modal ne prend jamais de -s.
+err: You should to go. = You should go. = Après un modal, le verbe n'a pas de to.
+--
+d: 1
+ask: Complète la phrase.
+q: She can ___ three languages.
+a: speak
+a: speaks
+a: to speak
+why: Après un modal, le verbe est à sa forme de base.
+--
+d: 1
+ask: Donne un conseil.
+q: You look tired. You ___ go to bed early.
+a: should
+a: can't
+a: mustn't
+why: Should sert à conseiller.
+--
+d: 2
+ask: Complète la phrase.
+q: It's free. You ___ pay.
+a: don't have to
+a: mustn't
+a: shouldn't to
+why: Ce n'est pas obligatoire : don't have to. Mustn't voudrait dire que c'est interdit.
+--
+d: 2
+ask: Complète la phrase.
+q: You ___ use your phone during the exam. It's forbidden.
+a: mustn't
+a: don't have to
+a: might
+why: C'est interdit : mustn't.
+--
+d: 2
+ask: Remets les mots dans l'ordre.
+order: could you open the window, please?
+why: Could passe devant le sujet pour une demande polie.
+ok: please could you open the window
+--
+d: 3
+ask: Complète la phrase.
+q: Take a jacket. It ___ be cold tonight.
+a: might
+a: can't
+a: must to
+why: Ce n'est pas certain : might.
+--
+d: 3
+ask: Complète avec have to à la bonne forme.
+q: My brother ___ (have to) get up at five every day.
+ok: has to
+why: Have to se conjugue, contrairement à must : he has to.
+
+# adverbs | structure | A2 | Les adverbes | Adverbs
+fr: Un adverbe dit comment, à quelle fréquence ou à quel degré. Beaucoup se forment avec l'adjectif + -ly. L'adjectif décrit un nom, l'adverbe un verbe.
+en: Adverbs describe how, how often or how much something happens.
+rule: Adjectif + ly = slow, slowly ; easy, easily
+rule: Irréguliers = good, well ; fast, fast ; hard, hard
+rule: Fréquence : avant le verbe, mais après be = I often cook. She is always late.
+rule: Manière : à la fin = He speaks slowly.
+ex: You speak English very well. = Tu parles très bien anglais.
+ex: They usually arrive on time. = D'habitude, ils arrivent à l'heure.
+err: She sings good. = She sings well. = Good décrit un nom, well un verbe.
+err: He works hardly. = He works hard. = Hardly veut dire « à peine ».
+--
+d: 1
+ask: Transforme l'adjectif en adverbe.
+q: Please drive ___ (careful).
+ok: carefully
+why: Adjectif + ly.
+--
+d: 1
+ask: Complète la phrase.
+q: He plays the guitar very ___.
+a: well
+a: good
+a: goodly
+why: Well est l'adverbe de good.
+--
+d: 2
+ask: Choisis la phrase correcte.
+q: « Elle est toujours en retard. »
+a: She is always late.
+a: She always is late.
+a: She is late always.
+why: L'adverbe de fréquence se place après be.
+--
+d: 2
+ask: Transforme l'adjectif en adverbe.
+q: I found the hotel ___ (easy).
+ok: easily
+why: Le -y devient -i devant -ly.
+--
+d: 2
+ask: Remets les mots dans l'ordre.
+order: I sometimes work at home.
+why: L'adverbe de fréquence se place avant le verbe.
+ok: sometimes I work at home ; I work at home sometimes
+--
+d: 3
+ask: Complète la phrase.
+q: We worked ___ all day, so we're tired.
+a: hard
+a: hardly
+a: hardy
+why: Hard garde la même forme. Hardly veut dire « à peine ».
+
+# connectors | style | B1 | Les connecteurs | Linking words
+fr: Les connecteurs relient les idées : ajout, opposition, cause, conséquence ou but. Certains sont suivis d'une phrase entière, d'autres d'un nom ou d'un verbe en -ing.
+en: Linking words connect ideas in a sentence or between sentences.
+rule: Cause : because + phrase, because of + nom = We stayed because it was sunny. We left because of the rain.
+rule: Opposition : although + phrase, despite + nom ou -ing = Although it was late, we went out. Despite the rain, we went out.
+rule: Contraste entre deux phrases : however = I like it. However, it's expensive.
+rule: Conséquence : so, therefore = I was ill, so I stayed at home.
+rule: But : to + verbe = I came here to learn English.
+ex: He's rich but he isn't happy. = Il est riche mais il n'est pas heureux.
+ex: Take a map in case you get lost. = Prends un plan au cas où tu te perdrais.
+err: Although it was cold, but we swam. = Although it was cold, we swam. = Although suffit : on n'ajoute pas but.
+err: I came for to see you. = I came to see you. = Le but s'exprime avec to + verbe.
+--
+d: 1
+ask: Complète la phrase.
+q: She didn't come ___ she was ill.
+a: because
+a: so
+a: although
+why: On donne la cause : because.
+--
+d: 1
+ask: Complète la phrase.
+q: It was raining, ___ we took a taxi.
+a: so
+a: because
+a: although
+why: On donne la conséquence : so.
+--
+d: 2
+ask: Complète la phrase.
+q: ___ he studied hard, he failed the exam.
+a: Although
+a: Despite
+a: Because of
+why: Opposition suivie d'une phrase entière : although.
+--
+d: 2
+ask: Complète la phrase.
+q: The flight was cancelled ___ the storm.
+a: because of
+a: because
+a: so
+why: Devant un nom : because of.
+--
+d: 3
+ask: Complète la phrase.
+q: ___ feeling tired, she finished the race.
+a: Despite
+a: Although
+a: However
+why: Devant un verbe en -ing : despite.
+--
+d: 3
+ask: Complète la phrase.
+q: The hotel is small. ___, the rooms are comfortable.
+a: However
+a: Although
+a: Despite
+why: However relie deux phrases séparées et se suit d'une virgule.
+
+# indirect-questions | structure | B1 | Les questions indirectes | Indirect questions
+fr: Pour être plus poli, on introduit la question par Can you tell me ou Do you know. La suite reprend l'ordre d'une phrase normale : sujet puis verbe, sans do.
+en: Indirect questions are more polite. Use normal word order after the first part.
+rule: Can you tell me + mot interrogatif + sujet + verbe = Can you tell me where the station is?
+rule: Question fermée : if ou whether = Do you know if the shop is open?
+rule: Pas de do, does ou did dans la seconde partie = I wonder what time it starts.
+ex: Could you tell me how much it costs? = Pourriez-vous me dire combien ça coûte ?
+ex: I don't know where she lives. = Je ne sais pas où elle habite.
+err: Can you tell me where is the bank? = Can you tell me where the bank is? = Le verbe reste après le sujet.
+err: Do you know what does it mean? = Do you know what it means? = On n'emploie pas does dans la seconde partie.
+--
+d: 1
+ask: Choisis la bonne suite.
+q: Can you tell me where ___?
+a: the toilets are
+a: are the toilets
+a: do the toilets are
+why: Sujet, puis verbe.
+--
+d: 1
+ask: Complète la phrase.
+q: Do you know ___ the museum is open on Mondays?
+a: if
+a: that
+a: what
+why: La réponse est oui ou non : if.
+--
+d: 2
+ask: Choisis la bonne suite.
+q: I don't know what time ___.
+a: the train leaves
+a: does the train leave
+a: leaves the train
+why: Pas de does, et le verbe reprend son -s.
+--
+d: 2
+ask: Remets les mots dans l'ordre.
+order: could you tell me what this word means?
+why: Après what : le sujet, puis le verbe.
+--
+d: 3
+ask: Rends la question plus polie.
+q: Where does he live? Do you know where ___?
+ok: he lives
+why: Does disparaît, le verbe reprend son -s.
+--
+d: 3
+ask: Rends la question plus polie.
+q: When did they arrive? Can you tell me when ___?
+ok: they arrived
+why: Did disparaît, le verbe passe au prétérit.
+
+# phrasal-verbs | structure | B1 | Les phrasal verbs | Phrasal verbs
+fr: Un phrasal verb associe un verbe et une particule comme up, off ou out. L'ensemble a son propre sens, souvent impossible à deviner. Certains peuvent être séparés par leur complément.
+en: A phrasal verb is a verb with a small word that changes its meaning.
+rule: Séparable : le nom va au milieu ou à la fin = Turn off the light. Turn the light off.
+rule: Séparable avec un pronom : toujours au milieu = Turn it off.
+rule: Inséparable : le complément va à la fin = I'm looking for my keys.
+rule: Après une préposition, le verbe est en -ing = I'm looking forward to seeing you.
+ex: Can you pick me up at six? = Peux-tu passer me prendre à six heures ?
+ex: We ran out of milk. = Nous n'avons plus de lait.
+err: Turn off it. = Turn it off. = Le pronom se place entre le verbe et la particule.
+err: I'm looking my phone. = I'm looking for my phone. = « Chercher » se dit look for.
+--
+d: 1
+ask: Complète la phrase.
+q: I'm looking ___ my glasses. Have you seen them?
+a: for
+a: after
+a: at
+why: Look for veut dire « chercher ».
+--
+d: 1
+ask: Complète la phrase.
+q: It's dark. Can you turn ___ the light?
+a: on
+a: off
+a: out
+why: Turn on veut dire « allumer ».
+--
+d: 2
+ask: Choisis la phrase correcte.
+q: « Mets-le » (un manteau)
+a: Put it on.
+a: Put on it.
+a: Put it.
+why: Le pronom se place entre le verbe et la particule.
+--
+d: 2
+ask: Complète la phrase.
+q: Don't give ___! You're nearly there.
+a: up
+a: in it
+a: off
+why: Give up veut dire « abandonner ».
+--
+d: 3
+ask: Mets le verbe à la bonne forme.
+q: I'm looking forward to ___ (meet) you.
+ok: meeting
+why: To est ici une préposition : le verbe est en -ing.
+--
+d: 3
+ask: Remets les mots dans l'ordre.
+order: she looks after her little brother.
+why: Look after, « s'occuper de », ne se sépare pas.

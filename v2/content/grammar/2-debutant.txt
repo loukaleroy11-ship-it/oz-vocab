@@ -1,0 +1,493 @@
+# subject-pronouns | structure | A1 | Les pronoms personnels | Personal pronouns
+fr: Un pronom sujet se place avant le verbe, un pronom complément après le verbe ou une préposition. En anglais, une phrase a toujours un sujet, et on dit it pour les choses.
+en: Use I, he or they before the verb, and me, him or them after it.
+rule: Sujet : I, you, he, she, it, we, they = She speaks English.
+rule: Complément : me, you, him, her, it, us, them = I know her.
+rule: It pour une chose, une idée, le temps ou l'heure = It's cold today.
+rule: They remplace aussi une personne dont on ne précise pas le genre = Someone left their bag. They'll come back.
+ex: He loves them. = Il les adore.
+ex: Can you help us? = Peux-tu nous aider ?
+err: Is raining. = It's raining. = Le sujet est obligatoire, même s'il ne désigne rien.
+err: I like she. = I like her. = Après le verbe, il faut le pronom complément.
+--
+d: 1
+ask: Remplace « My mother ».
+q: My mother is a teacher. ___ is a teacher.
+a: She
+a: Her
+a: It
+why: Une femme, sujet de la phrase : she.
+--
+d: 1
+ask: Complète la phrase.
+q: This is Paul. Do you know ___?
+a: him
+a: he
+a: his
+why: Après le verbe, on emploie le pronom complément.
+--
+d: 1
+ask: Complète la phrase.
+q: ___ is hot in here.
+a: It
+a: He
+a: There
+why: Pour la température, le sujet est it.
+--
+d: 2
+ask: Remplace les mots entre parenthèses par un pronom.
+q: I see ___ (my friends) every week.
+ok: them
+why: Mes amis, après le verbe : them.
+--
+d: 2
+ask: Remets les mots dans l'ordre.
+order: she gave it to me.
+why: Le pronom complément suit le verbe, puis vient to me.
+--
+d: 2
+ask: Remplace les mots entre parenthèses par un pronom.
+q: ___ (Emma and I) are cousins.
+ok: we
+why: Emma et moi, sujet : we.
+
+# to-be | structure | A1 | Le verbe to be | The verb to be
+fr: Be veut dire « être ». Il sert aussi pour l'âge et pour des sensations comme la faim ou le froid, là où le français dit « avoir ».
+en: Use be to say who, what, where or how someone is.
+aff: I am, you / we / they are, he / she / it is = I'm French.
+neg: am / is / are + not = He isn't here.
+int: Am / Is / Are + sujet ? = Are you ready?
+rule: Âge et sensations : be, pas have = I'm hungry and she's twenty.
+rule: Il y a : there is au singulier, there are au pluriel = There are two beds.
+ex: We are very happy. = Nous sommes très heureux.
+ex: Is there a bank near here? = Y a-t-il une banque près d'ici ?
+err: I have 25 years. = I'm 25. = L'âge se dit avec be.
+err: Do you are tired? = Are you tired? = Be fait ses questions sans do.
+--
+d: 1
+ask: Complète la phrase.
+q: They ___ from Canada.
+a: are
+a: is
+a: be
+why: Avec they, be devient are.
+--
+d: 1
+ask: Complète la phrase.
+q: My daughter ___ six years old.
+a: is
+a: has
+a: are
+why: L'âge se dit avec be.
+--
+d: 1
+ask: Complète la phrase.
+q: There ___ three chairs in the kitchen.
+a: are
+a: is
+a: have
+why: Trois chaises, c'est un pluriel : there are.
+--
+d: 2
+ask: Mets be à la forme négative.
+q: I ___ (not / be) cold.
+ok: am not ; I'm not ; 'm not
+why: Avec I, la négation est am not, sans contraction de not.
+--
+d: 2
+ask: Remets les mots dans l'ordre.
+order: is your brother at home?
+why: Dans une question, be passe devant le sujet.
+--
+d: 2
+ask: Traduis en anglais.
+q: J'ai faim.
+ok: I'm hungry
+why: La faim se dit avec be : I'm hungry.
+
+# to-have | structure | A1 | Le verbe to have | The verb to have
+fr: Have veut dire « avoir » au sens de posséder. À l'oral, surtout en anglais britannique, on dit souvent have got. Have sert aussi dans beaucoup d'expressions comme have lunch.
+en: Use have to say what you own, or for meals and activities.
+aff: I / you / we / they have, he / she / it has = She has a dog.
+neg: don't / doesn't have, ou haven't / hasn't got = I don't have time.
+int: Do / Does + sujet + have ? ou Have / Has + sujet + got ? = Do you have a pen?
+rule: Repas et moments : have, sans got = We have lunch at noon.
+ex: He has two sisters. = Il a deux sœurs.
+ex: Have you got a car? = Est-ce que tu as une voiture ?
+ex: Have a nice day! = Bonne journée !
+err: She have a car. = She has a car. = Avec he, she et it, have devient has.
+err: I haven't a car. = I don't have a car. = Aujourd'hui, on dit don't have ou haven't got.
+--
+d: 1
+ask: Complète la phrase.
+q: My flat ___ a big balcony.
+a: has
+a: have
+a: is
+why: My flat, c'est it : has.
+--
+d: 1
+ask: Complète la phrase.
+q: ___ you have any brothers or sisters?
+a: Do
+a: Are
+a: Does
+why: Avec you, la question se forme avec do.
+--
+d: 1
+ask: Complète la phrase.
+q: We usually ___ breakfast at eight.
+a: have
+a: have got
+a: are
+why: Pour un repas, on dit have, jamais have got.
+--
+d: 2
+ask: Mets have à la forme négative.
+q: He ___ (not / have) a job at the moment.
+ok: doesn't have ; hasn't got
+why: Doesn't have, sans -s, ou hasn't got.
+--
+d: 2
+ask: Remets les mots dans l'ordre.
+order: does she have a bike?
+why: Does, le sujet, puis have à sa forme de base.
+--
+d: 2
+ask: Traduis en anglais.
+q: Nous avons un chien.
+ok: we have a dog ; we have got a dog
+why: We have a dog, ou we've got a dog à l'oral.
+
+# articles | structure | A1 | Les articles a, an, the | Articles
+fr: A et an parlent d'une chose parmi d'autres, the d'une chose précise que l'on connaît déjà. Pour parler en général, l'anglais ne met pas d'article.
+en: Use a or an for one of many, the for a specific one, and no article for things in general.
+rule: A devant un son de consonne, an devant un son de voyelle = a car, an apple, an hour, a university
+rule: The pour une chose précise = The keys are on the table.
+rule: Pas d'article pour parler en général = I love music. Dogs are friendly.
+rule: A ou an devant un métier = She's a nurse.
+ex: I need an umbrella. = J'ai besoin d'un parapluie.
+ex: The film was great. = Le film était super.
+ex: Children learn quickly. = Les enfants apprennent vite.
+err: I like the chocolate. = I like chocolate. = Le chocolat en général : pas d'article.
+err: He is doctor. = He is a doctor. = Un métier au singulier demande a ou an.
+--
+d: 1
+ask: Complète la phrase.
+q: She has ___ old car.
+a: an
+a: a
+a: some
+why: Old commence par un son de voyelle : an.
+--
+d: 1
+ask: Complète la phrase.
+q: My father is ___ engineer.
+a: an
+a: a
+a: (rien)
+why: Un métier prend un article, et engineer commence par une voyelle.
+--
+d: 2
+ask: Complète la phrase.
+q: Can you close ___ door, please?
+a: the
+a: a
+a: an
+why: On sait de quelle porte il s'agit : the.
+--
+d: 2
+ask: Complète la phrase.
+q: ___ life is short.
+a: (rien)
+a: The
+a: A
+why: La vie en général : pas d'article.
+--
+d: 3
+ask: Écris a ou an.
+q: I'll be back in ___ hour.
+ok: an
+why: Le h de hour est muet : le mot commence par un son de voyelle.
+--
+d: 3
+ask: Écris a ou an.
+q: He studies at ___ university in Perth.
+ok: a
+why: University commence par le son « you », qui compte comme une consonne.
+
+# plurals | structure | A1 | Le pluriel des noms | Plural nouns
+fr: La plupart des noms prennent -s au pluriel. Certains ont une forme irrégulière, et d'autres, comme information, ne se comptent pas et restent au singulier.
+en: Add -s to most nouns. Some nouns are irregular, and some cannot be counted.
+rule: En général : + s = one book, two books
+rule: Après -s, -sh, -ch, -x : + es = a bus, two buses
+rule: Consonne + y : -ies = a city, two cities
+rule: Irréguliers à connaître = man, men ; woman, women ; child, children ; foot, feet ; person, people
+rule: Indénombrables : pas de pluriel = some advice, some furniture, some news
+ex: These boxes are heavy. = Ces cartons sont lourds.
+ex: There were a lot of people. = Il y avait beaucoup de monde.
+err: two childs = two children = Child a un pluriel irrégulier.
+err: some informations = some information = Information ne se compte pas en anglais.
+--
+d: 1
+ask: Choisis le bon pluriel.
+q: one woman, two ___
+a: women
+a: womans
+a: womens
+why: Woman devient women.
+--
+d: 1
+ask: Écris le pluriel.
+q: a baby, two ___
+ok: babies
+why: Consonne + y donne -ies.
+--
+d: 1
+ask: Écris le pluriel.
+q: one watch, two ___
+ok: watches
+why: Après -ch, on ajoute -es.
+--
+d: 2
+ask: Complète la phrase.
+q: Can you give me some ___?
+a: advice
+a: advices
+a: an advice
+why: Advice ne se compte pas.
+--
+d: 2
+ask: Complète la phrase.
+q: The people in this town ___ very friendly.
+a: are
+a: is
+a: be
+why: People est un pluriel en anglais.
+--
+d: 3
+ask: Écris le pluriel.
+q: one knife, two ___
+ok: knives
+why: Knife, life ou wife changent -fe en -ves.
+
+# determiners | structure | A1 | Les déterminants | Determiners
+fr: Les déterminants précisent le nom : lequel (this, that), à qui (my, her) ou combien (some, any, much, many). Contrairement au français, le possessif s'accorde avec le possesseur : his pour un homme, her pour une femme.
+en: Determiners tell us which one, whose, or how many.
+rule: This et these pour ce qui est proche, that et those pour ce qui est loin = This chair is free. Those shoes are nice.
+rule: Possessifs : my, your, his, her, its, our, their = Anna loves her brother.
+rule: Some dans une affirmation, any dans une négation ou une question = I have some bread, but I don't have any butter.
+rule: Many avec ce qui se compte, much avec le reste = How many eggs? How much milk?
+ex: Whose bag is this? It's my bag. = À qui est ce sac ? C'est mon sac.
+ex: We don't have much time. = Nous n'avons pas beaucoup de temps.
+err: Marie loves his husband. = Marie loves her husband. = Le possesseur est Marie : her.
+err: How much people? = How many people? = Les personnes se comptent : many.
+--
+d: 1
+ask: Complète la phrase.
+q: Tom is visiting ___ mother.
+a: his
+a: her
+a: him
+why: Le possesseur est Tom : his.
+--
+d: 1
+ask: Complète la phrase.
+q: I like ___ shoes here.
+a: these
+a: this
+a: that
+why: Pluriel et proche : these.
+--
+d: 1
+ask: Complète la phrase.
+q: How ___ sugar do you want?
+a: much
+a: many
+a: any
+why: Le sucre ne se compte pas : much.
+--
+d: 2
+ask: Complète la phrase.
+q: There isn't ___ milk in the fridge.
+a: any
+a: some
+a: many
+why: Phrase négative : any.
+--
+d: 2
+ask: Complète la phrase.
+q: Would you like ___ coffee?
+a: some
+a: any
+a: many
+why: Quand on propose quelque chose, on emploie some, même dans une question.
+--
+d: 2
+ask: Écris le bon possessif.
+q: The students are waiting for ___ teacher.
+ok: their
+why: Les possesseurs sont they : their.
+
+# prepositions | structure | A1 | Les prépositions de base | Basic prepositions
+fr: In, on et at servent pour le temps et le lieu. In désigne un espace ou une longue période, on une surface ou un jour, at un point ou une heure précise.
+en: Use in for spaces and long periods, on for surfaces and days, at for points and clock times.
+rule: Temps : at + heure, on + jour, in + mois ou année = at 6, on Monday, in July
+rule: Lieu : in un espace, on une surface, at un point = in the room, on the wall, at the bus stop
+rule: To pour une destination, sauf avec home = I'm going to school. I'm going home.
+rule: By pour un moyen de transport, sauf on foot = by train, on foot
+ex: The meeting is on Friday at 10. = La réunion est vendredi à 10 heures.
+ex: She lives in Paris. = Elle habite à Paris.
+err: I'm arriving at Monday. = I'm arriving on Monday. = Avec un jour, on emploie on.
+err: I go at the beach. = I go to the beach. = Une destination demande to.
+--
+d: 1
+ask: Complète la phrase.
+q: My birthday is ___ March.
+a: in
+a: on
+a: at
+why: Avec un mois : in.
+--
+d: 1
+ask: Complète la phrase.
+q: The film starts ___ 8 p.m.
+a: at
+a: on
+a: in
+why: Avec une heure : at.
+--
+d: 1
+ask: Complète la phrase.
+q: Your phone is ___ the table.
+a: on
+a: at
+a: to
+why: Le téléphone est posé sur une surface : on.
+--
+d: 2
+ask: Écris la préposition.
+q: See you ___ Saturday!
+ok: on
+why: Avec un jour : on.
+--
+d: 2
+ask: Complète la phrase.
+q: What time do you go ___?
+a: home
+a: to home
+a: at home
+why: Avec go, home s'emploie sans préposition.
+--
+d: 3
+ask: Écris la préposition.
+q: We went to Melbourne ___ car.
+ok: by
+why: Moyen de transport : by, sans article.
+
+# word-order | structure | A1 | Construire une phrase | Word order
+fr: L'ordre normal est sujet, verbe, complément, puis lieu et temps. L'adjectif se place avant le nom et ne prend jamais de -s.
+en: The usual order is subject, verb, object, place, time.
+rule: Sujet + verbe + complément + lieu + temps = I bought this bag in Paris last year.
+rule: Adjectif avant le nom, toujours invariable = two red cars
+rule: Rien entre le verbe et son complément = She speaks English very well.
+rule: Question : mot interrogatif + auxiliaire + sujet + verbe = Where do they work?
+ex: He reads the news at home every morning. = Il lit les informations chez lui tous les matins.
+ex: It's a beautiful old house. = C'est une belle maison ancienne.
+err: I like very much this song. = I like this song very much. = Le complément suit directement le verbe.
+err: a car blue = a blue car = L'adjectif se place avant le nom.
+--
+d: 1
+ask: Remets les mots dans l'ordre.
+order: I have a small black dog.
+why: Les adjectifs se placent avant le nom, la taille avant la couleur.
+--
+d: 1
+ask: Choisis la phrase correcte.
+q: « J'aime beaucoup ce livre. »
+a: I like this book very much.
+a: I like very much this book.
+a: I very much this book like.
+why: Le complément suit directement le verbe.
+--
+d: 1
+ask: Remets les mots dans l'ordre.
+order: we play tennis in the park on Sundays.
+why: Le lieu vient avant le temps.
+ok: on Sundays we play tennis in the park ; we play tennis on Sundays in the park
+--
+d: 2
+ask: Remets les mots dans l'ordre.
+order: how do you go to work?
+why: Mot interrogatif, auxiliaire, sujet, verbe.
+--
+d: 2
+ask: Choisis la bonne forme.
+q: They have three ___ children.
+a: young
+a: youngs
+a: younges
+why: L'adjectif est invariable.
+--
+d: 3
+ask: Remets les mots dans l'ordre.
+order: my parents often watch old films at night.
+why: L'adverbe de fréquence se place avant le verbe, l'adjectif avant le nom.
+ok: often my parents watch old films at night ; at night my parents often watch old films
+
+# auxiliaries | structure | A2 | Les auxiliaires be, do, have | Auxiliary verbs
+fr: Les auxiliaires aident à construire les questions, les négations et les temps. Do sert au présent simple et au prétérit, be aux formes en -ing et au passif, have au present perfect. On les reprend aussi pour répondre brièvement.
+en: Auxiliary verbs help to make questions, negatives and tenses.
+rule: Do, does, did + forme de base = Did you call her?
+rule: Be + verbe en -ing = They are waiting.
+rule: Have, has + participe passé = Has he left?
+rule: Réponse courte : on reprend l'auxiliaire = Do you smoke? No, I don't.
+rule: Question de confirmation : auxiliaire contraire + pronom = You live here, don't you?
+ex: Are you coming? Yes, I am. = Tu viens ? Oui.
+ex: She doesn't know, does she? = Elle ne sait pas, n'est-ce pas ?
+err: Do you like tea? Yes, I like. = Do you like tea? Yes, I do. = La réponse courte reprend l'auxiliaire.
+err: Did you went? = Did you go? = Did porte déjà le passé.
+--
+d: 1
+ask: Choisis l'auxiliaire.
+q: ___ they finished?
+a: Have
+a: Do
+a: Are
+why: Finished est un participe passé : have.
+--
+d: 1
+ask: Choisis l'auxiliaire.
+q: ___ it raining?
+a: Is
+a: Does
+a: Has
+why: Avec un verbe en -ing : be.
+--
+d: 2
+ask: Complète la réponse courte.
+q: Does your brother drive? Yes, he ___.
+ok: does
+why: On reprend l'auxiliaire de la question.
+--
+d: 2
+ask: Complète la réponse courte.
+q: Did you like the food? No, I ___.
+ok: didn't
+why: On reprend did à la forme négative.
+--
+d: 3
+ask: Complète la question.
+q: You're tired, ___ you?
+a: aren't
+a: don't
+a: are
+why: Phrase affirmative avec are : la question reprend aren't.
+--
+d: 3
+ask: Complète la question.
+q: She speaks Spanish, ___ she?
+a: doesn't
+a: isn't
+a: does
+why: Présent simple affirmatif avec she : doesn't.
