@@ -24,6 +24,12 @@ test("envoyer un avis, que seule l'administration peut lire", async ({ page, bro
   await dialog.getByText("Une idée", { exact: true }).click();
   await dialog.getByLabel("Ton avis").fill(message);
   await expectNoOverflow(page);
+  // Une coupure de connexion ne fait pas perdre le texte.
+  await page.context().setOffline(true);
+  await dialog.getByRole("button", { name: "Envoyer" }).click();
+  await expect(dialog.getByText("Vérifie ta connexion et réessaie")).toBeVisible();
+  await expect(dialog.getByLabel("Ton avis")).toHaveValue(message);
+  await page.context().setOffline(false);
   await dialog.getByRole("button", { name: "Envoyer" }).click();
   await expect(dialog.getByText("Merci ! Ton avis est bien envoyé.")).toBeVisible();
   await dialog.getByRole("button", { name: "Fermer" }).click();

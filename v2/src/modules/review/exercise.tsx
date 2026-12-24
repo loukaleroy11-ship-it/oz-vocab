@@ -5,7 +5,7 @@ import { useState, type FormEvent, type ReactNode, type Ref } from "react";
 import { Button, buttonClass } from "@/components/ui/button";
 import type { Accent } from "@/modules/vocabulary/domain";
 import { ListenButton, useListen } from "@/modules/vocabulary/listen";
-import { checkTyped, choicesFor, findGap, type Exercise, type ReviewItem } from "./domain";
+import { checkTyped, choicesFor, findGap, safeDefinition, type Exercise, type ReviewItem } from "./domain";
 
 /** « open » : production libre, que l'utilisateur évalue lui-même. */
 export type Outcome = "right" | "almost" | "wrong" | "open";
@@ -176,8 +176,15 @@ function TypedAnswer({ item, onAnswer }: AnswerProps & { item: ReviewItem }) {
     const text = String(new FormData(event.currentTarget).get("answer"));
     onAnswer({ outcome: checkTyped(item, text), text });
   };
+  // Départage les mots qui ont la même traduction, comme « like » et « love ».
+  const definition = safeDefinition(item);
   return (
     <form onSubmit={submit} className="space-y-4">
+      {definition && (
+        <p lang="en" className="text-muted">
+          {definition}
+        </p>
+      )}
       <div>
         <label htmlFor="answer" className="mb-1.5 block font-semibold">
           Ta réponse

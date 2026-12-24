@@ -7,6 +7,7 @@ import {
   describeReviewDate,
   describeTime,
   exerciseFor,
+  safeDefinition,
   findGap,
   type ReviewItem,
 } from "@/modules/review/domain";
@@ -95,4 +96,12 @@ it("annonce les dates simplement, dans le fuseau de l'utilisateur", () => {
   expect(describeReviewDate(new Date("2027-01-04T16:00:00Z"), "Europe/Paris", now)).toBe("aujourd'hui");
   expect(describeReviewDate(new Date("2027-01-07T00:00:00Z"), "UTC", now)).toBe("le jeudi 7 janvier");
   expect([45, 60, 125].map(describeTime)).toEqual(["45 s", "1 min", "2 min 05"]);
+});
+
+describe("safeDefinition", () => {
+  it("cache une définition qui contient le mot, et montre les autres", () => {
+    expect(safeDefinition(item({ definition: "to eat food" }))).toBeNull();
+    expect(safeDefinition(item({ definition: null }))).toBeNull();
+    expect(safeDefinition(item())).toBe("to put food in your mouth and swallow it");
+  });
 });

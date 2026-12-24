@@ -58,11 +58,15 @@ export function findGap(item: Pick<ReviewItem, "lemma" | "examples">) {
   return null;
 }
 
+/** La définition, sauf si elle contient le mot : elle donnerait la réponse. */
+export function safeDefinition(item: Pick<ReviewItem, "lemma" | "definition">) {
+  if (item.definition === null) return null;
+  return normalizeSearch(item.definition).includes(normalizeSearch(item.lemma)) ? null : item.definition;
+}
+
 /** L'exercice devient plus difficile à mesure que le mot est mieux connu. */
 export function exerciseFor(item: ReviewItem): Exercise {
-  // Une définition qui contient le mot donnerait la réponse.
-  const hasDefinition =
-    item.definition !== null && !normalizeSearch(item.definition).includes(normalizeSearch(item.lemma));
+  const hasDefinition = safeDefinition(item) !== null;
   const hasGap = findGap(item) !== null;
   if (item.phase === "relearning") return "choose_word";
   if (item.phase === "initial") {
