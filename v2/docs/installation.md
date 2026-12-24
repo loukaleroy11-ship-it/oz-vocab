@@ -23,7 +23,8 @@ Les e-mails de test arrivent sur http://127.0.0.1:54324, jamais chez de vraies p
 
 ## Mise en ligne
 
-1. **Supabase.** Créer un projet, de préférence dans une région européenne.
+1. **Supabase.** Créer un projet. Région retenue : Singapour (`ap-southeast-1`). `vercel.json` place le
+   serveur du site dans la même ville (`sin1`) ; changer les deux ensemble.
 2. **Base.** `npx supabase link`, puis `npx supabase db push --include-seed`, qui charge aussi les fiches
    et les questions. À relancer après chaque modification du contenu.
 3. **E-mails.** Dans Authentication > SMTP, renseigner un service d'envoi. L'envoi intégré à Supabase
