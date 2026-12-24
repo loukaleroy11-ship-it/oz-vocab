@@ -102,28 +102,31 @@ const REDUCED = new Set(["the", "a"]);
 /** Une forme pleine est plus longue, ou de même longueur sans la voyelle neutre seule. */
 const fullness = (ipa) => ipa.length * 2 - (/(?<![ɪeʊ])ə(?!ʊ)/.test(ipa) ? 1 : 0);
 
-function readDictionary(file, separator, convert) {
+/** `isReduced` dit si la première prononciation d'un petit mot est trop faible pour être montrée. */
+function readDictionary(file, separator, convert, isReduced) {
   const entries = new Map();
   for (const line of lines(file)) {
     const index = line.indexOf(separator);
     const word = line.slice(0, index).replace(/\(\d+\)$/, "").toLowerCase();
     entries.set(word, [...(entries.get(word) ?? []), line.slice(index + separator.length)]);
   }
-  return (text) => {
+  /** `variant` : numéro de la prononciation voulue, quand un mot en a plusieurs selon le sens (close, live). */
+  return (text, variant) => {
     const words = text.toLowerCase().replace(/[^a-z' ]/g, "").split(" ");
     const parts = words.map((word) => {
       const variants = entries.get(word)?.map(convert);
       if (!variants) return null;
+      if (variant) return variants[variant - 1] ?? null;
       if (REDUCED.has(word)) return variants[0];
       // Autres petits mots grammaticaux : on montre la forme pleine (« biː », pas « bɪ »).
       const isShort = !variants.some((variant) => /[ˈˌ]/.test(variant));
-      return isShort ? variants.reduce((best, item) => (fullness(item) > fullness(best) ? item : best)) : variants[0];
+      return isShort && isReduced(variants[0]) ? variants.reduce((best, item) => (fullness(item) > fullness(best) ? item : best)) : variants[0];
     });
     return parts.includes(null) ? null : parts.join(" ");
   };
 }
-const british = readDictionary("sources/britfone.main.3.0.1.csv", ", ", fromBritfone);
-const american = readDictionary("sources/cmudict-top20k.dict", " ", fromCmudict);
+const british = readDictionary("sources/britfone.main.3.0.1.csv", ", ", fromBritfone, () => true);
+const american = readDictionary("sources/cmudict-top20k.dict", " ", fromCmudict, (ipa) => ipa.includes("ə"));
 
 // Mots ------------------------------------------------------------------------
 
@@ -145,18 +148,19 @@ function buildWord({ where, header, sections }) {
   const senses = sections.map((section) =>
     readSection(section, where, {
       required: ["fr", "def", "exp", "use"],
-      optional: ["gram", "err", "register", "region", "us"],
+      optional: ["gram", "err", "register", "region", "us", "say"],
       repeated: ["ex", "col", "syn", "ant"],
     }),
   );
-  const { register = "neutral", us, region } = senses[0];
+  const { register = "neutral", us, region, say = "" } = senses[0];
+  const [sayBritish, sayAmerican] = say.split(",").map(Number);
   if (!REGISTERS.includes(register)) throw new Error(`${where} : registre inconnu`);
   const regions = region ? region.split(",").map((accent) => accent.trim()) : [];
   if (regions.some((accent) => !ACCENTS.includes(accent))) throw new Error(`${where} : région inconnue`);
 
   const pronunciations = [
-    { accent: "en-GB", ipa: british(lemma), spelling: null, source: "britfone" },
-    { accent: "en-US", ipa: american(us ?? lemma), spelling: us ?? null, source: "cmudict" },
+    { accent: "en-GB", ipa: british(lemma, sayBritish), spelling: null, source: "britfone" },
+    { accent: "en-US", ipa: american(us ?? lemma, sayAmerican), spelling: us ?? null, source: "cmudict" },
   ].filter((item) => item.ipa);
   if (pronunciations.length < 2) throw new Error(`${where} : prononciation introuvable pour « ${lemma} »`);
 

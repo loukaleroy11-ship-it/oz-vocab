@@ -33,6 +33,8 @@ fr: deuxième sens, avec les mêmes lignes
 - Options : `irregular` (verbe irrégulier), `connector` (connecteur logique), `phrasal`,
   `expression`, ou un niveau (`B1`). Le niveau est obligatoire pour les expressions et les phrasal
   verbs, absents des sources, et interdit pour les autres mots, dont le niveau vient de CEFR-J.
+- `say: 2, 1` choisit la prononciation britannique puis américaine dans les dictionnaires, pour un mot
+  qui en a plusieurs selon le sens (`close`, `live`, `read`, `use`). Sans cette ligne, c'est la première.
 - `us: color` indique l'orthographe américaine, `region: en-AU` un usage régional.
 
 Les textes ont été rédigés avec l'aide d'une IA et n'ont pas encore été relus par un enseignant. La

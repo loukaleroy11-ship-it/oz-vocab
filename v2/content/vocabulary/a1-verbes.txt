@@ -284,6 +284,7 @@ ex: I drink a lot of water. = Je bois beaucoup d'eau.
 col: drink coffee = boire du café
 
 # live | verb
+say: 1, 2
 fr: habiter ; vivre
 def: to have your home in a place
 exp: Sert à dire où l'on habite, ou simplement qu'on est en vie.

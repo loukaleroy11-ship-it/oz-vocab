@@ -3,7 +3,7 @@
 Plateforme d'apprentissage de l'anglais pour francophones : vocabulaire par fréquence, révision
 espacée, grammaire et professeur IA, avec une progression enregistrée par compte.
 
-**État : phases 1 à 5 terminées.** Comptes, profil, objectifs, tableau de bord, vocabulaire (138 fiches,
+**État : phases 1 à 5 terminées.** Comptes, profil, objectifs, tableau de bord, vocabulaire (204 fiches,
 mots personnels, écoute), test de niveau écrit, révision espacée et grammaire fonctionnent.
 Les sections Prof IA, Pratique et Progrès annoncent leur contenu mais ne sont pas encore construites.
 
@@ -14,9 +14,6 @@ Les sections Prof IA, Pratique et Progrès annoncent leur contenu mais ne sont p
 | [docs/installation.md](docs/installation.md) | Lancer le projet, le mettre en ligne |
 | [content/README.md](content/README.md) | Écrire une fiche ou une question |
 | [docs/plan.md](docs/plan.md) | Phases, services, coûts, risques |
-
-Ce dossier `v2` est indépendant du reste du dépôt, qui contient le site actuel publié sur GitHub
-Pages. Toutes les commandes se lancent depuis `v2`.
 
 ## Commandes
 

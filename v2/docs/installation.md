@@ -5,7 +5,6 @@
 Il faut Node.js 22 et Docker.
 
 ```bash
-cd v2
 npm install
 npx supabase start        # affiche l'adresse et la clé « publishable »
 cp .env.example .env.local # y coller ces deux valeurs
@@ -33,7 +32,7 @@ Les e-mails de test arrivent sur http://127.0.0.1:54324, jamais chez de vraies p
    dans « Confirm signup » et `recovery.html` dans « Reset password ». Ne pas lancer
    `supabase config push` sans relire `config.toml` : il contient les adresses de développement.
 5. **Mot de passe.** Dans Authentication, fixer la longueur minimale à 10.
-6. **Vercel.** Importer le dépôt, choisir `v2` dans « Root Directory » et ajouter les deux variables.
+6. **Vercel.** Importer le dépôt et ajouter les deux variables.
 7. **Adresses.** Dans Authentication > URL Configuration, mettre l'adresse du site dans « Site URL »
    et `https://adresse-du-site/**` dans « Redirect URLs ».
 

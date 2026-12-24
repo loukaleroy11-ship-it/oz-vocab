@@ -6,10 +6,10 @@
 | --- | --- | --- |
 | 1 | Architecture et schéma de la base | Faite |
 | 2 | Comptes, profil, tableau de bord, navigation, design | Faite |
-| 3 | Vocabulaire : fiches, fréquence, niveaux, écoute, mots personnels | Faite, avec un premier lot de 138 fiches |
+| 3 | Vocabulaire : fiches, fréquence, niveaux, écoute, mots personnels | Faite, avec 204 fiches |
 | 3 bis | Test de niveau adaptatif : vocabulaire, grammaire, lecture | Fait |
 | 4 | Révision espacée : sessions de 20 mots, algorithme adaptatif, bilan | Faite |
-| 5 | Grammaire et conjugaison : 25 leçons, 316 exercices, 80 verbes irréguliers | Faite, sauf quatre leçons avancées |
+| 5 | Grammaire et conjugaison : 29 leçons, 346 exercices, 80 verbes irréguliers | Faite |
 | 6 | Professeur IA, à l'écrit et à la voix, propositions pour les mots personnels | À faire |
 | 7 | Compréhension et expression, parties orale et rédaction du test de niveau | À faire |
 | 8 | Progression, évaluations, bilans mensuels | À faire |
@@ -18,8 +18,7 @@
 
 Le test de niveau suit la création du compte. Sa partie orale demande des enregistrements et l'IA :
 elle viendra avec les phases 6 et 7. Le catalogue vise 8 000 mots de A1 à C1 ; il grandit lot par lot,
-sans jamais publier de fiche incomplète. Il reste à écrire quatre leçons de grammaire avancée : structures complexes,
-expressions idiomatiques, nuances, registres formel et informel. Les pages des sections à venir annoncent qu'elles ne sont pas
+sans jamais publier de fiche incomplète. Les pages des sections à venir annoncent qu'elles ne sont pas
 encore disponibles.
 
 ## Services et coûts

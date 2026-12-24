@@ -5,7 +5,7 @@ test("lire une leçon, faire ses exercices et retrouver son résultat", async ({
   await signUp(page, newEmail());
   await onboard(page, "Lina");
   await page.goto("/grammar");
-  await expect(page.getByText("0 leçon acquise sur 25.")).toBeVisible();
+  await expect(page.getByText("0 leçon acquise sur 29.")).toBeVisible();
   await expectNoOverflow(page);
   await page.getByRole("link", { name: /Le verbe to be/ }).click();
   await expect(page.getByRole("heading", { name: "Erreurs fréquentes" })).toBeVisible();
@@ -38,7 +38,7 @@ test("lire une leçon, faire ses exercices et retrouver son résultat", async ({
   }
   await expect(heading).toHaveText("5 sur 6");
   await page.getByRole("link", { name: "Toutes les leçons" }).click();
-  await expect(page.getByText("1 leçon acquise sur 25.")).toBeVisible();
+  await expect(page.getByText("1 leçon acquise sur 29.")).toBeVisible();
   await page.goto("/dashboard");
   await expect(page.getByText("Jours d'affilée").locator("..")).toContainText("1");
 });

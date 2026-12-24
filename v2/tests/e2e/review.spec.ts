@@ -32,6 +32,8 @@ test("une session de révision se fait, se reprend et donne un bilan", async ({ 
   for (let done = 0; done < 10; done++) {
     // Fermer puis rouvrir en cours de route : la session reprend au même point.
     if (done === 4) {
+      // L'écran n'avance qu'une fois la réponse enregistrée.
+      await expect(progress(page)).toHaveAttribute("value", "4");
       await page.goto("/review");
       await expect(page.getByText("il reste 6 mots")).toBeVisible();
       await page.getByRole("button", { name: "Reprendre" }).click();
