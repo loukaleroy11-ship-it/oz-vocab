@@ -11,7 +11,7 @@
     "test": "vitest run --project unit",
     "test:db": "vitest run --project database",
     "test:e2e": "playwright test",
-    "content:build": "node scripts/build-content.mjs"
+    "content:build": "node scripts/build-content.mjs && node scripts/build-install.mjs"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

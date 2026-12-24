@@ -6,6 +6,9 @@ Les fiches et les questions sont écrites ici, puis transformées en `supabase/s
 npm run content:build
 ```
 
+Elle réunit aussi les migrations et le contenu dans `supabase/install.sql`, pour installer une base vide
+en une fois.
+
 La commande refuse une fiche incomplète, un doublon ou un mot sans niveau ni fréquence dans les
 sources. Elle ne complète jamais une donnée manquante par une valeur inventée.
 
