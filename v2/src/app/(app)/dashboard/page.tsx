@@ -42,7 +42,7 @@ export default async function DashboardPage() {
         </h1>
         <p className="mt-2 max-w-prose text-muted">
           {isNew
-            ? "Ton compte est prêt. Commence par le test de niveau ou par quelques mots : tout ce que tu feras s'affichera ici."
+            ? "Tout est prêt. Commence par le test de niveau ou par quelques mots : tout ce que tu feras s'affichera ici."
             : "Voici où tu en es."}
         </p>
       </header>
