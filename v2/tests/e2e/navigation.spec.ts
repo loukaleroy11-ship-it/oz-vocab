@@ -10,6 +10,13 @@ test("les pages privées exigent une connexion", async ({ page, request }) => {
   expect(response.status()).toBe(307);
 });
 
+test("pendant l'essai, les moteurs de recherche sont priés de ne rien afficher", async ({ request }) => {
+  for (const path of ["/", "/login", "/signup", "/manifest.webmanifest"]) {
+    const response = await request.get(path);
+    expect(response.headers()["x-robots-tag"]).toBe("noindex, nofollow");
+  }
+});
+
 test("chaque section est accessible depuis le menu", async ({ page, isMobile }) => {
   await signUp(page, newEmail());
   await onboard(page, "Gaël");

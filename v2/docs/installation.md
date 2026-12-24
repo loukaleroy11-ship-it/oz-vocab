@@ -19,6 +19,7 @@ Les e-mails de test arrivent sur http://127.0.0.1:54324, jamais chez de vraies p
 |---|---|---|
 | `NEXT_PUBLIC_SUPABASE_URL` | Supabase, Project Settings, API | Non |
 | `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | Supabase, Project Settings, API Keys | Non, la sécurité vient de RLS |
+| `SITE_PUBLIC` | À laisser vide pendant l'essai, `true` pour ouvrir le site | Non |
 
 ## Mise en ligne
 
@@ -35,6 +36,14 @@ Les e-mails de test arrivent sur http://127.0.0.1:54324, jamais chez de vraies p
 6. **Vercel.** Importer le dépôt et ajouter les deux variables.
 7. **Adresses.** Dans Authentication > URL Configuration, mettre l'adresse du site dans « Site URL »
    et `https://adresse-du-site/**` dans « Redirect URLs ».
+
+## Essai privé, puis ouverture
+
+Par défaut, le site demande aux moteurs de recherche de ne pas l'afficher. Cela ne bloque pas l'accès :
+toute personne qui a l'adresse peut ouvrir les pages publiques. Pour empêcher les nouveaux comptes,
+désactiver « Allow new users to sign up » dans Supabase, Authentication, une fois les comptes de test créés.
+
+Pour ouvrir le site : réactiver les inscriptions, ajouter `SITE_PUBLIC=true` dans Vercel, puis redéployer.
 
 ## Sauvegardes
 
