@@ -67,6 +67,7 @@ async function seedEverything(db: TestDatabase, user: string, word: string) {
      values ($1, gen_random_uuid(), 'review', '{}', now())`,
     `insert into user_downloaded_content (user_id, device_id, content_type, content_id, content_version)
      values ($1, gen_random_uuid(), 'word', gen_random_uuid(), 1)`,
+    `insert into user_feedback (user_id, kind, message) values ($1, 'idea', 'Un avis')`,
   ]) {
     await db.query(sql, [user]);
   }

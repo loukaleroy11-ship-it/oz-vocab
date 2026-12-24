@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { Logo } from "@/components/ui/logo";
+import { FeedbackButton } from "@/modules/feedback/feedback-button";
 import { getAccount } from "@/modules/profile/queries";
 
 /** Écran sans menu : le test se fait sans distraction, mais on peut le quitter. */
@@ -15,7 +16,10 @@ export default async function PlacementLayout({ children }: LayoutProps<"/placem
           Aller à l&apos;accueil
         </Link>
       </header>
-      <main className="mt-10">{children}</main>
+      <main className="mt-10">
+        {children}
+        <FeedbackButton className="mt-12" />
+      </main>
     </div>
   );
 }

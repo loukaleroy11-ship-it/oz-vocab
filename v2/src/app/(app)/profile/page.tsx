@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import { Download, LogOut } from "lucide-react";
+import Link from "next/link";
 import { Button, buttonClass } from "@/components/ui/button";
 import { PageHeader } from "@/components/ui/page-header";
 import { Panel } from "@/components/ui/panel";
 import { ChangePasswordForm, DeleteAccount } from "@/modules/auth/account-security";
 import { signOut } from "@/modules/auth/actions";
 import { getDashboard } from "@/modules/dashboard/queries";
+import { isAdmin } from "@/modules/feedback/queries";
 import { GoalsForm } from "@/modules/goals/goals-form";
 import { getGoals } from "@/modules/goals/queries";
 import { PreferencesForm, ProfileForm } from "@/modules/profile/profile-forms";
@@ -14,11 +16,23 @@ import { getAccount } from "@/modules/profile/queries";
 export const metadata: Metadata = { title: "Profil" };
 
 export default async function ProfilePage() {
-  const [account, targets, { stats }] = await Promise.all([getAccount(), getGoals(), getDashboard()]);
+  const [account, targets, { stats }, admin] = await Promise.all([
+    getAccount(),
+    getGoals(),
+    getDashboard(),
+    isAdmin(),
+  ]);
   return (
     <>
       <PageHeader title="Profil" description={account.email} />
       <div className="space-y-6">
+        {admin && (
+          <Panel title="Administration" description="Les avis envoyés par les personnes qui testent le site.">
+            <Link href="/feedback" className={buttonClass("secondary")}>
+              Lire les avis reçus
+            </Link>
+          </Panel>
+        )}
         <Panel title="Mes objectifs quotidiens">
           <GoalsForm
             targets={targets}

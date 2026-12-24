@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { Logo } from "@/components/ui/logo";
+import { FeedbackButton } from "@/modules/feedback/feedback-button";
 import { MobileNav, SideNav } from "@/modules/navigation/app-nav";
 import { getAccount } from "@/modules/profile/queries";
 import { ThemeSync } from "@/modules/profile/theme-sync";
@@ -22,12 +23,14 @@ export default async function AppLayout({ children }: LayoutProps<"/">) {
           <Logo />
         </Link>
         <SideNav />
+        <FeedbackButton className="mt-auto" />
       </aside>
       <main
         id="contenu"
         className="mx-auto w-full max-w-5xl px-5 pt-8 pb-32 sm:px-8 lg:py-12"
       >
         {children}
+        <FeedbackButton className="mt-12 lg:hidden" />
       </main>
       <MobileNav />
     </div>

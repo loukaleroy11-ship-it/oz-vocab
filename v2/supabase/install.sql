@@ -2118,6 +2118,75 @@ grant execute on function
   public.answer_grammar_exercise(uuid, text, uuid, integer, uuid)
 to authenticated;
 
+-- Avis envoyés depuis l'application. Chacun ne lit que les siens ; l'administration les lit tous.
+
+create table public.user_feedback (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null references public.profiles (id) on delete cascade,
+  kind text not null check (kind in ('bug', 'content', 'idea', 'other')),
+  message text not null check (char_length(message) between 3 and 2000),
+  page text check (char_length(page) <= 200),
+  device text check (char_length(device) <= 300),
+  created_at timestamptz not null default now()
+);
+create index user_feedback_user on public.user_feedback (user_id, created_at desc);
+create index user_feedback_recent on public.user_feedback (created_at desc);
+
+alter table public.user_feedback enable row level security;
+grant select on public.user_feedback to authenticated;
+grant all on public.user_feedback to service_role;
+create policy "lire ses donnees" on public.user_feedback for select to authenticated
+  using (user_id = (select auth.uid()));
+
+create function private.is_admin() returns boolean
+language sql stable security definer set search_path = '' as $$
+  select exists (
+    select 1 from public.user_roles
+    where user_id = (select auth.uid()) and role = 'admin'
+  )
+$$;
+
+-- Seule porte d'entrée : l'auteur vient de la session, avec 20 avis par jour au plus.
+create function public.send_feedback(kind text, message text, page text, device text) returns void
+language plpgsql security definer set search_path = '' as $$
+declare me uuid := auth.uid();
+begin
+  if me is null then
+    raise exception 'Connexion requise' using errcode = '42501';
+  end if;
+  -- Verrou : deux envois simultanés ne contournent pas la limite.
+  perform 1 from public.profiles p where p.id = me for update;
+  if (select count(*) from public.user_feedback f
+      where f.user_id = me and f.created_at > now() - interval '1 day') >= 20 then
+    raise exception 'Trop d''avis envoyés' using errcode = '54000';
+  end if;
+  insert into public.user_feedback (user_id, kind, message, page, device)
+  values (me, send_feedback.kind, btrim(send_feedback.message),
+    nullif(left(send_feedback.page, 200), ''), nullif(left(send_feedback.device, 300), ''));
+end $$;
+
+create function public.list_feedback()
+returns table (id uuid, author text, kind text, message text, page text, device text, created_at timestamptz)
+language plpgsql stable security definer set search_path = '' as $$
+begin
+  if not private.is_admin() then
+    raise exception 'Réservé à l''administration' using errcode = '42501';
+  end if;
+  return query
+    select f.id, p.display_name, f.kind, f.message, f.page, f.device, f.created_at
+    from public.user_feedback f
+    join public.profiles p on p.id = f.user_id
+    order by f.created_at desc
+    limit 500;
+end $$;
+
+revoke execute on function
+  private.is_admin(), public.send_feedback(text, text, text, text), public.list_feedback()
+from public, anon;
+grant execute on function
+  public.send_feedback(text, text, text, text), public.list_feedback()
+to authenticated;
+
 -- Fichier généré par « npm run content:build » à partir de content/. Ne pas modifier à la main.
 select private.import_vocabulary(
   $contenu$[{"key":"wordfreq","name":"wordfreq","version":"3.1.1","url":"https://github.com/rspeer/wordfreq","license":"CC BY-SA 4.0","description":"Fréquence générale : Wikipédia, sous-titres (dont SUBTLEX), presse, livres et web."},{"key":"ngsl-spoken","name":"NGSL-Spoken","version":"1.2","url":"https://www.newgeneralservicelist.com/ngsl-spoken","license":"CC BY-SA 4.0","description":"Fréquence dans l'anglais parlé. Browne, C., Culligan, B. (2013)."},{"key":"cefr-j","name":"CEFR-J Wordlist","version":"1.5","url":"https://github.com/openlanguageprofiles/olp-en-cefrj","license":"Usage libre avec citation","description":"Niveaux A1 à B2. Yukio Tono, Tokyo University of Foreign Studies."},{"key":"octanove","name":"Octanove Vocabulary Profile","version":"1.0","url":"https://github.com/openlanguageprofiles/olp-en-cefrj","license":"CC BY-SA 4.0","description":"Niveaux C1 et C2. Octanove Labs."},{"key":"britfone","name":"Britfone","version":"3.0.1","url":"https://github.com/JoseLlarena/Britfone","license":"MIT","description":"Prononciation britannique."},{"key":"cmudict","name":"CMUdict","version":"0.7b","url":"https://github.com/cmusphinx/cmudict","license":"BSD","description":"Prononciation américaine. Carnegie Mellon University."},{"key":"redaction","name":"Rédaction Oz Vocab","version":"1","url":null,"license":"Oz Vocab","description":"Textes rédigés avec l'aide d'une IA, pas encore relus par un enseignant."}]$contenu$::jsonb,
@@ -2529,4 +2598,5 @@ insert into supabase_migrations.schema_migrations (version, name) values
   ('20261224090000', 'vocabulary_module'),
   ('20261224090100', 'placement_test'),
   ('20261225090000', 'spaced_review'),
-  ('20261226090000', 'grammar_module');
+  ('20261226090000', 'grammar_module'),
+  ('20261227090000', 'user_feedback');

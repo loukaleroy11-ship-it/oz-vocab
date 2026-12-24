@@ -26,4 +26,5 @@ export const PERSONAL_TABLES = {
   achievements: "code",
   offline_sync_queue: "client_operation_id",
   user_downloaded_content: "content_id",
+  user_feedback: "id",
 } as const;
