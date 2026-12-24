@@ -43,13 +43,15 @@ export async function proxy(request: NextRequest) {
 
   const { data } = await supabase.auth.getClaims();
   const isSignedIn = Boolean(data?.claims);
+  // Pendant un essai, on peut encore créer un compte ou se connecter au sien.
+  const hasAccount = isSignedIn && data?.claims.is_anonymous !== true;
   const { pathname, search } = request.nextUrl;
 
   let destination: URL | null = null;
   if (!isSignedIn && !isPublicPath(pathname)) {
     destination = new URL("/login", request.url);
     if (pathname !== "/dashboard") destination.searchParams.set("next", pathname + search);
-  } else if (isSignedIn && isGuestOnlyPath(pathname)) {
+  } else if (hasAccount && isGuestOnlyPath(pathname)) {
     destination = new URL("/dashboard", request.url);
   }
 

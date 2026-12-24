@@ -28,9 +28,11 @@ Les e-mails de test arrivent sur http://127.0.0.1:54324, jamais chez de vraies p
 2. **Base.** `npx supabase link`, puis `npx supabase db push --include-seed`, qui charge aussi les fiches
    et les questions. À relancer après chaque modification du contenu.
 3. **E-mails.** Dans Authentication > SMTP, renseigner un service d'envoi. L'envoi intégré à Supabase
-   ne livre qu'aux membres de l'équipe et se limite à 2 e-mails par heure.
+   ne livre qu'aux membres de l'équipe et se limite à 2 e-mails par heure. Pour un essai, une adresse
+   Gmail suffit (`smtp.gmail.com`, port 465, mot de passe d'application), avec 500 e-mails par jour au plus.
 4. **Modèles d'e-mail.** Dans Authentication > Email Templates, coller `supabase/templates/confirmation.html`
-   dans « Confirm signup » et `recovery.html` dans « Reset password ». Ne pas lancer
+   dans « Confirm sign up », `recovery.html` dans « Reset password » et `email_change.html` dans
+   « Change email address ». Sans eux, les liens ne marchent que dans le navigateur qui les a demandés. Ne pas lancer
    `supabase config push` sans relire `config.toml` : il contient les adresses de développement.
 5. **Mot de passe.** Dans Authentication, fixer la longueur minimale à 10.
 6. **Vercel.** Importer le dépôt et ajouter les deux variables.
@@ -44,6 +46,14 @@ toute personne qui a l'adresse peut ouvrir les pages publiques. Pour empêcher l
 désactiver « Allow new users to sign up » dans Supabase, Authentication, une fois les comptes de test créés.
 
 Pour ouvrir le site : réactiver les inscriptions, ajouter `SITE_PUBLIC=true` dans Vercel, puis redéployer.
+
+## Essai sans compte
+
+Le bouton « Essayer sans compte » n'apparaît que si Supabase l'autorise : dans Authentication >
+Sign In / Providers, activer « Allow anonymous sign-ins » et garder « Allow new users to sign up ».
+Avec les inscriptions fermées, Supabase refuse aussi les essais. Le bouton suit ce réglage en une
+minute environ. Limites : 30 essais par heure et par adresse IP (Supabase), 200 par jour en tout
+(base). Un essai sans visite pendant 30 jours est effacé, avec sa progression et ses avis.
 
 ## Sauvegardes
 

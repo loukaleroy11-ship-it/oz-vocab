@@ -20,6 +20,7 @@ site_url = "http://localhost:3000"
 additional_redirect_urls = ["http://localhost:3000/**"]
 jwt_expiry = 3600
 enable_refresh_token_rotation = true
+enable_anonymous_sign_ins = true # essai sans compte
 minimum_password_length = 10
 
 [auth.email]
@@ -30,6 +31,7 @@ max_frequency = "1s"
 
 [auth.rate_limit]
 email_sent = 100
+anonymous_users = 300
 
 [auth.email.template.confirmation]
 subject = "Confirme ton adresse e-mail"
@@ -38,3 +40,7 @@ content_path = "./supabase/templates/confirmation.html"
 [auth.email.template.recovery]
 subject = "Choisis un nouveau mot de passe"
 content_path = "./supabase/templates/recovery.html"
+
+[auth.email.template.email_change]
+subject = "Confirme ton adresse e-mail"
+content_path = "./supabase/templates/email_change.html"

@@ -11,6 +11,7 @@ const MESSAGES: Record<string, string> = {
   email_address_not_authorized: "L'envoi d'e-mails n'est pas encore ouvert à cette adresse.",
   signup_disabled: "Les inscriptions sont fermées pour le moment.",
   user_already_exists: "Un compte existe déjà avec cette adresse. Connecte-toi.",
+  email_exists: "Un compte existe déjà avec cette adresse. Connecte-toi.",
 };
 
 /** Traduit une erreur Supabase Auth en message utile, sans détail technique. */

@@ -11,6 +11,7 @@ import { isAdmin } from "@/modules/feedback/queries";
 import { GoalsForm } from "@/modules/goals/goals-form";
 import { getGoals } from "@/modules/goals/queries";
 import { PreferencesForm, ProfileForm } from "@/modules/profile/profile-forms";
+import { EndTrial } from "@/modules/trial/end-trial";
 import { getAccount } from "@/modules/profile/queries";
 
 export const metadata: Metadata = { title: "Profil" };
@@ -24,7 +25,7 @@ export default async function ProfilePage() {
   ]);
   return (
     <>
-      <PageHeader title="Profil" description={account.email} />
+      <PageHeader title="Profil" description={account.isTrial ? "Essai sans compte" : account.email} />
       <div className="space-y-6">
         {admin && (
           <Panel title="Administration" description="Les avis envoyés par les personnes qui testent le site.">
@@ -46,27 +47,32 @@ export default async function ProfilePage() {
         <Panel title="Préférences">
           <PreferencesForm account={account} />
         </Panel>
-        <Panel title="Mot de passe">
-          <ChangePasswordForm email={account.email} />
-        </Panel>
+        {!account.isTrial && (
+          <Panel title="Mot de passe">
+            <ChangePasswordForm email={account.email} />
+          </Panel>
+        )}
         <Panel
           title="Mes données"
-          description="Télécharge tout ce qu'Oz Vocab a enregistré sur toi, ou efface ton compte."
+          description={`Télécharge tout ce qu'Oz Vocab a enregistré sur toi, ou efface ${account.isTrial ? "ton essai" : "ton compte"}.`}
         >
           <div className="space-y-5">
             <a href="/api/account/export" download className={buttonClass("secondary")}>
               <Download aria-hidden className="size-5" />
               Télécharger mes données
             </a>
-            <DeleteAccount email={account.email} />
+            {account.isTrial ? <EndTrial /> : <DeleteAccount email={account.email} />}
           </div>
         </Panel>
-        <form action={signOut}>
-          <Button type="submit" variant="secondary">
-            <LogOut aria-hidden className="size-5" />
-            Se déconnecter
-          </Button>
-        </form>
+        {/* Se déconnecter d'un essai le rendrait introuvable : on propose de l'effacer, plus haut. */}
+        {!account.isTrial && (
+          <form action={signOut}>
+            <Button type="submit" variant="secondary">
+              <LogOut aria-hidden className="size-5" />
+              Se déconnecter
+            </Button>
+          </form>
+        )}
       </div>
     </>
   );

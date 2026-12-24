@@ -8,6 +8,7 @@
 | 2 | Comptes, profil, tableau de bord, navigation, design | Faite |
 | 3 | Vocabulaire : fiches, fréquence, niveaux, écoute, mots personnels | Faite, avec 204 fiches |
 | 3 bis | Test de niveau adaptatif : vocabulaire, grammaire, lecture | Fait |
+| 3 ter | Essai sans compte, transformable en compte sans perdre la progression | Fait |
 | 4 | Révision espacée : sessions de 20 mots, algorithme adaptatif, bilan | Faite |
 | 5 | Grammaire et conjugaison : 29 leçons, 346 exercices, 80 verbes irréguliers | Faite |
 | 6 | Professeur IA, à l'écrit et à la voix, propositions pour les mots personnels | À faire |

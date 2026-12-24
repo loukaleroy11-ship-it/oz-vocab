@@ -89,6 +89,7 @@ vrais élèves. La correction se fait dans la base : le navigateur ne reçoit ja
 | Profil, préférences, objectifs | Lit et modifie les siens | Pareil |
 | Autres données personnelles | Lit les siennes | Pareil |
 | Avis envoyés | Lit les siens, 20 envois par jour au plus | L'administrateur les lit tous, l'éditeur non |
+| Essais sans compte | Mêmes droits qu'un compte sur ses propres données | Effacés après 30 jours sans visite, 200 ouvertures par jour au plus |
 | Contenu publié | Lit | Lit et modifie |
 | Brouillons, versions | Aucun accès | Lit et modifie (versions : lecture) |
 | Réponses du test de positionnement | Aucun accès | Aucun accès par l'API |

@@ -7,7 +7,7 @@ const MAILBOX = "http://127.0.0.1:54324/api/v1";
 export const PASSWORD = "une phrase de test";
 export const newEmail = () => `test-${randomUUID()}@example.com`;
 
-export async function readLink(request: APIRequestContext, email: string, type: "email" | "recovery") {
+export async function readLink(request: APIRequestContext, email: string, type: "email" | "email_change" | "recovery") {
   let link = "";
   await expect
     .poll(
@@ -16,7 +16,7 @@ export async function readLink(request: APIRequestContext, email: string, type: 
         for (const { ID } of (await search.json()).messages) {
           const { HTML } = await (await request.get(`${MAILBOX}/message/${ID}`)).json();
           const href = /href="([^"]*\/auth\/confirm[^"]*)"/.exec(HTML)?.[1].replaceAll("&amp;", "&");
-          if (href?.includes(`type=${type}`)) link = href;
+          if (href?.endsWith(`type=${type}`)) link = href;
         }
         return link;
       },

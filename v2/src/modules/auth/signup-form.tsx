@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Field } from "@/components/ui/field";
 import { openFresh } from "@/lib/open-fresh";
@@ -11,19 +11,39 @@ import { PASSWORD_MIN_LENGTH, signupSchema } from "./schema";
 import { createClient } from "@/lib/supabase/client";
 import { useAuthForm } from "./use-auth-form";
 
-export function SignupForm() {
+/** Pendant un essai, le compte anonyme reçoit un e-mail et un mot de passe : la progression suit. */
+export function SignupForm({ isTrial }: { isTrial: boolean }) {
   const [sentTo, setSentTo] = useState<string>();
   const form = useAuthForm(signupSchema, async (supabase, values) => {
+    const emailRedirectTo = `${window.location.origin}/auth/callback`;
+    if (isTrial) {
+      const result = await supabase.auth.updateUser(values, { emailRedirectTo });
+      if (result.data.user?.is_anonymous === false) {
+        await supabase.auth.refreshSession();
+        openFresh("/dashboard");
+      } else if (!result.error) setSentTo(values.email);
+      return result;
+    }
     const result = await supabase.auth.signUp({
       ...values,
-      options: { emailRedirectTo: `${window.location.origin}/auth/callback` },
+      options: { emailRedirectTo },
     });
     if (result.data.session) openFresh("/onboarding");
     else if (!result.error) setSentTo(values.email);
     return result;
   });
 
-  if (sentTo) return <CheckInbox email={sentTo} />;
+  // L'adresse a pu être confirmée dans un autre navigateur : cet appareil l'apprend ici.
+  useEffect(() => {
+    if (!isTrial) return;
+    void createClient()
+      .auth.refreshSession()
+      .then(({ data }) => {
+        if (data.user && !data.user.is_anonymous) openFresh("/dashboard");
+      });
+  }, [isTrial]);
+
+  if (sentTo) return <CheckInbox email={sentTo} type={isTrial ? "email_change" : "signup"} />;
 
   return (
     <form method="post" noValidate onSubmit={form.onSubmit} className="space-y-5">
@@ -55,13 +75,13 @@ export function SignupForm() {
   );
 }
 
-function CheckInbox({ email }: { email: string }) {
+function CheckInbox({ email, type }: { email: string; type: "signup" | "email_change" }) {
   const [resend, setResend] = useState<{ tone: "success" | "error"; text: string }>();
   const [pending, setPending] = useState(false);
 
   async function sendAgain() {
     setPending(true);
-    const { error } = await createClient().auth.resend({ type: "signup", email });
+    const { error } = await createClient().auth.resend({ type, email });
     setResend(
       error
         ? { tone: "error", text: authErrorMessage(error) }

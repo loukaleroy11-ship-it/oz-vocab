@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { AuthCard } from "@/modules/auth/auth-card";
-import { ConfirmLink } from "@/modules/auth/confirm-link";
+import { ConfirmLink, type LinkType } from "@/modules/auth/confirm-link";
 
 export const metadata: Metadata = {
   title: "Confirmation",
@@ -9,9 +9,12 @@ export const metadata: Metadata = {
   referrer: "no-referrer",
 };
 
+const LINK_TYPES: LinkType[] = ["email", "email_change", "recovery"];
+
 export default async function ConfirmPage({ searchParams }: PageProps<"/auth/confirm">) {
-  const { token_hash: tokenHash, type } = await searchParams;
-  if (typeof tokenHash !== "string" || (type !== "email" && type !== "recovery")) {
+  const { token_hash: tokenHash, type: typeParam } = await searchParams;
+  const type = LINK_TYPES.find((known) => known === typeParam);
+  if (typeof tokenHash !== "string" || !type) {
     redirect("/login?link=invalid");
   }
   return (

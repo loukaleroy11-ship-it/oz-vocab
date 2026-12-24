@@ -37,6 +37,7 @@ export const getAccount = cache(async () => {
   return {
     id: user.id,
     email: user.email,
+    isTrial: user.isTrial,
     displayName: row.display_name ?? "",
     learningReason: row.learning_reason ?? "",
     interests: row.interests,

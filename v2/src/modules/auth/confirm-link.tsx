@@ -8,11 +8,13 @@ import { createClient } from "@/lib/supabase/client";
 import { TextLink } from "./auth-card";
 import { authErrorMessage } from "./errors";
 
+export type LinkType = "email" | "email_change" | "recovery";
+
 /**
  * Valide un lien reçu par e-mail. Un bouton est nécessaire : certaines
  * messageries ouvrent les liens à l'avance, ce qui les userait avant l'utilisateur.
  */
-export function ConfirmLink({ tokenHash, type }: { tokenHash: string; type: "email" | "recovery" }) {
+export function ConfirmLink({ tokenHash, type }: { tokenHash: string; type: LinkType }) {
   const [error, setError] = useState<string>();
   const [pending, setPending] = useState(false);
 

@@ -22,6 +22,14 @@ export default function PrivacyPage() {
           </p>
         </section>
         <section>
+          <h2 className="text-xl font-semibold">Si tu essaies sans compte</h2>
+          <p className="mt-1">
+            Aucune adresse e-mail n&apos;est demandée. Le reste est enregistré de la même façon, et un
+            cookie garde ton essai sur cet appareil. Sans visite pendant 30 jours, l&apos;essai et tout
+            ce qu&apos;il contient sont effacés. Tu peux aussi l&apos;effacer toi-même dans ton profil.
+          </p>
+        </section>
+        <section>
           <h2 className="text-xl font-semibold">À quoi ça sert</h2>
           <p className="mt-1">
             À adapter ton apprentissage et à le retrouver sur tous tes appareils. Tes avis servent à
