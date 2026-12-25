@@ -41,7 +41,7 @@ test("filtrer le catalogue, lire une fiche et l'ajouter à sa liste", async ({ p
   await expect(page.getByRole("button", { name: "Apprendre ce mot" })).toBeVisible();
 });
 
-test("écouter un mot avec son enregistrement, sans voix sur l'appareil", async ({ page, browserName }) => {
+test("écouter un mot avec son enregistrement, sans voix sur l'appareil", async ({ page }) => {
   await page.addInitScript(() => {
     Object.defineProperty(window, "speechSynthesis", { value: { getVoices: () => [] } });
     const played: string[] = [];
@@ -50,6 +50,7 @@ test("écouter un mot avec son enregistrement, sans voix sur l'appareil", async 
     HTMLMediaElement.prototype.play = function () {
       const path = new URL(this.src).pathname;
       this.addEventListener("ended", () => played.push(path), { once: true });
+      this.addEventListener("error", () => played.push(`${path} : ${this.error?.message}`), { once: true });
       return play.call(this);
     };
   });
@@ -61,19 +62,19 @@ test("écouter un mot avec son enregistrement, sans voix sur l'appareil", async 
   const played = () => page.evaluate(() => (window as unknown as { played: string[] }).played);
   const listenTo = async (button: string, text: string, accent: string) => {
     const path = `/audio/${accent}/${recordingKey(text)}.mp3`;
-    const response = page.waitForResponse((candidate) => candidate.url().endsWith(path));
+    // Safari n'accepte un son que si le serveur sait en envoyer un morceau.
+    const piece = await page.request.get(path, { headers: { Range: "bytes=0-1" } });
+    expect(piece.status()).toBe(206);
+    expect(piece.headers()["content-type"]).toBe("audio/mpeg");
     await page.getByRole("button", { name: button }).click();
-    expect([200, 206]).toContain((await response).status());
-    // Le son va jusqu'au bout. Le Safari de test ne sait pas toujours lire le MP3.
-    if (browserName === "chromium") await expect.poll(played, { timeout: 10_000 }).toContain(path);
+    // Le son va jusqu'au bout.
+    await expect.poll(played, { timeout: 10_000 }).toContain(path);
   };
   await listenTo("Écouter avec l'accent britannique", "beach", "en-GB");
   await listenTo("Écouter avec l'accent américain", "beach", "en-US");
   await listenTo("Écouter : Let's go to the beach!", "Let's go to the beach!", "en-GB");
-  if (browserName === "chromium") {
-    await page.getByRole("button", { name: "Écouter avec l'accent australien" }).click();
-    await expect(page.getByText("tu entends l'accent britannique")).toBeVisible();
-  }
+  await page.getByRole("button", { name: "Écouter avec l'accent australien" }).click();
+  await expect(page.getByText("tu entends l'accent britannique")).toBeVisible();
 });
 
 test("ajouter, modifier et supprimer un mot personnel", async ({ page }) => {
