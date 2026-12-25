@@ -3,6 +3,7 @@ import { buttonClass } from "@/components/ui/button";
 import { Logo } from "@/components/ui/logo";
 import { getSessionUser } from "@/lib/session";
 import { TextLink } from "@/modules/auth/auth-card";
+import { SwitchUser } from "@/modules/auth/switch-user";
 import { isTrialOpen } from "@/modules/trial/queries";
 import { TrialButton } from "@/modules/trial/trial-button";
 
@@ -47,6 +48,7 @@ export default async function HomePage() {
               </Link>
             )}
             {!user && trialOpen && <TrialButton />}
+            {user && <SwitchUser isTrial={user.isTrial} />}
           </div>
         </section>
         <section className="grid gap-8 border-t border-line py-12 sm:grid-cols-3">

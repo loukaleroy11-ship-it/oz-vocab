@@ -9,3 +9,10 @@ export async function signOut() {
   await supabase.auth.signOut({ scope: "local" });
   redirect("/login");
 }
+
+/** Laisse la place à une autre personne : l'accueil propose alors tous les choix. */
+export async function switchUser() {
+  const supabase = await createClient();
+  await supabase.auth.signOut({ scope: "local" });
+  redirect("/");
+}

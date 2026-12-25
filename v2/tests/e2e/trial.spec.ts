@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { expectNoOverflow, logIn, newEmail, onboard, PASSWORD, readLink } from "./helpers";
+import { expectNoOverflow, logIn, newEmail, onboard, PASSWORD, readLink, signUp } from "./helpers";
 
 test("essayer sans compte, puis garder sa progression dans un compte", async ({ page, browser }) => {
   await page.goto("/");
@@ -56,6 +56,37 @@ test("essayer sans compte, puis garder sa progression dans un compte", async ({ 
   await logIn(otherPage, email);
   await expect(otherPage.getByRole("heading", { name: "Bonjour Zoé" })).toBeVisible();
   await otherDevice.close();
+});
+
+test("laisser la place à une autre personne sur le même appareil", async ({ page }) => {
+  // Un essai : on prévient avant de perdre la progression.
+  await page.goto("/");
+  await page.getByRole("button", { name: "Essayer sans compte" }).click();
+  await page.waitForURL("/onboarding");
+  await onboard(page, "Inès");
+  await page.goto("/");
+  await page.getByRole("button", { name: "Changer d'utilisateur" }).click();
+  await expect(page.getByText("sa progression sera perdue")).toBeVisible();
+  await expectNoOverflow(page);
+  await page.getByRole("button", { name: "Annuler" }).click();
+  await page.goto("/dashboard");
+  await expect(page.getByRole("heading", { name: "Bonjour Inès" })).toBeVisible();
+  await page.goto("/");
+  await page.getByRole("button", { name: "Changer d'utilisateur" }).click();
+  await page.getByRole("button", { name: "Continuer sans garder" }).click();
+  await expect(page.getByRole("button", { name: "Essayer sans compte" })).toBeVisible();
+
+  // Un compte : il se retrouve en se reconnectant, et rien n'en reste pour la personne suivante.
+  const email = newEmail();
+  await signUp(page, email);
+  await onboard(page, "Jade");
+  await page.goto("/");
+  await page.getByRole("button", { name: "Changer d'utilisateur" }).click();
+  await expect(page.getByRole("link", { name: "Créer mon compte" })).toBeVisible();
+  await page.goto("/dashboard");
+  await expect(page).toHaveURL(/\/login/);
+  await logIn(page, email);
+  await expect(page.getByRole("heading", { name: "Bonjour Jade" })).toBeVisible();
 });
 
 test("un essai s'efface depuis le profil", async ({ page }) => {
