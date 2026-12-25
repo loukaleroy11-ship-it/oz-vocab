@@ -3,6 +3,7 @@
 import { createHash } from "node:crypto";
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
+import { recordingKey } from "../src/modules/vocabulary/recording-key.mjs";
 import { parseBlocks, readSection, splitPair, withContractions } from "./content-parser.mjs";
 import { fromBritfone, fromCmudict } from "./ipa.mjs";
 
@@ -398,8 +399,27 @@ select private.import_grammar(
 `,
 );
 
+// Textes à enregistrer : tout ce qu'un bouton « Écouter » peut lire. Voir content/README.md.
+const spoken = new Map();
+const say = (text, ipa = {}) => spoken.set(recordingKey(text), { text, ...ipa });
+for (const { examples } of [...words.flatMap(({ senses }) => senses), ...lessons.map(({ content }) => content)]) {
+  examples.forEach(({ en }) => say(en));
+}
+for (const { base, past, participle } of verbs) say(`${base}, ${past[0]}, ${participle[0]}`);
+for (const { lemma, pronunciations } of words) {
+  say(lemma, Object.fromEntries(pronunciations.map(({ accent, ipa }) => [accent, ipa])));
+}
+const texts = new Set([...spoken.values()].map(({ text }) => text));
+if (texts.size !== spoken.size) throw new Error("Deux textes à enregistrer ont le même nom de fichier");
+writeFileSync(
+  `${root}content/recordings.json`,
+  `${JSON.stringify(Object.fromEntries([...spoken].sort(([a], [b]) => (a < b ? -1 : 1))), null, 1)}\n`,
+);
+writeFileSync(`${root}src/modules/vocabulary/recorded.json`, `${JSON.stringify([...spoken.keys()].sort())}\n`);
+
 const count = (items, key) =>
   Object.entries(Object.groupBy(items, (item) => item[key])).map(([name, group]) => `${name} ${group.length}`).join(", ");
 console.log(`${words.length} fiches : ${count(words, "level")}`);
 console.log(`${questions.length} questions : ${count(questions, "level")}`);
 console.log(`${lessons.length} leçons, ${exerciseIds.length} exercices, ${verbs.length} verbes irréguliers`);
+console.log(`${spoken.size} textes à enregistrer (python scripts/record-audio.py)`);

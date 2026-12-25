@@ -74,3 +74,20 @@ Il faut au moins six exercices. À la place des `a:`, on peut mettre `ok: répon
 une réponse écrite, ou remplacer `q:` par `order: phrase` pour des mots à remettre dans l'ordre. Dans
 ce cas, `ok:` donne les autres ordres acceptés. Les formes contractées et complètes sont ajoutées
 automatiquement. Les exercices sur les verbes irréguliers viennent de `irregular-verbs.tsv`.
+
+## Les enregistrements
+
+`npm run content:build` liste dans `recordings.json` chaque texte que l'application fait écouter. Après
+un ajout, créer les fichiers audio manquants, puis les ajouter au dépôt :
+
+```bash
+python3.12 -m venv .venv-audio
+.venv-audio/bin/pip install kokoro-onnx faster-whisper scipy "misaki[en]" "torch<2.9" \
+  https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+.venv-audio/bin/python scripts/record-audio.py kokoro-v1.0.onnx voices-v1.0.bin
+```
+
+Les deux derniers fichiers viennent de https://github.com/thewh1teagle/kokoro-onnx/releases. Il faut
+aussi `ffmpeg`. Un mot seul suit la prononciation affichée sur sa fiche. Chaque
+enregistrement est vérifié par reconnaissance vocale ; ceux marqués « À ÉCOUTER » demandent une oreille. Pour refaire un
+enregistrement, supprimer son fichier et relancer. `npm test` échoue si un enregistrement manque.

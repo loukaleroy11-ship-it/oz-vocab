@@ -67,7 +67,7 @@ export function PreferencesForm({ account }: { account: Account }) {
       />
       <ChoiceGroup
         legend="Accent préféré"
-        hint="Il servira dès que la prononciation sera disponible, avec le vocabulaire."
+        hint="C'est l'accent des boutons « Écouter »."
         name="accent"
         options={ACCENTS}
         defaultValue={account.accent}

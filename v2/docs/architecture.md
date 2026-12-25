@@ -60,9 +60,11 @@ Autres protections :
 
 ## Prononciation
 
-L'écoute utilise les voix installées sur l'appareil : c'est gratuit et cela fonctionne sans
-connexion. Si l'accent demandé manque, la fiche dit lequel est lu à la place. Des enregistrements
-pourront les remplacer grâce à `vocabulary_pronunciations.audio_path`.
+Tout ce que le catalogue et les leçons font écouter a un enregistrement britannique et un américain
+dans `public/audio/`, créés par `scripts/record-audio.py` avec une voix de synthèse libre (Kokoro-82M,
+Apache 2.0). Le site ne dépend donc pas des voix de l'appareil, absentes ou muettes chez beaucoup de
+gens. Celles-ci restent utilisées pour l'accent australien, quand il existe, et pour les mots
+personnels. Si l'accent demandé manque, la page dit lequel est lu à la place.
 
 ## Règles pour l'IA (phase 6)
 

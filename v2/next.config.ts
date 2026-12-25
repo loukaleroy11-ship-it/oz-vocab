@@ -19,6 +19,8 @@ const nextConfig: NextConfig = {
   },
   async headers() {
     return [
+      // Une semaine : un enregistrement refait remplace l'ancien sans changer de nom.
+      { source: "/audio/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=604800" }] },
       {
         source: "/:path*",
         headers: [

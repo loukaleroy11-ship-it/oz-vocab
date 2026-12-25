@@ -9,12 +9,12 @@ import { speak, useVoices } from "./speech";
 export function useListen() {
   useVoices();
   const [message, setMessage] = useState("");
-  const listen = (text: string, accent: Accent) => {
-    const result = speak(text, accent);
+  const listen = async (text: string, accent: Accent) => {
+    const result = await speak(text, accent);
     if ("problem" in result) setMessage(result.problem);
     else if (result.accent !== accent) {
       setMessage(
-        `Pas de voix avec l'accent ${ACCENT_LABELS[accent]} sur cet appareil : tu entends l'accent ${ACCENT_LABELS[result.accent]}.`,
+        `L'accent ${ACCENT_LABELS[accent]} n'est pas disponible ici : tu entends l'accent ${ACCENT_LABELS[result.accent]}.`,
       );
     } else setMessage("");
   };

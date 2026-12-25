@@ -1,3 +1,4 @@
+import { recordingKey } from "../../src/modules/vocabulary/recording-key.mjs";
 import { expect, test } from "@playwright/test";
 import { expectNoOverflow, newEmail, onboard, signUp } from "./helpers";
 
@@ -40,43 +41,39 @@ test("filtrer le catalogue, lire une fiche et l'ajouter à sa liste", async ({ p
   await expect(page.getByRole("button", { name: "Apprendre ce mot" })).toBeVisible();
 });
 
-test("écouter un mot avec l'accent demandé, ou savoir pourquoi c'est impossible", async ({ page }) => {
-  // Voix simulées : les navigateurs de test n'en ont pas toujours.
+test("écouter un mot avec son enregistrement, sans voix sur l'appareil", async ({ page, browserName }) => {
   await page.addInitScript(() => {
-    const spoken: string[] = [];
-    let voices = [{ lang: "en-GB", name: "Test", localService: true, default: true, voiceURI: "test" }];
-    Object.assign(window, { spoken, removeVoices: () => (voices = []) });
-    Object.defineProperty(window, "speechSynthesis", {
-      value: {
-        getVoices: () => voices,
-        cancel: () => {},
-        speak: (utterance: { text: string; lang: string }) => spoken.push(`${utterance.lang} ${utterance.text}`),
-        addEventListener: () => {},
-        removeEventListener: () => {},
-      },
-    });
-    Object.defineProperty(window, "SpeechSynthesisUtterance", {
-      value: class {
-        constructor(public text: string) {}
-      },
-    });
+    Object.defineProperty(window, "speechSynthesis", { value: { getVoices: () => [] } });
+    const played: string[] = [];
+    Object.assign(window, { played });
+    const play = HTMLMediaElement.prototype.play;
+    HTMLMediaElement.prototype.play = function () {
+      const path = new URL(this.src).pathname;
+      this.addEventListener("ended", () => played.push(path), { once: true });
+      return play.call(this);
+    };
   });
   await signUp(page, newEmail());
   await onboard(page, "Farid");
   await page.goto("/vocabulary?q=beach");
   await page.getByRole("link", { name: /^beach/ }).click();
 
-  await page.getByRole("button", { name: "Écouter avec l'accent britannique" }).click();
-  await page.getByRole("button", { name: "Écouter : Let's go to the beach!" }).click();
-  expect(await page.evaluate(() => (window as unknown as { spoken: string[] }).spoken)).toEqual([
-    "en-GB beach",
-    "en-GB Let's go to the beach!",
-  ]);
-  await page.getByRole("button", { name: "Écouter avec l'accent australien" }).click();
-  await expect(page.getByText("tu entends l'accent britannique")).toBeVisible();
-  await page.evaluate(() => (window as unknown as { removeVoices: () => void }).removeVoices());
-  await page.getByRole("button", { name: "Écouter avec l'accent australien" }).click();
-  await expect(page.getByText("Aucune voix anglaise n'est installée")).toBeVisible();
+  const played = () => page.evaluate(() => (window as unknown as { played: string[] }).played);
+  const listenTo = async (button: string, text: string, accent: string) => {
+    const path = `/audio/${accent}/${recordingKey(text)}.mp3`;
+    const response = page.waitForResponse((candidate) => candidate.url().endsWith(path));
+    await page.getByRole("button", { name: button }).click();
+    expect([200, 206]).toContain((await response).status());
+    // Le son va jusqu'au bout. Le Safari de test ne sait pas toujours lire le MP3.
+    if (browserName === "chromium") await expect.poll(played, { timeout: 10_000 }).toContain(path);
+  };
+  await listenTo("Écouter avec l'accent britannique", "beach", "en-GB");
+  await listenTo("Écouter avec l'accent américain", "beach", "en-US");
+  await listenTo("Écouter : Let's go to the beach!", "Let's go to the beach!", "en-GB");
+  if (browserName === "chromium") {
+    await page.getByRole("button", { name: "Écouter avec l'accent australien" }).click();
+    await expect(page.getByText("tu entends l'accent britannique")).toBeVisible();
+  }
 });
 
 test("ajouter, modifier et supprimer un mot personnel", async ({ page }) => {
