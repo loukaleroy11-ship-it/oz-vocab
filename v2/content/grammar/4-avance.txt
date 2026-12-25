@@ -1,0 +1,464 @@
+# conditionals | structure | B1 | Les conditionnels | Conditionals
+fr: Une phrase avec if a deux parties. Le temps employé après if dépend de la probabilité : présent pour une condition possible, prétérit pour une situation imaginaire, past perfect pour un passé que l'on ne peut plus changer.
+en: Conditionals talk about real, imaginary or impossible situations and their results.
+rule: Toujours vrai : if + présent, présent = If you heat ice, it melts.
+rule: Possible : if + présent, will = If it rains, we'll stay at home.
+rule: Imaginaire : if + prétérit, would = If I had more time, I would travel.
+rule: Passé impossible à changer : if + had + participe, would have + participe = If I had known, I would have called.
+ex: What would you do if you won the lottery? = Que ferais-tu si tu gagnais au loto ?
+ex: If I were you, I'd accept. = À ta place, j'accepterais.
+err: If I will see him, I'll tell him. = If I see him, I'll tell him. = Après if, on met le présent, pas will.
+err: If I would have money, I'd buy it. = If I had money, I'd buy it. = Après if, on met le prétérit, pas would.
+--
+d: 1
+ask: Complète la phrase.
+q: If you ___ now, you'll catch the bus.
+a: leave
+a: will leave
+a: left
+why: Condition possible : présent après if.
+--
+d: 1
+ask: Complète la phrase.
+q: If I had a car, I ___ to work.
+a: would drive
+a: will drive
+a: drove
+why: Situation imaginaire : would dans l'autre partie.
+--
+d: 2
+ask: Mets le verbe à la bonne forme.
+q: If I ___ (know) the answer, I would tell you.
+ok: knew
+why: Situation imaginaire : prétérit après if.
+--
+d: 2
+ask: Complète la phrase.
+q: If I ___ you, I'd talk to her.
+a: were
+a: am
+a: would be
+why: If I were you est la forme habituelle pour conseiller.
+--
+d: 3
+ask: Complète la phrase.
+q: If we had left earlier, we ___ the train.
+a: wouldn't have missed
+a: wouldn't miss
+a: won't miss
+why: Passé impossible à changer : would have + participe passé.
+--
+d: 3
+ask: Mets le verbe à la bonne forme.
+q: If she ___ (study) more, she would have passed.
+ok: had studied ; she'd studied ; 'd studied
+why: Condition passée non réalisée : had + participe passé.
+
+# passive | structure | B1 | La voix passive | The passive
+fr: Le passif met en avant ce qui subit l'action, quand on ignore ou que l'on ne précise pas qui l'a faite. Il se forme avec be au temps voulu et le participe passé.
+en: Use the passive when the action matters more than the person who does it.
+rule: Présent : am / is / are + participe passé = English is spoken here.
+rule: Prétérit : was / were + participe passé = The bridge was built in 1932.
+rule: Futur et modaux : will be, can be + participe passé = The work will be finished soon.
+rule: By introduit celui qui agit = The book was written by a doctor.
+ex: My bike was stolen last night. = On m'a volé mon vélo hier soir.
+ex: Lunch is served at noon. = Le déjeuner est servi à midi.
+err: The house built in 1900. = The house was built in 1900. = Il faut be avant le participe passé.
+err: This song was wrote by her. = This song was written by her. = Il faut le participe passé, pas le prétérit.
+--
+d: 1
+ask: Complète la phrase.
+q: Coffee ___ in Brazil.
+a: is grown
+a: grows by
+a: is growing
+why: Présent passif : is + participe passé.
+--
+d: 1
+ask: Complète la phrase.
+q: The letters ___ yesterday.
+a: were sent
+a: was sent
+a: sent
+why: Pluriel, au passé : were + participe passé.
+--
+d: 2
+ask: Mets le verbe au passif, au prétérit.
+q: This photo ___ (take) in 1950.
+ok: was taken
+why: Was, puis le participe passé taken.
+--
+d: 2
+ask: Remets les mots dans l'ordre.
+order: the car was repaired by my uncle.
+why: Sujet, be, participe passé, puis by.
+--
+d: 3
+ask: Complète la phrase.
+q: The results will ___ tomorrow.
+a: be announced
+a: announce
+a: been announced
+why: Après will : be + participe passé.
+--
+d: 3
+ask: Mets la phrase au passif.
+q: Someone cleans the rooms every day. The rooms ___ every day.
+ok: are cleaned
+why: Les chambres deviennent le sujet : are + participe passé.
+
+# reported-speech | structure | B2 | Le discours indirect | Reported speech
+fr: Pour rapporter des paroles au passé, on recule en général le temps d'un cran : le présent devient prétérit, will devient would. Les pronoms et les repères de temps changent aussi. Tell est suivi de la personne, say ne l'est pas.
+en: To report what someone said, move the verb one step back in the past.
+rule: Présent, prétérit = « I'm tired. » He said he was tired.
+rule: Prétérit ou present perfect, past perfect = « I lost it. » She said she had lost it.
+rule: Will, would ; can, could = « I'll help. » He said he would help.
+rule: Tell + personne, say sans personne = She told me. She said that.
+rule: Question : ordre normal, avec if si la réponse est oui ou non = He asked if I was ready.
+rule: Ordre : tell ou ask + personne + to + verbe = She told me to wait.
+ex: He said he didn't know. = Il a dit qu'il ne savait pas.
+ex: They asked me where I lived. = Ils m'ont demandé où j'habitais.
+err: She said me that it was late. = She told me that it was late. = Avec une personne : tell.
+err: He asked me where did I live. = He asked me where I lived. = Dans une question rapportée, l'ordre est celui d'une phrase normale.
+--
+d: 1
+ask: Complète la phrase.
+q: Tom ___ me that he was busy.
+a: told
+a: said
+a: asked
+why: Avec une personne juste après : tell.
+--
+d: 1
+ask: Rapporte ces paroles : « I like it. »
+q: She said she ___ it.
+a: liked
+a: likes to
+a: would like
+why: Le présent simple devient prétérit.
+--
+d: 2
+ask: Rapporte ces paroles : « I will call you. »
+q: He said he ___ call me.
+ok: would ; he'd ; 'd
+why: Will devient would.
+--
+d: 2
+ask: Rapporte cette question : « Are you hungry? »
+q: She asked me if I ___ hungry.
+ok: was
+why: Am ou are devient was avec I.
+--
+d: 3
+ask: Rapporte cette question : « Where do you work? »
+q: He asked me where I ___.
+a: worked
+a: do work
+a: did work
+why: Pas d'auxiliaire, et le présent devient prétérit.
+--
+d: 3
+ask: Rapporte cet ordre : « Don't touch it! »
+q: She told me ___ it.
+a: not to touch
+a: to not touching
+a: don't touch
+why: Ordre négatif : not to + verbe.
+--
+d: 3
+ask: Rapporte ces paroles : « I have finished. »
+q: He said he ___ (finish).
+ok: had finished ; he'd finished ; 'd finished
+why: Le present perfect devient past perfect.
+
+# complex-sentences | structure | B2 | Les structures complexes | Complex sentences
+fr: Pour relier deux idées dans une même phrase, l'anglais utilise des relatifs (who, which, that, whose), des mots d'opposition (although, despite) et des formes en -ing. Pour insister, on peut aussi placer un adverbe négatif en tête et inverser le sujet et l'auxiliaire.
+en: Use relative clauses, linking words and participles to join two ideas in one sentence.
+rule: Who pour une personne, which pour une chose, that pour les deux = The woman who called is my aunt.
+rule: Whose indique la possession = I met a man whose son is a pilot.
+rule: Which, entre virgules ou après une virgule, ajoute une information = Our house, which is very old, needs a new roof.
+rule: Although + phrase ; despite + nom ou -ing = Although it was late, we went out. Despite the rain, we went out.
+rule: Not only, never ou rarely en tête : auxiliaire avant le sujet = Never have I seen such a crowd.
+rule: Having + participe : une action terminée avant une autre = Having finished his work, he went home.
+ex: The book that I'm reading is about Australia. = Le livre que je lis parle de l'Australie.
+ex: Despite being tired, she kept working. = Bien qu'elle soit fatiguée, elle a continué à travailler.
+err: The man which lives here is a doctor. = The man who lives here is a doctor. = Pour une personne : who ou that.
+err: Despite it was cold, we swam. = Although it was cold, we swam. = Devant une phrase complète : although, pas despite.
+err: My car, that is red, is outside. = My car, which is red, is outside. = Dans une information ajoutée entre virgules : which, pas that.
+--
+d: 1
+ask: Complète la phrase.
+q: The teacher ___ helped me was very kind.
+a: who
+a: which
+a: whose
+why: Pour une personne qui fait l'action : who.
+--
+d: 1
+ask: Complète la phrase.
+q: ___ it was raining, they played outside.
+a: Although
+a: Despite
+a: Because of
+why: Une phrase complète suit : although.
+--
+d: 2
+ask: Complète la phrase.
+q: She has a friend ___ mother is a judge.
+a: whose
+a: who
+a: which
+why: La mère de cette amie : whose marque la possession.
+--
+d: 2
+ask: Mets le verbe à la bonne forme.
+q: Despite ___ (be) ill, he went to work.
+ok: being
+why: Après despite, le verbe prend -ing.
+--
+d: 2
+ask: Remets les mots dans l'ordre.
+order: the film that we saw was too long.
+why: Le nom, la relative « that we saw », puis le verbe principal.
+--
+d: 3
+ask: Complète la phrase.
+q: Rarely ___ such a good speech.
+a: have I heard
+a: I have heard
+a: I heard
+why: Rarely en tête de phrase : l'auxiliaire passe avant le sujet.
+--
+d: 3
+ask: Complète la phrase.
+q: ___ the letter, she put it back in the drawer.
+a: Having read
+a: Have read
+a: Having reading
+why: Une action terminée avant l'autre : having + participe passé.
+--
+d: 3
+ask: Complète la phrase.
+q: He missed his flight, ___ meant he had to buy a new ticket.
+a: which
+a: that
+a: what
+why: Après une virgule, which reprend toute l'idée qui précède.
+
+# idioms | style | B2 | Les expressions idiomatiques | Idioms
+fr: Une expression idiomatique a un sens que l'on ne devine pas en traduisant chaque mot. On l'apprend en entier, avec une situation. Le verbe se conjugue normalement, mais les autres mots changent rarement.
+en: An idiom has a meaning that is different from the meaning of its words. Learn it as a whole.
+rule: Le verbe se conjugue = It cost an arm and a leg.
+rule: Les autres mots restent fixes = It's a piece of cake.
+rule: Le possessif s'accorde avec la personne = She changed her mind. They changed their minds.
+rule: La plupart sont familières : à éviter dans un texte formel = I'm feeling a bit under the weather.
+use: Très facile = The test was a piece of cake.
+use: Très cher = The repairs cost an arm and a leg.
+use: Un peu malade = He's under the weather today.
+use: Très rarement = We eat out once in a blue moon.
+use: Dire la bonne chose = You hit the nail on the head.
+use: Révéler un secret = Don't let the cat out of the bag.
+ex: Let's call it a day. = Arrêtons-nous là pour aujourd'hui.
+ex: I'm broke until Friday. = Je suis fauché jusqu'à vendredi.
+err: It rains ropes. = It's pouring. = Une expression française ne se traduit pas mot à mot.
+err: It costs the eyes of the head. = It costs an arm and a leg. = L'image change d'une langue à l'autre.
+--
+d: 1
+ask: Que veut dire cette phrase ?
+q: The exam was a piece of cake. = It was very ___.
+a: easy
+a: long
+a: sweet
+why: A piece of cake se dit d'une chose très facile.
+--
+d: 1
+ask: Que veut dire cette phrase ?
+q: She's under the weather. = She's a little ___.
+a: ill
+a: wet
+a: angry
+why: Under the weather : pas très en forme, un peu malade.
+--
+d: 2
+ask: Complète l'expression.
+q: That watch cost an arm and a ___.
+a: leg
+a: hand
+a: head
+why: Cost an arm and a leg : coûter très cher.
+--
+d: 2
+ask: Mets le verbe à la bonne forme.
+q: It was a surprise party, but Leo ___ (let) the cat out of the bag yesterday.
+ok: let
+why: Le verbe se conjugue. Le prétérit de let est let.
+--
+d: 2
+ask: Complète l'expression.
+q: I see him once in a blue ___, maybe every two years.
+a: moon
+a: sky
+a: sea
+why: Once in a blue moon : très rarement.
+--
+d: 3
+ask: Complète la phrase.
+q: We've done enough for today. Let's ___.
+a: call it a day
+a: say it a day
+a: name the day
+why: Call it a day : s'arrêter de travailler pour aujourd'hui.
+--
+d: 3
+ask: Complète la phrase.
+q: You're exactly right. You've hit the ___ on the head.
+a: nail
+a: hammer
+a: point
+why: Hit the nail on the head : dire exactement ce qu'il fallait dire.
+
+# nuances | structure | C1 | Les nuances grammaticales | Shades of meaning
+fr: Deux formes correctes peuvent dire des choses différentes. Le choix entre -ing et to, entre some et any, ou entre deux modaux change le sens de la phrase.
+en: Two correct forms can have different meanings. Choose the one that says what you mean.
+rule: Stop + -ing : cesser ; stop + to : s'arrêter pour = He stopped smoking. He stopped to smoke.
+rule: Remember + -ing : un souvenir ; remember + to : ne pas oublier = I remember locking the door. Remember to lock the door.
+rule: Try + -ing : tester une solution ; try + to : faire un effort = Try restarting it. I tried to lift it.
+rule: Used to : habitude passée ; be used to + -ing : être habitué = I used to work at night. I'm used to working at night.
+rule: Few, little : presque pas ; a few, a little : quelques, un peu = Few people came. A few people came.
+rule: Must have : quasi-certitude ; might have : possibilité ; can't have : quasi-impossibilité = She must have left. She might have left. She can't have left.
+rule: Needn't have + participe : fait, mais inutile = You needn't have cooked. We've already eaten.
+ex: I'll never forget meeting her. = Je n'oublierai jamais notre rencontre.
+ex: Don't forget to call your mother. = N'oublie pas d'appeler ta mère.
+err: I'm used to get up early. = I'm used to getting up early. = Dans be used to, to est une préposition : le verbe prend -ing.
+err: He must to have forgotten. = He must have forgotten. = Après must, pas de to.
+--
+d: 1
+ask: Complète la phrase.
+q: Please remember ___ the windows before you leave.
+a: to close
+a: closing
+a: close
+why: Ne pas oublier de faire : remember to.
+--
+d: 1
+ask: Complète la phrase.
+q: I ___ live in Paris, but I moved in 2020.
+a: used to
+a: am used to
+a: use to
+why: Une situation passée qui a changé : used to + verbe.
+--
+d: 2
+ask: Mets le verbe à la bonne forme.
+q: She's a nurse, so she's used to ___ (work) at night.
+ok: working
+why: Be used to + -ing : être habitué à.
+--
+d: 2
+ask: Complète la phrase.
+q: We were thirsty, so we stopped ___ some water.
+a: to buy
+a: buying
+a: buy
+why: S'arrêter pour faire autre chose : stop to.
+--
+d: 2
+ask: Complète la phrase.
+q: The lecture was so difficult that ___ students understood it.
+a: few
+a: a few
+a: a little
+why: Presque aucun étudiant : few, sans a.
+--
+d: 3
+ask: Complète la phrase.
+q: The lights are off and nobody answers. They ___ gone out.
+a: must have
+a: can't have
+a: should have
+why: Tout l'indique, on est presque sûr : must have + participe passé.
+--
+d: 3
+ask: Complète la phrase.
+q: You ___ have bought milk. We already had plenty.
+a: needn't
+a: can't
+a: mustn't
+why: C'est fait, mais ce n'était pas nécessaire : needn't have.
+--
+d: 3
+ask: Mets le verbe à la bonne forme.
+q: I clearly remember ___ (meet) him for the first time in 2015.
+ok: meeting ; having met
+why: Un souvenir : remember + -ing.
+
+# registers | style | C1 | Les registres formel et informel | Formal and informal English
+fr: On ne parle pas à un ami comme on écrit à une administration. L'anglais formel évite les contractions, le vocabulaire familier et les ordres directs. L'anglais courant préfère les phrases courtes, les contractions et les phrasal verbs.
+en: Choose your words for the person you are talking to. Be polite and complete in formal English, short and relaxed with friends.
+rule: Formel : formes complètes ; courant : contractions = I am unable to attend. I can't come.
+rule: Verbe simple en formel, phrasal verb en courant = We received your request. We got your message.
+rule: Demande formelle : I would be grateful if you could = I would be grateful if you could reply by Friday.
+rule: Demande courante : can you, could you = Can you let me know by Friday?
+rule: Lettre : Dear Sir or Madam, Yours faithfully ; avec un nom : Dear Ms Lee, Yours sincerely = Dear Ms Lee, Thank you for your letter.
+use: S'excuser, en formel = We apologise for the delay.
+use: S'excuser, en courant = Sorry I'm late!
+use: Demander des informations, en formel = I am writing to enquire about the course.
+use: Demander des informations, en courant = Hi, I've got a question about the course.
+ex: I look forward to hearing from you. = Dans l'attente de votre réponse.
+ex: Talk to you soon! = À bientôt !
+err: I look forward to hear from you. = I look forward to hearing from you. = To est ici une préposition : le verbe prend -ing.
+err: Dear Ms Lee, gimme an answer. = Dear Ms Lee, could you please reply? = Gimme est très familier, à garder pour ses proches.
+--
+d: 1
+ask: Choisis la formule adaptée à un e-mail professionnel.
+q: ___, thank you for your message.
+a: Dear Mr Brown
+a: Hey Brown
+a: Hi mate
+why: Dear, puis le titre et le nom, convient à un message formel.
+--
+d: 1
+ask: Choisis la phrase adaptée à un ami.
+q: ___ later?
+a: Wanna grab a coffee
+a: Would you be available for a meeting
+a: Might I request your presence
+why: Wanna et grab a coffee sont familiers et naturels entre amis.
+--
+d: 2
+ask: Complète cette lettre formelle.
+q: We ___ for the inconvenience.
+a: apologise
+a: are so sorry guys
+a: feel bad
+why: Apologise est le verbe habituel pour s'excuser dans un texte formel.
+--
+d: 2
+ask: Mets le verbe à la bonne forme.
+q: I look forward to ___ (meet) you.
+ok: meeting
+why: Après look forward to, le verbe prend -ing.
+--
+d: 2
+ask: Complète cette demande formelle.
+q: I would be ___ if you could send me the form.
+a: grateful
+a: thanks
+a: cool
+why: I would be grateful if you could : une demande polie et formelle.
+--
+d: 3
+ask: Choisis le verbe le plus formel.
+q: Could you please ___ your order number?
+a: provide
+a: give us
+a: hand over
+why: Provide est plus formel que give.
+--
+d: 3
+ask: Termine une lettre qui commence par « Dear Ms Lee ».
+q: Yours ___,
+a: sincerely
+a: faithfully
+a: love
+why: Avec un nom : Yours sincerely. Avec Dear Sir or Madam : Yours faithfully.

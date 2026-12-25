@@ -1,0 +1,534 @@
+# v-a1-1 | vocabulary | A1 | Vie quotidienne
+ask: Choisis la bonne traduction.
+q: bread
+a: pain
+a: beurre
+a: lait
+a: fromage
+
+# v-a1-2 | vocabulary | A1 | Vie quotidienne
+ask: Choisis la bonne traduction.
+q: acheter
+a: to buy
+a: to sell
+a: to bring
+a: to build
+
+# v-a1-3 | vocabulary | A1 | Famille
+ask: Complète la phrase.
+q: My mother's sister is my ___.
+a: aunt
+a: uncle
+a: cousin
+a: daughter
+
+# v-a1-4 | vocabulary | A1 | Vie quotidienne
+ask: Complète la phrase.
+q: It's raining. Take your ___.
+a: umbrella
+a: sunglasses
+a: spoon
+a: pillow
+
+# v-a1-5 | vocabulary | A1 | Contraires
+ask: Quel est le contraire de ce mot ?
+q: cheap
+a: expensive
+a: small
+a: dirty
+a: slow
+
+# v-a2-1 | vocabulary | A2 | Voyage
+ask: Choisis la bonne traduction.
+q: luggage
+a: bagages
+a: billet
+a: langage
+a: retard
+
+# v-a2-2 | vocabulary | A2 | Vie quotidienne
+ask: Complète la phrase.
+q: I need to ___ some money from my friend. I'll give it back tomorrow.
+a: borrow
+a: lend
+a: spend
+a: earn
+
+# v-a2-3 | vocabulary | A2 | Santé
+ask: Choisis la bonne définition.
+q: healthy
+a: strong and not ill
+a: having a lot of money
+a: feeling very tired
+a: unable to hear
+
+# v-a2-4 | vocabulary | A2 | Voyage
+ask: Complète la phrase.
+q: Our flight was ___ because of the storm, so we waited five hours.
+a: delayed
+a: arrived
+a: crowded
+a: borrowed
+
+# v-a2-5 | vocabulary | A2 | Phrasal verbs
+ask: Complète la phrase.
+q: It's dark in here. Can you turn ___ the light?
+a: on
+a: up to
+a: over
+a: into
+
+# v-b1-1 | vocabulary | B1 | Faux amis
+ask: Choisis la bonne traduction.
+q: actually
+a: en fait
+a: actuellement
+a: activement
+a: bientôt
+
+# v-b1-2 | vocabulary | B1 | Travail
+ask: Choisis la bonne définition.
+q: deadline
+a: the time by which something must be finished
+a: a road that has no exit
+a: a person who has lost their job
+a: the first day of a project
+
+# v-b1-3 | vocabulary | B1 | Phrasal verbs
+ask: Complète la phrase.
+q: He ___ smoking last year, and he feels much better now.
+a: gave up
+a: gave away
+a: got up
+a: grew up
+
+# v-b1-4 | vocabulary | B1 | Travail
+ask: Complète la phrase.
+q: She has a lot of ___ in sales: she has worked in this field for ten years.
+a: experience
+a: experiment
+a: opportunity
+a: advertisement
+
+# v-b1-5 | vocabulary | B1 | Personnalité
+ask: Choisis la bonne définition.
+q: reliable
+a: that you can trust
+a: easy to break
+a: difficult to find
+a: related by blood
+
+# v-b2-1 | vocabulary | B2 | Faux amis
+ask: Choisis la bonne traduction.
+q: eventually
+a: finalement
+a: éventuellement
+a: rarement
+a: également
+
+# v-b2-2 | vocabulary | B2 | Travail
+ask: Complète la phrase.
+q: The company had to ___ fifty workers because of falling sales.
+a: lay off
+a: take on
+a: put up
+a: look into
+
+# v-b2-3 | vocabulary | B2 | Idées abstraites
+ask: Choisis la bonne définition.
+q: reluctant
+a: not willing to do something
+a: very excited about something
+a: able to speak clearly
+a: easily made angry
+
+# v-b2-4 | vocabulary | B2 | Collocations
+ask: Complète la phrase.
+q: We need to ___ this problem before it gets worse.
+a: address
+a: commit
+a: attend
+a: remind
+
+# v-b2-5 | vocabulary | B2 | Idées abstraites
+ask: Choisis la bonne définition.
+q: widespread
+a: existing in many places or among many people
+a: very long and thin
+a: open for business all day
+a: talked about in secret
+
+# v-c1-1 | vocabulary | C1 | Nuances
+ask: Choisis la bonne définition.
+q: to undermine
+a: to make something gradually weaker
+a: to work below the ground
+a: to pay less than expected
+a: to explain in simple words
+
+# v-c1-2 | vocabulary | C1 | Expressions idiomatiques
+ask: Que veut dire cette expression ?
+q: to cut corners
+a: to do something quickly and badly to save time or money
+a: to take a shorter road
+a: to end a friendship suddenly
+a: to divide a cost equally
+
+# v-c1-3 | vocabulary | C1 | Nuances
+ask: Complète la phrase.
+q: Her argument was so ___ that nobody could find a weakness in it.
+a: compelling
+a: compulsive
+a: complacent
+a: compliant
+
+# v-c1-4 | vocabulary | C1 | Nuances
+ask: Choisis la bonne définition.
+q: meticulous
+a: very careful about small details
+a: extremely small
+a: likely to change suddenly
+a: based on guesses
+
+# v-c1-5 | vocabulary | C1 | Collocations
+ask: Complète la phrase.
+q: The new evidence ___ doubt on his version of events.
+a: casts
+a: puts
+a: gives
+a: drops
+
+# g-a1-1 | grammar | A1 | Verbe « be »
+ask: Complète la phrase.
+q: They ___ from Spain.
+a: are
+a: is
+a: am
+a: be
+
+# g-a1-2 | grammar | A1 | Present Simple
+ask: Complète la phrase.
+q: My brother ___ in a hospital.
+a: works
+a: work
+a: working
+a: is work
+
+# g-a1-3 | grammar | A1 | Articles
+ask: Complète la phrase.
+q: She is ___ engineer.
+a: an
+a: a
+a: the
+a: (rien)
+
+# g-a1-4 | grammar | A1 | Construction des phrases
+ask: Quelle phrase est correcte ?
+q: Tu veux demander à quelqu'un s'il aime le café.
+a: Do you like coffee?
+a: You do like coffee?
+a: Like you coffee?
+a: Are you like coffee?
+
+# g-a1-5 | grammar | A1 | Prépositions
+ask: Complète la phrase.
+q: The meeting is ___ Monday.
+a: on
+a: in
+a: at
+a: to
+
+# g-a2-1 | grammar | A2 | Past Simple
+ask: Complète la phrase.
+q: Yesterday we ___ to the beach.
+a: went
+a: go
+a: have gone
+a: were go
+
+# g-a2-2 | grammar | A2 | Present Continuous
+ask: Complète la phrase.
+q: Be quiet, please. The baby ___.
+a: is sleeping
+a: sleeps
+a: sleep
+a: slept
+
+# g-a2-3 | grammar | A2 | Comparatifs
+ask: Complète la phrase.
+q: This hotel is ___ than the other one.
+a: cheaper
+a: more cheap
+a: cheapest
+a: as cheap
+
+# g-a2-4 | grammar | A2 | Quantités
+ask: Complète la phrase.
+q: How ___ money do you have?
+a: much
+a: many
+a: few
+a: lot
+
+# g-a2-5 | grammar | A2 | Futur
+ask: Complète la phrase.
+q: Look at those black clouds! It ___ rain.
+a: is going to
+a: goes to
+a: is
+a: has to be
+
+# g-b1-1 | grammar | B1 | Present Perfect
+ask: Complète la phrase.
+q: I ___ in this flat since 2019.
+a: have lived
+a: live
+a: am living
+a: lived
+
+# g-b1-2 | grammar | B1 | Conditionnels
+ask: Complète la phrase.
+q: If it ___ tomorrow, we will stay at home.
+a: rains
+a: will rain
+a: would rain
+a: rained
+
+# g-b1-3 | grammar | B1 | Questions indirectes
+ask: Quelle phrase est correcte ?
+q: Tu demandes ton chemin poliment.
+a: Could you tell me where the station is?
+a: Could you tell me where is the station?
+a: Could you tell me where does the station be?
+a: Could you tell me the station where is?
+
+# g-b1-4 | grammar | B1 | Verbe en -ing
+ask: Complète la phrase.
+q: I'm looking forward to ___ you.
+a: seeing
+a: see
+a: saw
+a: be seeing
+
+# g-b1-5 | grammar | B1 | Voix passive
+ask: Complète la phrase.
+q: This bridge ___ in 1932.
+a: was built
+a: built
+a: has built
+a: was building
+
+# g-b2-1 | grammar | B2 | Conditionnels
+ask: Complète la phrase.
+q: If I had known about the traffic, I ___ earlier.
+a: would have left
+a: would leave
+a: had left
+a: will have left
+
+# g-b2-2 | grammar | B2 | Discours indirect
+ask: Complète la phrase.
+q: She said she ___ the report the day before.
+a: had finished
+a: has finished
+a: finishes
+a: would finish
+
+# g-b2-3 | grammar | B2 | Modaux
+ask: Complète la phrase.
+q: Nobody answered the door. They ___ out.
+a: must have gone
+a: must go
+a: should go
+a: can have gone
+
+# g-b2-4 | grammar | B2 | Propositions relatives
+ask: Complète la phrase.
+q: The woman ___ car was stolen called the police.
+a: whose
+a: who
+a: which
+a: whom
+
+# g-b2-5 | grammar | B2 | Structures verbales
+ask: Complète la phrase.
+q: I'd rather you ___ anyone about this.
+a: didn't tell
+a: don't tell
+a: not tell
+a: won't tell
+
+# g-c1-1 | grammar | C1 | Inversion
+ask: Complète la phrase.
+q: Not only ___ late, but he also forgot the documents.
+a: did he arrive
+a: he arrived
+a: he did arrive
+a: has arrived he
+
+# g-c1-2 | grammar | C1 | Conditionnels
+ask: Complète la phrase.
+q: ___ you need any further help, please contact our team.
+a: Should
+a: Would
+a: Had
+a: Unless
+
+# g-c1-3 | grammar | C1 | Subjonctif
+ask: Complète la phrase.
+q: The committee recommended that the rule ___ abolished.
+a: be
+a: is
+a: was being
+a: has been
+
+# g-c1-4 | grammar | C1 | Participes
+ask: Complète la phrase.
+q: ___ the film twice before, she knew exactly how it would end.
+a: Having seen
+a: Seen
+a: To see
+a: Being seen
+
+# g-c1-5 | grammar | C1 | Inversion
+ask: Complète la phrase.
+q: Hardly ___ sat down when the phone rang.
+a: had I
+a: I had
+a: did I
+a: have I
+
+# r-a1-1 | reading | A1 | Message
+ask: Lis le message et réponds.
+text: Hi Tom! I'm at the supermarket. We have eggs and milk, but we don't have any bread. Can you buy some on your way home? Thanks, Lucy
+q: What does Lucy want Tom to buy?
+a: Bread
+a: Milk
+a: Eggs
+a: Nothing
+
+# r-a1-2 | reading | A1 | Panneau
+ask: Lis le panneau et réponds.
+text: CITY LIBRARY. Open Tuesday to Saturday, 9 am to 6 pm. Closed on Sundays and Mondays.
+q: When can you visit the library?
+a: On Saturday morning
+a: On Monday morning
+a: On Sunday afternoon
+a: On Friday at 8 pm
+
+# r-a1-3 | reading | A1 | Présentation
+ask: Lis le texte et réponds.
+text: My name is Ana. I live in Porto with my husband and our two sons. I work in a school. I don't drive, so I go to work by bus.
+q: How does Ana go to work?
+a: By bus
+a: By car
+a: On foot
+a: By train
+
+# r-a2-1 | reading | A2 | E-mail
+ask: Lis l'e-mail et réponds.
+text: Dear Mr Hill, Thank you for your booking. Your room will be ready from 3 pm on Friday. If you arrive earlier, you can leave your bags at reception. Breakfast is not included, but you can add it for 12 dollars a day.
+q: What can guests do if they arrive before 3 pm?
+a: Leave their bags at the hotel
+a: Go to their room
+a: Have a free breakfast
+a: Cancel their booking
+
+# r-a2-2 | reading | A2 | Récit
+ask: Lis le texte et réponds.
+text: Last summer, Ben wanted to learn to surf. On the first day he fell many times and nearly stopped. His teacher told him to try once more, and he finally stood up for a few seconds. He now surfs every weekend.
+q: What happened on Ben's first day?
+a: He stood up after falling many times
+a: He stopped and never tried again
+a: He taught someone to surf
+a: He surfed easily
+
+# r-a2-3 | reading | A2 | Annonce
+ask: Lis l'annonce et réponds.
+text: Waiter wanted for a busy café near the station. Weekend work only. No experience needed, as we will train you. You must speak good English. Please come in and speak to Maria.
+q: Who can apply for this job?
+a: Someone who has never worked as a waiter
+a: Someone who is only free during the week
+a: Someone who speaks no English
+a: Only people who have worked in a café
+
+# r-b1-1 | reading | B1 | Article
+ask: Lis le texte et réponds.
+text: Many people believe they need eight glasses of water a day. In fact, there is little evidence for this rule. How much you need depends on your size, your activity and the weather, and part of it comes from food. For most healthy adults, drinking when they feel thirsty is enough.
+q: What is the writer's main point?
+a: There is no fixed amount of water that suits everyone
+a: Everyone should drink eight glasses a day
+a: Food does not contain any water
+a: Feeling thirsty is a sign of illness
+
+# r-b1-2 | reading | B1 | Témoignage
+ask: Lis le texte et réponds.
+text: When I moved to Melbourne, I expected the language to be my biggest problem. It wasn't. My colleagues spoke slowly and were patient with me. What I found hard was the evenings, when I had nobody to call. Things changed when I joined a football team.
+q: What was the most difficult thing for the writer?
+a: Being lonely after work
+a: Understanding colleagues
+a: Finding a job
+a: Playing football
+
+# r-b1-3 | reading | B1 | Travail
+ask: Lis le message et réponds.
+text: Hi all, the client has asked for a few changes, so we won't be able to send the final version on Thursday as planned. I've spoken to them and they are happy to wait until Monday. Please finish your parts by Friday noon so that I can check everything over the weekend.
+q: When will the client receive the final version?
+a: On Monday
+a: On Thursday
+a: On Friday
+a: On Saturday
+
+# r-b2-1 | reading | B2 | Article
+ask: Lis le texte et réponds.
+text: Supporters of the four-day week often point to trials in which output remained stable. Critics reply that the companies taking part had volunteered, and were therefore likely to be the ones best suited to it. Until a wider range of firms is studied, they argue, the results should be treated with caution.
+q: Why do critics question the trials?
+a: The companies involved may not be typical
+a: Output fell in most of the companies
+a: The companies were forced to take part
+a: Too many different firms were studied
+
+# r-b2-2 | reading | B2 | Critique
+ask: Lis le texte et réponds.
+text: The novel takes its time. For the first hundred pages almost nothing happens, and some readers will no doubt give up. That would be a pity, because the quiet opening is what gives the ending its force. I closed the book wanting to start it again.
+q: What does the reviewer think of the slow beginning?
+a: It is necessary for the ending to work
+a: It is a serious mistake
+a: It is the best part of the book
+a: It should have been longer
+
+# r-b2-3 | reading | B2 | Société
+ask: Lis le texte et réponds.
+text: Cities that build new roads to reduce traffic are frequently disappointed. Extra space makes driving more attractive, which encourages people who used to take the train, or to stay at home, to get into their cars. Within a few years, the new road is as busy as the old one.
+q: According to the text, why do new roads fail to reduce traffic?
+a: They lead more people to drive
+a: They take too long to build
+a: They are badly designed
+a: They replace railway lines
+
+# r-c1-1 | reading | C1 | Essai
+ask: Lis le texte et réponds.
+text: It is tempting to see the archive as a neutral store of facts. Yet every archive is the outcome of decisions about what deserved to be kept, and by whom. Its silences are therefore as telling as its documents, provided that one is prepared to ask who was in a position to create them.
+q: What does the writer suggest about archives?
+a: What is missing from them can also be informative
+a: They are the most objective source of history
+a: They should be kept silent and private
+a: They contain too many documents to be useful
+
+# r-c1-2 | reading | C1 | Opinion
+ask: Lis le texte et réponds.
+text: The minister's apology was, on the face of it, unreserved. Look closer, though, and the regret is directed at the distress that people felt rather than at anything the department did. It is a familiar manoeuvre, and one that rarely survives a second reading.
+q: What is the writer's view of the apology?
+a: It avoids admitting responsibility
+a: It is sincere and complete
+a: It was made too late
+a: It is difficult to understand
+
+# r-c1-3 | reading | C1 | Science
+ask: Lis le texte et réponds.
+text: That the drug outperformed the placebo is not in dispute. What is less clear is whether an improvement of two points on a hundred-point scale would be noticed by a single patient. Statistical significance, in other words, has been allowed to stand in for the question that matters.
+q: What is the writer's criticism?
+a: The measured effect may be too small to matter to patients
+a: The drug worked less well than the placebo
+a: The study did not include enough patients
+a: The results were not statistically significant

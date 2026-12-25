@@ -1,0 +1,187 @@
+# improve | verb
+fr: améliorer ; s'améliorer
+def: to become better, or to make something better
+exp: S'emploie pour une compétence, une situation ou un objet qui devient meilleur.
+use: improve + nom, ou sujet + improve sans complément.
+err: « S'améliorer » se dit « improve », sans « myself ».
+ex: My English is improving. = Mon anglais s'améliore.
+col: improve your English = améliorer son anglais
+syn: get better = s'améliorer
+
+# advice | noun
+fr: conseils ; conseil
+def: an opinion about what someone should do
+exp: Ce qu'on dit à quelqu'un pour l'aider à décider.
+use: give advice, ask for advice, advice on + sujet.
+gram: Indénombrable : some advice, a piece of advice.
+err: On ne dit ni « an advice » ni « advices ». Le verbe s'écrit « advise ».
+ex: Can you give me some advice? = Peux-tu me donner des conseils ?
+col: follow someone's advice = suivre les conseils de quelqu'un
+col: a piece of advice = un conseil
+
+# experience | noun
+fr: expérience
+def: knowledge or skill you get from doing something
+exp: Ce qu'on a appris en pratiquant.
+use: experience in ou of + domaine.
+gram: Indénombrable dans ce sens : I have experience, sans « an ».
+err: Une expérience scientifique se dit « an experiment ».
+ex: Do you have any experience in sales? = Avez-vous de l'expérience dans la vente ?
+col: work experience = expérience professionnelle
+--
+fr: expérience ; moment vécu
+def: something that happens to you
+exp: Un événement qu'on a vécu.
+use: an experience + adjectif placé avant : a great experience.
+gram: Dénombrable dans ce sens.
+ex: Travelling alone was a great experience. = Voyager seul a été une belle expérience.
+col: a bad experience = une mauvaise expérience
+
+# opportunity | noun
+fr: occasion ; possibilité
+def: a chance to do something
+exp: Un moment favorable pour faire quelque chose.
+use: an opportunity + to + verbe.
+gram: Pluriel : opportunities.
+err: « Une voiture d'occasion » se dit « a second-hand car ».
+ex: It's a great opportunity to learn. = C'est une excellente occasion d'apprendre.
+col: miss an opportunity = manquer une occasion
+col: job opportunities = possibilités d'emploi
+
+# although | conjunction | connector
+fr: bien que ; même si
+def: used to say that one fact does not stop another fact from being true
+exp: Introduit une concession, à l'écrit comme à l'oral.
+use: Although + sujet + verbe, en début ou en milieu de phrase.
+gram: Suivi d'un verbe conjugué normalement, sans équivalent du subjonctif.
+err: Pas de « but » dans la même phrase : Although it was raining, we went out.
+ex: Although it was raining, we went outside. = Même s'il pleuvait, nous sommes sortis.
+col: although I like it = même si j'aime ça
+syn: even though = même si
+
+# however | adverb | connector
+register: formal
+fr: cependant ; toutefois
+def: used to add a fact that seems different from what you have just said
+exp: Marque une opposition entre deux phrases, surtout à l'écrit.
+use: Souvent en début de phrase, suivi d'une virgule.
+err: Il ne relie pas deux phrases comme « but » : il faut un point ou un point-virgule avant.
+ex: The hotel was expensive. However, the service was poor. = L'hôtel était cher. Cependant, le service était médiocre.
+col: however hard you try = quels que soient tes efforts
+syn: but = mais
+
+# therefore | adverb | connector
+register: formal
+fr: donc ; par conséquent
+def: for that reason
+exp: Introduit une conséquence logique, dans un style soutenu.
+use: En début de phrase, ou avant le verbe.
+ex: He was ill and therefore could not come. = Il était malade et n'a donc pas pu venir.
+col: and therefore = et par conséquent
+syn: so = donc
+
+# actually | adverb
+fr: en fait ; en réalité
+def: used to say what is really true, often when it is surprising
+exp: Sert à corriger une idée ou à donner une information inattendue.
+use: En début de phrase, avant le verbe, ou en fin de phrase à l'oral.
+err: Faux ami : « actuellement » se dit « currently » ou « at the moment ».
+ex: Actually, I don't drink coffee. = En fait, je ne bois pas de café.
+col: not actually = pas vraiment
+syn: in fact = en fait
+
+# eventually | adverb
+fr: finalement ; à la longue
+def: after a long time or a lot of effort
+exp: Quelque chose finit par arriver.
+use: Avant le verbe, ou en début ou fin de phrase.
+err: Faux ami : « éventuellement » se dit « possibly » ou « if necessary ».
+ex: We eventually found the hotel. = Nous avons fini par trouver l'hôtel.
+col: eventually become = finir par devenir
+
+# colleague | noun
+register: professional
+fr: collègue
+def: a person you work with
+exp: Une personne qui travaille au même endroit ou dans le même métier.
+use: a colleague of mine : un de mes collègues.
+gram: Pluriel : colleagues.
+ex: I had lunch with my colleagues. = J'ai déjeuné avec mes collègues.
+col: a former colleague = un ancien collègue
+syn: co-worker = collègue
+
+# deadline | noun
+register: professional
+fr: date limite ; échéance
+def: the time by which something must be finished
+exp: Le dernier moment pour rendre un travail ou terminer une tâche.
+use: the deadline for + nom.
+gram: Pluriel : deadlines.
+ex: The deadline for this project is Friday. = La date limite de ce projet est vendredi.
+col: meet a deadline = respecter un délai
+col: miss a deadline = dépasser un délai
+
+# reliable | adjective
+fr: fiable ; digne de confiance
+def: that you can trust to work well or to do what you expect
+exp: Pour une personne, une machine ou une source sur laquelle on peut compter.
+use: Avant le nom, ou après « be ».
+gram: Comparatif : more reliable. Contraire : unreliable.
+ex: I need a reliable car. = J'ai besoin d'une voiture fiable.
+col: a reliable source = une source fiable
+
+# achieve | verb
+fr: atteindre ; réussir ; accomplir
+def: to succeed in doing something after a lot of effort
+exp: Obtenir un résultat voulu, grâce à un effort.
+use: achieve + but, résultat ou succès.
+err: Faux ami : « achever » se dit « finish » ou « complete ».
+ex: She achieved her goal. = Elle a atteint son objectif.
+col: achieve a goal = atteindre un objectif
+col: achieve success = réussir
+
+# environment | noun
+fr: environnement
+def: the natural world around us: land, water, air, plants and animals
+exp: Avec « the », le mot désigne la nature à protéger.
+use: the environment.
+err: Attention à l'orthographe : un « n » avant le « m ».
+ex: We must protect the environment. = Nous devons protéger l'environnement.
+col: protect the environment = protéger l'environnement
+--
+fr: milieu ; cadre
+def: the conditions in which you live or work
+exp: Les conditions qui entourent une personne.
+use: a + adjectif + environment.
+ex: It's a friendly working environment. = C'est un cadre de travail agréable.
+col: working environment = cadre de travail
+
+# colour | noun
+us: color
+fr: couleur
+def: red, blue, green, yellow, etc.
+exp: S'écrit « colour » en anglais britannique et australien, « color » en anglais américain.
+use: What colour is + nom ?
+gram: Pluriel : colours.
+err: On demande « What colour is your car? », sans « of » au début.
+ex: What colour is your car? = De quelle couleur est ta voiture ?
+col: bright colours = des couleurs vives
+
+# thorough | adjective
+fr: approfondi ; minutieux
+def: done completely, with great attention to detail
+exp: Pour un travail ou un examen qui n'oublie rien, ou une personne méticuleuse.
+use: Avant le nom, ou après « be ». Adverbe : thoroughly.
+err: Ne confonds pas avec « through » (à travers) ni « though » (pourtant).
+ex: The doctor did a thorough examination. = Le médecin a fait un examen approfondi.
+col: a thorough understanding = une compréhension approfondie
+
+# nevertheless | adverb | connector
+register: formal
+fr: néanmoins ; malgré tout
+def: in spite of what has just been said
+exp: Marque une opposition forte, surtout à l'écrit.
+use: Souvent en début de phrase, suivi d'une virgule.
+ex: The task was hard. Nevertheless, they finished on time. = La tâche était difficile. Ils ont néanmoins terminé à temps.
+col: but nevertheless = mais malgré tout
+syn: however = cependant

@@ -1,0 +1,67 @@
+# Vérifie la version 2, dans le dossier v2. Ne publie rien.
+name: Oz Vocab 2.0
+
+on:
+  pull_request:
+    paths: [v2/**, .github/workflows/oz-vocab-2.yml]
+  push:
+    branches: [main]
+    paths: [v2/**, .github/workflows/oz-vocab-2.yml]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: oz-vocab-2-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    working-directory: v2
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: v2/package-lock.json
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+
+  application:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: v2/package-lock.json
+      - run: npm ci
+      # Vrai Supabase en local : base, comptes et boîte mail de test.
+      - run: npx supabase start --exclude realtime,storage-api,imgproxy,studio,edge-runtime,logflare,vector,supavisor,postgres-meta
+      - name: Écrire la configuration de test
+        run: |
+          npx supabase status -o env > /tmp/supabase.env
+          . /tmp/supabase.env
+          {
+            echo "NEXT_PUBLIC_SUPABASE_URL=$API_URL"
+            echo "NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=${PUBLISHABLE_KEY:-$ANON_KEY}"
+          } > .env.local
+      - run: npm run test:db
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium webkit
+      - run: npm run test:e2e
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: rapport-playwright
+          path: v2/playwright-report

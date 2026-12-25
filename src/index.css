@@ -1,4 +1,6 @@
 @import 'tailwindcss';
+/* La version 2 a ses propres styles. */
+@source not '../v2';
 
 /*
   Oz Vocab — mise en page : barre latérale sur ordinateur, barre d'onglets au pouce sur téléphone ;

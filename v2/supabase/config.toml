@@ -1,0 +1,46 @@
+# Configuration Supabase, utilisée en local (supabase start).
+# Contient des adresses de développement : ne pas l’envoyer telle quelle en ligne.
+project_id = "oz-vocab-2"
+
+[api]
+schemas = ["public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+major_version = 17
+
+# Contenu pédagogique, généré par « npm run content:build ».
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
+
+[auth]
+site_url = "http://localhost:3000"
+additional_redirect_urls = ["http://localhost:3000/**"]
+jwt_expiry = 3600
+enable_refresh_token_rotation = true
+enable_anonymous_sign_ins = true # essai sans compte
+minimum_password_length = 10
+
+[auth.email]
+enable_signup = true
+enable_confirmations = true
+double_confirm_changes = true
+max_frequency = "1s"
+
+[auth.rate_limit]
+email_sent = 100
+anonymous_users = 300
+
+[auth.email.template.confirmation]
+subject = "Confirme ton adresse e-mail"
+content_path = "./supabase/templates/confirmation.html"
+
+[auth.email.template.recovery]
+subject = "Choisis un nouveau mot de passe"
+content_path = "./supabase/templates/recovery.html"
+
+[auth.email.template.email_change]
+subject = "Confirme ton adresse e-mail"
+content_path = "./supabase/templates/email_change.html"

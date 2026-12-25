@@ -1,0 +1,663 @@
+# use | verb
+say: 2, 2
+fr: utiliser ; se servir de
+def: to do something with an object or a tool
+exp: S'emploie pour un objet, un outil, un service ou un mot.
+use: Sujet + use + objet. Pour dire à quoi il sert : use + objet + to + verbe.
+gram: Passé et participe passé : used.
+err: Ne confonds pas avec « used to », qui parle d'une habitude passée.
+ex: Can I use your phone? = Est-ce que je peux utiliser ton téléphone ?
+col: easy to use = facile à utiliser
+
+# look | verb
+fr: regarder
+def: to turn your eyes to something to see it
+exp: On dirige volontairement les yeux vers quelque chose.
+use: Look + at + ce que l'on regarde.
+err: Il faut « at » avant le complément : Look at this photo, pas « look this photo ».
+ex: Look at that bird! = Regarde cet oiseau !
+col: have a look = jeter un coup d'œil
+--
+fr: avoir l'air ; sembler
+def: to seem, from what you can see
+exp: Décrit l'impression que donne une personne ou une chose.
+use: Look + adjectif. Avec un nom : look like + nom.
+err: Pas de « at » dans ce sens : You look tired.
+ex: You look happy today. = Tu as l'air heureux aujourd'hui.
+col: look like = ressembler à
+
+# call | verb
+fr: appeler ; téléphoner à
+def: to speak to someone by phone
+exp: Le mot courant pour « téléphoner à quelqu'un ».
+use: Call + personne, sans préposition.
+err: On dit « call me », pas « call to me ».
+ex: I'll call you tonight. = Je t'appellerai ce soir.
+col: call the police = appeler la police
+--
+fr: appeler ; nommer
+def: to give someone or something a name
+exp: Sert à donner ou à indiquer un nom.
+use: Call + personne ou chose + nom. Au passif : be called.
+ex: My dog is called Max. = Mon chien s'appelle Max.
+col: What is it called? = Comment ça s'appelle ?
+
+# try | verb
+fr: essayer ; tenter
+def: to make an effort to do something
+exp: On fait un effort, sans être sûr de réussir.
+use: Try + to + verbe.
+gram: He tries. Passé et participe passé : tried.
+ex: Try to speak slowly. = Essaie de parler lentement.
+col: try hard = faire de gros efforts
+--
+fr: goûter ; tester
+def: to eat, drink or use something to see if you like it
+exp: On découvre un plat, une boisson ou un objet.
+use: Try + nom.
+ex: Do you want to try my soup? = Tu veux goûter ma soupe ?
+col: try something new = essayer quelque chose de nouveau
+
+# leave | verb | irregular
+fr: partir ; quitter
+def: to go away from a place or a person
+exp: Indique le départ, avec ou sans le lieu que l'on quitte.
+use: Leave seul, ou leave + lieu. Pour la destination : leave for + lieu.
+gram: Passé et participe passé : left.
+err: On dit « leave the house », pas « leave from the house ».
+ex: The train leaves at six. = Le train part à six heures.
+col: leave work = quitter le travail
+--
+fr: laisser ; oublier quelque part
+def: to not take something with you
+exp: Un objet reste à un endroit, exprès ou par oubli.
+use: Leave + objet + lieu.
+ex: I left my keys at home. = J'ai laissé mes clés à la maison.
+col: leave a message = laisser un message
+
+# feel | verb | irregular
+fr: se sentir ; ressentir
+def: to have an emotion or a feeling in your body
+exp: Décrit une émotion ou un état physique.
+use: Feel + adjectif.
+gram: Passé et participe passé : felt.
+err: Pas de pronom comme en français : I feel good, pas « I feel me good ».
+ex: I feel much better today. = Je me sens beaucoup mieux aujourd'hui.
+col: feel sick = avoir la nausée ; se sentir malade
+
+# put | verb | irregular
+fr: mettre ; poser
+def: to move something to a place
+exp: On place un objet quelque part.
+use: Put + objet + lieu. Le lieu est obligatoire.
+gram: Passé et participe passé : put, sans changement.
+err: Pour mettre un vêtement, on dit « put on ».
+ex: Put the bags on the table. = Pose les sacs sur la table.
+col: put on a coat = mettre un manteau
+
+# talk | verb
+fr: parler ; discuter
+def: to say things to someone in a conversation
+exp: Met l'accent sur l'échange entre des personnes.
+use: Talk to + personne, talk about + sujet.
+err: Pour une langue, on emploie « speak » : I speak English.
+ex: We need to talk about money. = Il faut que nous parlions d'argent.
+col: talk to a friend = parler à un ami
+
+# start | verb
+fr: commencer ; démarrer
+def: to begin to do something, or to begin to happen
+exp: Marque le début d'une action ou d'un événement.
+use: Start + nom, start + to + verbe, ou start + verbe en -ing.
+ex: The class starts at nine. = Le cours commence à neuf heures.
+col: start work = commencer le travail
+syn: begin = commencer
+
+# read | verb | irregular
+say: 1, 2
+fr: lire
+def: to look at words and understand them
+exp: S'emploie pour un livre, un message, un panneau, etc.
+use: Read + texte. Read to + personne : lire à quelqu'un.
+gram: Passé et participe passé : read, écrits pareil mais prononcés comme la couleur « red ».
+ex: She reads a book every month. = Elle lit un livre chaque mois.
+col: read a book = lire un livre
+
+# write | verb | irregular
+fr: écrire
+def: to make words on paper or on a screen
+exp: S'emploie pour un texte, un message ou un nom.
+use: Write + texte. Write to + personne.
+gram: Passé : wrote. Participe passé : written.
+ex: Please write your name here. = Écrivez votre nom ici, s'il vous plaît.
+col: write an email = écrire un e-mail
+
+# play | verb
+fr: jouer
+def: to do a game or a sport, or to have fun
+exp: S'emploie pour les jeux, les sports de balle et les enfants qui s'amusent.
+use: Play + sport ou jeu, sans article.
+err: On dit « play football », pas « play at football ».
+ex: The children are playing outside. = Les enfants jouent dehors.
+col: play football = jouer au football
+--
+fr: jouer de
+def: to make music with an instrument
+exp: S'emploie avec un instrument de musique.
+use: Play + the + instrument.
+ex: My sister plays the piano. = Ma sœur joue du piano.
+col: play the guitar = jouer de la guitare
+
+# run | verb | irregular
+fr: courir
+def: to move very fast on your feet
+exp: Se déplacer à pied plus vite qu'en marchant.
+use: Run seul, ou run + direction.
+gram: Passé : ran. Participe passé : run. En -ing : running, avec deux n.
+ex: I run in the park on Sundays. = Je cours au parc le dimanche.
+col: run fast = courir vite
+
+# walk | verb
+fr: marcher ; aller à pied
+def: to move on your feet, not fast
+exp: Se déplacer à pied à une allure normale.
+use: Walk + direction. Walk to + lieu : y aller à pied.
+ex: I walk to school. = Je vais à l'école à pied.
+col: walk home = rentrer à pied
+
+# sleep | verb | irregular
+fr: dormir
+def: to rest with your eyes closed, usually at night
+exp: Décrit le fait de dormir, pas le moment où l'on s'endort.
+use: Sleep seul, ou avec une durée ou un adverbe.
+gram: Passé et participe passé : slept.
+err: S'endormir se dit « fall asleep ».
+ex: Did you sleep well? = Tu as bien dormi ?
+col: sleep well = bien dormir
+
+# open | verb
+fr: ouvrir
+def: to move something so that it is not closed
+exp: S'emploie pour une porte, un livre, une boîte ou un magasin.
+use: Open + objet, ou sujet + open pour un magasin.
+ex: Can you open the window, please? = Peux-tu ouvrir la fenêtre, s'il te plaît ?
+col: open the door = ouvrir la porte
+ant: close = fermer
+
+# close | verb
+say: 2, 2
+fr: fermer
+def: to move something so that it is not open
+exp: S'emploie pour une porte, les yeux, un livre ou un magasin.
+use: Close + objet, ou sujet + close pour un magasin.
+err: Le verbe finit par le son z. L'adjectif « close » (proche) finit par le son s.
+ex: The shop closes at five. = Le magasin ferme à cinq heures.
+col: close your eyes = fermer les yeux
+ant: open = ouvrir
+
+# listen | verb
+fr: écouter
+def: to pay attention to a sound
+exp: On fait attention à ce que l'on entend.
+use: Listen + to + ce que l'on écoute.
+err: Il faut « to » avant le complément : listen to music, pas « listen music ».
+ex: I listen to the radio in the car. = J'écoute la radio dans la voiture.
+col: listen to music = écouter de la musique
+
+# watch | verb
+fr: regarder
+def: to look at something for some time
+exp: S'emploie pour ce qui bouge ou dure : un film, un match, des enfants qui jouent.
+use: Watch + nom, sans préposition.
+gram: He watches, avec -es.
+err: Pour une photo ou un objet immobile, on emploie « look at ».
+ex: We watch TV in the evening. = Nous regardons la télé le soir.
+col: watch a film = regarder un film
+
+# love | verb
+fr: aimer ; adorer
+def: to like someone or something very much
+exp: Plus fort que « like ». S'emploie pour une personne, une chose ou une activité.
+use: Love + nom, ou love + verbe en -ing.
+ex: I love this song. = J'adore cette chanson.
+col: I'd love to = avec grand plaisir
+ant: hate = détester
+
+# meet | verb | irregular
+fr: rencontrer ; retrouver
+def: to see and speak to someone for the first time, or at a planned time
+exp: Pour une première rencontre ou un rendez-vous.
+use: Meet + personne, sans préposition.
+gram: Passé et participe passé : met.
+ex: Let's meet at the station. = Retrouvons-nous à la gare.
+col: Nice to meet you = enchanté
+
+# send | verb | irregular
+fr: envoyer
+def: to make something go to another person or place
+exp: S'emploie pour un message, une lettre, un colis ou de l'argent.
+use: Send + personne + objet, ou send + objet + to + personne.
+gram: Passé et participe passé : sent.
+ex: I sent you a message. = Je t'ai envoyé un message.
+col: send an email = envoyer un e-mail
+
+# bring | verb | irregular
+fr: apporter ; amener
+def: to come to a place with something or someone
+exp: Le mouvement va vers celui qui parle ou vers celui à qui l'on parle.
+use: Bring + objet, ou bring + personne + objet.
+gram: Passé et participe passé : brought.
+err: Pour emporter ailleurs, on emploie « take ».
+ex: Can you bring some bread? = Tu peux apporter du pain ?
+col: bring a friend = amener un ami
+
+# sit | verb | irregular
+fr: s'asseoir ; être assis
+def: to rest on a chair, on the floor, etc.
+exp: Décrit la position assise ou le fait de s'asseoir.
+use: Sit + lieu. Pour l'action de s'asseoir, on dit souvent « sit down ».
+gram: Passé et participe passé : sat. En -ing : sitting, avec deux t.
+ex: She is sitting next to me. = Elle est assise à côté de moi.
+col: sit on a chair = s'asseoir sur une chaise
+
+# stay | verb
+fr: rester
+def: to not leave a place
+exp: On ne quitte pas un lieu.
+use: Stay + lieu.
+err: « Stay » parle d'un lieu, pas d'une quantité : « Il reste deux pommes » se dit « There are two apples left ».
+ex: I'm staying at home tonight. = Je reste à la maison ce soir.
+col: stay in bed = rester au lit
+--
+fr: loger ; séjourner
+def: to live in a place for a short time, as a visitor
+exp: Pour un hôtel ou un séjour chez quelqu'un.
+use: Stay at + hôtel, stay with + personne.
+ex: We stayed at a small hotel. = Nous avons logé dans un petit hôtel.
+col: stay with friends = loger chez des amis
+
+# we | pronoun
+fr: nous ; on
+def: the person who is speaking and one or more other people
+exp: Désigne un groupe qui comprend celui qui parle.
+use: Toujours sujet, avant le verbe. Le complément est « us ».
+ex: We live in Perth. = Nous habitons à Perth.
+col: we are = nous sommes
+
+# he | pronoun
+fr: il
+def: used for a man or a boy
+exp: Remplace un homme ou un garçon dont on a déjà parlé.
+use: Toujours sujet. Le complément est « him ».
+gram: Au présent simple, le verbe prend -s : he works.
+err: Pour une chose, on emploie « it », même si le mot est masculin en français.
+ex: He is my brother. = C'est mon frère.
+col: he is = il est
+
+# she | pronoun
+fr: elle
+def: used for a woman or a girl
+exp: Remplace une femme ou une fille dont on a déjà parlé.
+use: Toujours sujet. Le complément est « her ».
+gram: Au présent simple, le verbe prend -s : she works.
+err: Pour une chose, on emploie « it », même si le mot est féminin en français.
+ex: She works in a hospital. = Elle travaille dans un hôpital.
+col: she is = elle est
+
+# they | pronoun
+fr: ils ; elles
+def: used for two or more people, animals or things
+exp: La même forme sert pour le masculin et le féminin, les personnes et les choses.
+use: Toujours sujet. Le complément est « them ».
+gram: S'emploie aussi pour une seule personne dont on ne précise pas le genre.
+ex: They are at the beach. = Ils sont à la plage.
+col: they are = ils sont ; elles sont
+
+# if | conjunction | connector
+fr: si
+def: used to say that one thing depends on another
+exp: Introduit une condition.
+use: If + condition, puis le résultat, ou l'inverse sans virgule.
+gram: Pour le futur, on met le présent après if : If it rains, I'll stay.
+err: Pas de « will » juste après if, dans une condition.
+ex: If you're cold, close the window. = Si tu as froid, ferme la fenêtre.
+col: if you want = si tu veux
+
+# about | preposition
+fr: au sujet de ; de
+def: on the subject of
+exp: Indique le sujet d'un livre, d'une discussion ou d'une pensée.
+use: Verbe ou nom + about + sujet.
+ex: This book is about Australia. = Ce livre parle de l'Australie.
+col: think about = penser à
+
+# after | preposition
+fr: après
+def: later than something
+exp: Situe un moment à la suite d'un autre.
+use: After + nom, ou after + verbe en -ing.
+ex: We can go out after lunch. = Nous pouvons sortir après le déjeuner.
+col: after school = après l'école
+ant: before = avant
+
+# before | preposition
+fr: avant
+def: earlier than something
+exp: Situe un moment plus tôt qu'un autre.
+use: Before + nom, ou before + verbe en -ing.
+err: Devant un lieu, on dit « in front of », pas « before ».
+ex: Wash your hands before dinner. = Lave-toi les mains avant le dîner.
+col: before work = avant le travail
+ant: after = après
+
+# again | adverb
+fr: encore ; de nouveau
+def: one more time
+exp: L'action se répète.
+use: En général en fin de phrase.
+err: « Encore » pour une action qui continue se dit « still ».
+ex: Can you say that again? = Peux-tu répéter ?
+col: once again = une fois de plus
+
+# often | adverb
+fr: souvent
+def: many times
+exp: Indique une fréquence élevée.
+use: Avant le verbe principal, mais après « be ».
+err: On dit « I often go », pas « I go often there ».
+ex: I often cook at home. = Je cuisine souvent à la maison.
+col: how often = combien de fois ; à quelle fréquence
+
+# sometimes | adverb
+say: 2, 2
+fr: parfois ; quelquefois
+def: on some days or at some times, but not always
+exp: Une fréquence moyenne, entre « often » et « never ».
+use: En début de phrase, ou avant le verbe principal.
+err: Toujours avec un s à la fin dans ce sens.
+ex: Sometimes I walk to work. = Parfois, je vais au travail à pied.
+col: sometimes I think = parfois, je pense
+
+# also | adverb
+fr: aussi ; également
+def: in addition
+exp: Ajoute une information.
+use: Avant le verbe principal, mais après « be ».
+err: En fin de phrase, on préfère « too ».
+ex: She also speaks French. = Elle parle aussi français.
+col: not only, but also = non seulement, mais aussi
+syn: too = aussi
+
+# too | adverb
+fr: aussi
+def: in addition, as well
+exp: Ajoute une personne ou une chose à la même idée.
+use: En fin de phrase.
+err: Dans une phrase négative, on emploie « either » : I don't like it either.
+ex: I'm hungry too. = Moi aussi, j'ai faim.
+col: me too = moi aussi
+--
+fr: trop
+def: more than is good or more than you want
+exp: Indique un excès, souvent un problème.
+use: Too + adjectif ou adverbe.
+gram: Avec un nom : too much + indénombrable, too many + pluriel.
+err: « Too » n'est pas « very » : too hot veut dire trop chaud.
+ex: This bag is too heavy. = Ce sac est trop lourd.
+col: too late = trop tard
+
+# there | adverb
+fr: là ; là-bas
+def: in or to that place
+exp: Désigne un lieu éloigné ou déjà cité.
+use: En fin de phrase, ou après « over » pour montrer un lieu.
+gram: « There is » et « there are » signifient « il y a ».
+err: Ne confonds pas avec « their » (leur) ni « they're » (ils sont).
+ex: Put it there, please. = Mets-le là, s'il te plaît.
+col: over there = là-bas
+ant: here = ici
+
+# today | adverb
+fr: aujourd'hui
+def: on this day
+exp: Le jour où l'on parle.
+use: En début ou en fin de phrase, sans préposition.
+ex: I'm not working today. = Je ne travaille pas aujourd'hui.
+col: later today = plus tard dans la journée
+
+# tomorrow | adverb
+fr: demain
+def: on the day after today
+exp: Le jour qui suit aujourd'hui.
+use: En début ou en fin de phrase, sans préposition.
+err: Attention à l'orthographe : un seul m et deux r.
+ex: See you tomorrow! = À demain !
+col: tomorrow morning = demain matin
+
+# morning | noun
+fr: matin ; matinée
+def: the early part of the day, before 12 o'clock
+exp: Du lever du soleil à midi.
+use: In the morning : le matin. On + jour + morning : lundi matin, etc.
+err: On dit « this morning », sans « in ».
+ex: I drink coffee in the morning. = Je bois du café le matin.
+col: good morning = bonjour
+
+# night | noun
+fr: nuit ; soir
+def: the time when it is dark and most people sleep
+exp: Couvre la nuit et souvent la fin de la soirée.
+use: At night : la nuit. Last night : hier soir, ou la nuit dernière.
+err: « Good night » se dit en partant se coucher, pas pour saluer en arrivant.
+ex: It's cold at night. = Il fait froid la nuit.
+col: last night = hier soir ; la nuit dernière
+
+# mother | noun
+fr: mère
+def: a woman who has a child
+exp: Le mot neutre. En famille, on dit « Mum », ou « Mom » aux États-Unis.
+use: My, your, his ou her + mother.
+ex: My mother is a teacher. = Ma mère est professeure.
+col: mother and father = la mère et le père
+
+# father | noun
+fr: père
+def: a man who has a child
+exp: Le mot neutre. En famille, on dit « Dad ».
+use: My, your, his ou her + father.
+ex: Her father cooks very well. = Son père cuisine très bien.
+col: father and son = père et fils
+
+# brother | noun
+fr: frère
+def: a boy or a man who has the same parents as you
+exp: S'emploie pour un frère plus jeune ou plus âgé.
+use: My, your, his ou her + brother.
+ex: I have two brothers. = J'ai deux frères.
+col: little brother = petit frère
+
+# sister | noun
+fr: sœur
+def: a girl or a woman who has the same parents as you
+exp: S'emploie pour une sœur plus jeune ou plus âgée.
+use: My, your, his ou her + sister.
+ex: His sister lives in Sydney. = Sa sœur habite à Sydney.
+col: big sister = grande sœur
+
+# hand | noun
+fr: main
+def: the part of your body at the end of your arm
+exp: La partie du corps qui sert à tenir les objets.
+use: En anglais, on précise à qui elle est : my hand, your hands.
+err: On dit « Wash your hands », pas « Wash the hands ».
+ex: Hold my hand. = Tiens-moi la main.
+col: right hand = main droite
+
+# head | noun
+fr: tête
+def: the top part of your body, with your eyes, nose and mouth
+exp: La partie du corps au-dessus du cou.
+use: Avec un possessif : my head, his head.
+ex: He has a hat on his head. = Il a un chapeau sur la tête.
+col: shake your head = faire non de la tête
+
+# door | noun
+fr: porte
+def: the thing you open to go into a room or a building
+exp: S'emploie pour une maison, une pièce, une voiture ou un meuble.
+use: Open, close ou lock + the door.
+ex: Someone is at the door. = Il y a quelqu'un à la porte.
+col: front door = porte d'entrée
+
+# room | noun
+fr: pièce ; chambre
+def: a part of a building with its own walls and door
+exp: Mot général. Le contexte ou un autre mot précise l'usage : bedroom, bathroom.
+use: In + the + room.
+ex: There are four rooms in the house. = Il y a quatre pièces dans la maison.
+col: hotel room = chambre d'hôtel
+--
+fr: place
+def: enough space for something
+exp: L'espace disponible.
+use: Room for + nom. Sans article ni pluriel dans ce sens.
+ex: There's no room for the sofa. = Il n'y a pas de place pour le canapé.
+col: make room = faire de la place
+
+# table | noun
+fr: table
+def: a piece of furniture with a flat top and legs
+exp: Le meuble sur lequel on mange ou travaille.
+use: On the table : sur la table. At the table : à table.
+ex: Your keys are on the table. = Tes clés sont sur la table.
+col: book a table = réserver une table
+
+# book | noun
+fr: livre
+def: pages with words or pictures that you read
+exp: S'emploie pour un livre papier ou numérique.
+use: A book about + sujet, a book by + auteur.
+ex: This is a good book. = C'est un bon livre.
+col: read a book = lire un livre
+
+# phone | noun
+fr: téléphone
+def: a thing you use to speak to someone who is far away
+exp: Forme courte et courante de « telephone ». Désigne souvent un portable.
+use: On the phone : au téléphone.
+err: On dit « on the phone », pas « at the phone ».
+ex: She's on the phone. = Elle est au téléphone.
+col: phone number = numéro de téléphone
+
+# bus | noun
+fr: bus ; autobus
+def: a large vehicle that takes many people along a road
+exp: Un transport en commun qui roule sur la route.
+use: By bus : en bus. On the bus : dans le bus.
+gram: Pluriel : buses.
+err: On monte « on the bus », pas « in the bus ».
+ex: I go to work by bus. = Je vais au travail en bus.
+col: bus stop = arrêt de bus
+
+# train | noun
+fr: train
+def: a long vehicle that takes people from station to station
+exp: Un transport qui roule sur des rails.
+use: By train : en train. On the train : dans le train.
+ex: The next train is at ten. = Le prochain train est à dix heures.
+col: catch a train = prendre un train
+
+# street | noun
+fr: rue
+def: a road in a town with houses or shops
+exp: Une voie en ville. Abréviation dans une adresse : St.
+use: In the street ou on the street : dans la rue.
+ex: They live on a quiet street. = Ils habitent dans une rue calme.
+col: cross the street = traverser la rue
+
+# shop | noun
+fr: magasin ; boutique
+def: a place where you buy things
+exp: Le mot britannique et australien. Aux États-Unis, on dit plutôt « store ».
+use: At the shop : au magasin.
+ex: The shop is open on Sunday. = Le magasin est ouvert le dimanche.
+col: coffee shop = café
+syn: store = magasin
+
+# coffee | noun
+fr: café
+def: a hot brown drink that many people have in the morning
+exp: La boisson. Le lieu se dit « café » ou « coffee shop ».
+use: Some coffee pour la boisson en général, a coffee pour une tasse.
+ex: Would you like a coffee? = Tu veux un café ?
+col: a cup of coffee = une tasse de café
+
+# word | noun
+fr: mot
+def: a group of letters or sounds that has a meaning
+exp: L'unité que l'on trouve dans le dictionnaire.
+use: The word for + chose : le mot pour dire.
+ex: What does this word mean? = Que veut dire ce mot ?
+col: in other words = autrement dit
+
+# long | adjective
+fr: long ; longue
+def: not short, in distance or in time
+exp: S'emploie pour une distance, une taille ou une durée.
+use: Avant le nom, ou après « be ».
+gram: Comparatif : longer. Superlatif : the longest.
+err: Une personne est « tall », pas « long ».
+ex: It was a long day. = La journée a été longue.
+col: a long time = longtemps
+ant: short = court
+
+# young | adjective
+fr: jeune
+def: not old
+exp: S'emploie pour les personnes et les animaux.
+use: Avant le nom, ou après « be ».
+gram: Comparatif : younger. Superlatif : the youngest.
+err: « Les jeunes » se dit « young people ».
+ex: She is younger than me. = Elle est plus jeune que moi.
+col: young people = les jeunes
+ant: old = vieux
+
+# hungry | adjective
+fr: affamé ; qui a faim
+def: wanting to eat
+exp: « Avoir faim » se dit avec « be ».
+use: Be + hungry.
+err: On dit « I'm hungry », pas « I have hungry ».
+ex: Are you hungry? = Tu as faim ?
+col: get hungry = commencer à avoir faim
+
+# cheap | adjective
+fr: bon marché ; pas cher
+def: not costing much money
+exp: Décrit un prix bas. Peut aussi suggérer une mauvaise qualité.
+use: Avant le nom, ou après « be ».
+gram: Comparatif : cheaper. Superlatif : the cheapest.
+ex: This restaurant is good and cheap. = Ce restaurant est bon et pas cher.
+col: a cheap hotel = un hôtel bon marché
+ant: expensive = cher
+
+# expensive | adjective
+fr: cher ; coûteux
+def: costing a lot of money
+exp: Décrit un prix élevé.
+use: Avant le nom, ou après « be ».
+gram: Comparatif : more expensive.
+err: Une personne qui t'est chère est « dear », pas « expensive ».
+ex: Houses are expensive here. = Les maisons sont chères ici.
+col: too expensive = trop cher
+ant: cheap = bon marché
+
+# late | adjective
+fr: en retard ; tardif
+def: after the right or usual time
+exp: Pour une personne en retard, ou une heure avancée.
+use: Be late for + événement.
+err: « Lately » veut dire « récemment », pas « en retard ».
+ex: Sorry, I'm late. = Désolé, je suis en retard.
+col: be late for work = être en retard au travail
+ant: early = en avance

@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+/* Palette Oz : vert eucalyptus et jaune mimosa. */
+:root {
+  color-scheme: light;
+  --bg: #f3f6f1;
+  --surface: #ffffff;
+  --sunken: #e6ece3;
+  --ink: #10231d;
+  --muted: #4c6159;
+  --line: #d7e0d6;
+  --line-strong: #7f948a;
+  --primary: #0b5a46;
+  --primary-hover: #084535;
+  --on-primary: #ffffff;
+  --primary-soft: #dcece3;
+  --accent: #f2b632;
+  --danger: #b3261e;
+  --danger-soft: #fbe9e7;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0c1613;
+  --surface: #14211c;
+  --sunken: #1e2f28;
+  --ink: #e8f0ea;
+  --muted: #9db3a8;
+  --line: #25362f;
+  --line-strong: #6d857a;
+  --primary: #5fd0a5;
+  --primary-hover: #86dfbd;
+  --on-primary: #06231a;
+  --primary-soft: #1c3a2f;
+  --accent: #f2b632;
+  --danger: #ff9a90;
+  --danger-soft: #3a1c1a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="system"] {
+    color-scheme: dark;
+    --bg: #0c1613;
+    --surface: #14211c;
+    --sunken: #1e2f28;
+    --ink: #e8f0ea;
+    --muted: #9db3a8;
+    --line: #25362f;
+    --line-strong: #6d857a;
+    --primary: #5fd0a5;
+    --primary-hover: #86dfbd;
+    --on-primary: #06231a;
+    --primary-soft: #1c3a2f;
+    --accent: #f2b632;
+    --danger: #ff9a90;
+    --danger-soft: #3a1c1a;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-sunken: var(--sunken);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-on-primary: var(--on-primary);
+  --color-primary-soft: var(--primary-soft);
+  --color-accent: var(--accent);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --font-sans: var(--font-body);
+  --font-display: var(--font-heading);
+}
+
+@layer base {
+  body {
+    background: var(--bg);
+    color: var(--ink);
+  }
+  h1,
+  h2 {
+    font-family: var(--font-heading);
+    text-wrap: balance;
+  }
+  button:not(:disabled),
+  summary {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
