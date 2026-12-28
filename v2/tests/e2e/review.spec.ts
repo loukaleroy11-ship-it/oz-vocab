@@ -1,3 +1,4 @@
+import pg from "pg";
 import { expect, test, type Page } from "@playwright/test";
 import { expectNoOverflow, newEmail, onboard, signUp } from "./helpers";
 
@@ -25,7 +26,7 @@ test("une session de révision se fait, se reprend et donne un bilan", async ({ 
   await page.getByRole("link", { name: "Réviser" }).last().click();
   await expect(page.getByText("10 nouveaux mots.")).toBeVisible();
   await expectNoOverflow(page);
-  await page.getByRole("button", { name: "Réviser" }).click();
+  await page.getByRole("button", { name: "Commencer la leçon" }).click();
   await page.waitForURL("/review/session");
 
   const known = new Map<string, string>();
@@ -75,7 +76,7 @@ test("un mot oublié est repris en fin de session", async ({ page }) => {
   await signUp(page, newEmail());
   await onboard(page, "Hugo");
   await page.goto("/review");
-  await page.getByRole("button", { name: "Réviser" }).click();
+  await page.getByRole("button", { name: "Commencer la leçon" }).click();
   await page.waitForURL("/review/session");
   for (let done = 0; done < 10; done++) {
     await expect(progress(page)).toHaveAttribute("value", String(done));
@@ -90,5 +91,57 @@ test("un mot oublié est repris en fin de session", async ({ page }) => {
   await expect(title(page)).toHaveText("Comment le dit-on en anglais ?");
   // Les dix réponses sont déjà enregistrées : la reprise est facultative.
   await page.goto("/review");
-  await expect(page.getByText("Rien à réviser pour l'instant. Prochaine révision demain.")).toBeVisible();
+  await expect(page.getByText("Ces exercices ne changent pas tes dates. Prochaine révision demain.")).toBeVisible();
+});
+
+test("sans pouvoir écouter, les questions passent à l'écrit", async ({ page }) => {
+  const email = newEmail();
+  await signUp(page, email);
+  await onboard(page, "Lina");
+  await page.goto("/review");
+  await page.getByRole("button", { name: "Commencer la leçon" }).click();
+  await page.waitForURL("/review/session");
+  // Des mots déjà connus, à l'étape où l'exercice est une écoute.
+  const db = new pg.Client({ connectionString: "postgresql://postgres:postgres@127.0.0.1:54322/postgres" });
+  await db.connect();
+  await db.query(
+    `insert into public.review_schedule
+       (user_vocabulary_id, user_id, phase, initial_step, stability, difficulty, repetitions, due_at, last_reviewed_at, algorithm)
+     select v.id, v.user_id, 'adaptive', 3, 30, 5, 0, now(), now() - interval '30 days', 'test'
+     from public.user_vocabulary v join auth.users u on u.id = v.user_id where u.email = $1
+     on conflict (user_vocabulary_id) do update
+       set phase = 'adaptive', initial_step = 3, stability = 30, difficulty = 5, repetitions = 0, last_reviewed_at = now() - interval '30 days'`,
+    [email],
+  );
+  await page.reload();
+  await expect(title(page)).toHaveText("Écoute, puis choisis le sens.");
+  await expectNoOverflow(page);
+  await page.getByRole("button", { name: "Je ne peux pas écouter" }).click();
+  await expect(title(page)).toHaveText("Que veut dire ce mot ?");
+  await expect(progress(page)).toHaveAttribute("value", "0");
+  await expectNoOverflow(page);
+
+  // Le choix est gardé pour les questions suivantes et après un rechargement.
+  await page.getByRole("button", { name: "Je ne sais pas" }).click();
+  await page.getByRole("button", { name: /Je ne connais pas/ }).click();
+  await expect(progress(page)).toHaveAttribute("value", "1");
+  await expect(title(page)).toHaveText("Que veut dire ce mot ?");
+  await page.goto("/profile");
+  const cannotListen = page.getByRole("checkbox", { name: "Je ne peux pas écouter" });
+  await expect(cannotListen).toBeChecked();
+  await page.getByRole("checkbox", { name: "Je ne peux pas parler" }).check();
+  await expectNoOverflow(page);
+  await page.reload();
+  await expect(page.getByRole("checkbox", { name: "Je ne peux pas parler" })).toBeChecked();
+  await page.goto("/review/session");
+  await expect(title(page)).toHaveText("Que veut dire ce mot ?");
+  await page.getByRole("button", { name: "Remettre l'écoute" }).click();
+  await expect(title(page)).toHaveText("Écoute, puis choisis le sens.");
+
+  const { rows } = await db.query(
+    `select h.exercise_type from public.review_history h join auth.users u on u.id = h.user_id where u.email = $1`,
+    [email],
+  );
+  await db.end();
+  expect(rows).toEqual([{ exercise_type: "choose_translation" }]);
 });

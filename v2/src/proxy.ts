@@ -48,7 +48,13 @@ export async function proxy(request: NextRequest) {
   const { pathname, search } = request.nextUrl;
 
   let destination: URL | null = null;
-  if (!isSignedIn && !isPublicPath(pathname)) {
+  // Sur la version d'essai, on arrive directement à l'accueil, avec un profil de démonstration.
+  const opensDemo = process.env.VERCEL_ENV === "preview" && (pathname === "/" || !isPublicPath(pathname));
+  if (opensDemo && !isSignedIn) {
+    destination = new URL("/essai", request.url);
+  } else if (opensDemo && pathname === "/") {
+    destination = new URL("/dashboard", request.url);
+  } else if (!isSignedIn && !isPublicPath(pathname)) {
     destination = new URL("/login", request.url);
     if (pathname !== "/dashboard") destination.searchParams.set("next", pathname + search);
   } else if (hasAccount && isGuestOnlyPath(pathname)) {

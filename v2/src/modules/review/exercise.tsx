@@ -3,6 +3,7 @@
 import { Volume2 } from "lucide-react";
 import { useState, type FormEvent, type ReactNode, type Ref } from "react";
 import { Button, buttonClass } from "@/components/ui/button";
+import { ChoiceButton } from "@/components/ui/choice-button";
 import type { Accent } from "@/modules/vocabulary/domain";
 import { ListenButton, useListen } from "@/modules/vocabulary/listen";
 import { checkTyped, choicesFor, findGap, safeDefinition, type Exercise, type ReviewItem } from "./domain";
@@ -17,9 +18,10 @@ type ExerciseProps = {
   accent: Accent;
   headingRef: Ref<HTMLHeadingElement>;
   onAnswer: (answer: Answer) => void;
+  onCannotListen: () => void;
 };
 
-export function ExerciseView({ item, exercise, accent, headingRef, onAnswer }: ExerciseProps) {
+export function ExerciseView({ item, exercise, accent, headingRef, onAnswer, onCannotListen }: ExerciseProps) {
   const title = (text: string) => (
     <h1 ref={headingRef} tabIndex={-1} className="text-lg font-semibold text-muted outline-none">
       {text}
@@ -46,7 +48,7 @@ export function ExerciseView({ item, exercise, accent, headingRef, onAnswer }: E
     case "listen":
       return (
         <Layout title={title("Écoute, puis choisis le sens.")}>
-          <ListenPrompt text={item.lemma} accent={accent} />
+          <ListenPrompt text={item.lemma} accent={accent} onCannotListen={onCannotListen} />
           <Choices item={item} field="translation" onAnswer={onAnswer} />
         </Layout>
       );
@@ -116,9 +118,10 @@ function Layout({ title, children }: { title: ReactNode; children: ReactNode }) 
   );
 }
 
-function ListenPrompt({ text, accent }: { text: string; accent: Accent }) {
+type ListenPromptProps = { text: string; accent: Accent; onCannotListen: () => void };
+
+function ListenPrompt({ text, accent, onCannotListen }: ListenPromptProps) {
   const { listen, message } = useListen();
-  const [isShown, setIsShown] = useState(false);
   return (
     <div className="space-y-3">
       <div className="flex flex-wrap items-center gap-3">
@@ -126,17 +129,10 @@ function ListenPrompt({ text, accent }: { text: string; accent: Accent }) {
           <Volume2 aria-hidden className="size-6" />
           Écouter
         </button>
-        {!isShown && (
-          <Button type="button" variant="secondary" onClick={() => setIsShown(true)}>
-            Lire le mot à la place
-          </Button>
-        )}
+        <Button type="button" variant="secondary" onClick={onCannotListen}>
+          Je ne peux pas écouter
+        </Button>
       </div>
-      {isShown && (
-        <p lang="en" className="font-display text-4xl font-bold wrap-break-word">
-          {text}
-        </p>
-      )}
       <p role="status" className="text-base text-muted empty:hidden">
         {message}
       </p>
@@ -146,26 +142,21 @@ function ListenPrompt({ text, accent }: { text: string; accent: Accent }) {
 
 type AnswerProps = { onAnswer: (answer: Answer) => void };
 
-const choiceClass =
-  "min-h-14 rounded-xl border border-line-strong bg-surface px-4 py-3 text-left text-lg wrap-break-word transition-colors hover:bg-sunken";
-
 function Choices({ item, field, onAnswer }: AnswerProps & { item: ReviewItem; field: "lemma" | "translation" }) {
   return (
     <div className="grid gap-2 sm:grid-cols-2">
       {choicesFor(item, field).map((choice) => (
-        <button
+        <ChoiceButton
           key={choice}
-          type="button"
           lang={field === "lemma" ? "en" : undefined}
           onClick={() => onAnswer({ outcome: choice === item[field] ? "right" : "wrong" })}
-          className={choiceClass}
         >
           {choice}
-        </button>
+        </ChoiceButton>
       ))}
-      <button type="button" onClick={() => onAnswer({ outcome: "wrong" })} className={`${choiceClass} text-muted sm:col-span-2`}>
+      <ChoiceButton onClick={() => onAnswer({ outcome: "wrong" })} className="text-muted sm:col-span-2">
         Je ne sais pas
-      </button>
+      </ChoiceButton>
     </div>
   );
 }

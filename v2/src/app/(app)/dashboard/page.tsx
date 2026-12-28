@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { buttonClass } from "@/components/ui/button";
 import { Panel } from "@/components/ui/panel";
+import { ChallengeCard } from "@/modules/challenge/challenge-card";
 import { formatDuration, goalProgress, lastSevenDays, overallLevel } from "@/modules/dashboard/domain";
 import { getDashboard } from "@/modules/dashboard/queries";
 import { SkillScale } from "@/modules/dashboard/skill-scale";
@@ -42,10 +43,11 @@ export default async function DashboardPage() {
         </h1>
         <p className="mt-2 max-w-prose text-muted">
           {isNew
-            ? "Tout est prêt. Commence par le test de niveau ou par quelques mots : tout ce que tu feras s'affichera ici."
+            ? `Tout est prêt. Commence par ${isTested ? "quelques mots" : "le test de niveau ou par quelques mots"} : tout ce que tu feras s'affichera ici.`
             : "Voici où tu en es."}
         </p>
       </header>
+      <ChallengeCard user={account.id} today={stats.today} />
       <div className="grid gap-6 lg:grid-cols-2">
         <Panel title="Aujourd'hui">
           <TodayGoals goals={goals} />

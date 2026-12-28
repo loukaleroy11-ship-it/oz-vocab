@@ -96,11 +96,39 @@
   }
 }
 
+/* Petits effets de jeu. */
+@keyframes pop {
+  0% { transform: scale(0.94); }
+  55% { transform: scale(1.04); }
+  100% { transform: scale(1); }
+}
+@keyframes bloom {
+  from { transform: scale(0); }
+  70% { transform: scale(1.15); }
+  to { transform: scale(1); }
+}
+@keyframes shake {
+  20%, 60% { transform: translateX(-5px); }
+  40%, 80% { transform: translateX(5px); }
+}
+.shake {
+  animation: shake 0.35s ease-in-out;
+}
+.pop {
+  animation: pop 0.3s ease-out;
+}
+.bloom {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: bloom 0.45s ease-out backwards;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
   *::after {
     animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
     transition-duration: 0.01ms !important;
   }
 }

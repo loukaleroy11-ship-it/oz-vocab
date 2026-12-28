@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { Logo } from "@/components/ui/logo";
+import { DemoBanner } from "@/modules/demo/banner";
+import { isPreview } from "@/modules/demo/access";
 import { FeedbackButton } from "@/modules/feedback/feedback-button";
 import { MobileNav, SideNav } from "@/modules/navigation/app-nav";
 import { getAccount } from "@/modules/profile/queries";
@@ -30,7 +32,7 @@ export default async function AppLayout({ children }: LayoutProps<"/">) {
         id="contenu"
         className="mx-auto w-full max-w-5xl px-5 pt-8 pb-32 sm:px-8 lg:py-12"
       >
-        {account.isTrial && <TrialBanner />}
+        {isPreview() ? <DemoBanner isDemo={account.isTrial} /> : account.isTrial && <TrialBanner />}
         {children}
         <FeedbackButton className="mt-12 lg:hidden" />
       </main>

@@ -19,6 +19,7 @@ export default defineConfig({
   ],
   webServer: {
     command: "npm run start",
+    env: { OZ_DEMO: "oui" },
     url: `${baseURL}/login`,
     reuseExistingServer: !process.env.CI,
   },

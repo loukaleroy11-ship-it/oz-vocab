@@ -4,16 +4,19 @@ import { redirect } from "next/navigation";
 import { buttonClass } from "@/components/ui/button";
 import { PageHeader } from "@/components/ui/page-header";
 import { Panel } from "@/components/ui/panel";
+import { FinishParty } from "@/modules/play/finish";
+import { MimosaBranch } from "@/modules/play/mimosa-branch";
 import { getAccount } from "@/modules/profile/queries";
-import { describeReviewDate, describeTime } from "@/modules/review/domain";
+import { describeReviewDate, describeTime, needsFirstLesson } from "@/modules/review/domain";
 import { getNextReview, getReviewOverview, getSummary } from "@/modules/review/queries";
 import { StartReviewButton } from "@/modules/review/start-button";
 
 export const metadata: Metadata = { title: "Bilan de la session" };
 
 export default async function ReviewSummaryPage({ params }: PageProps<"/review/[id]">) {
+  const { id } = await params;
   const [summary, overview, next, account] = await Promise.all([
-    getSummary((await params).id),
+    getSummary(id),
     getReviewOverview(),
     getNextReview(),
     getAccount(),
@@ -30,7 +33,15 @@ export default async function ReviewSummaryPage({ params }: PageProps<"/review/[
   return (
     <>
       <PageHeader title="Session terminée" description="Tes réponses ont fixé la prochaine date de chaque mot." />
+      <FinishParty session={id} />
       <div className="space-y-6">
+        {summary.checked > 0 && (
+          <div className="rounded-2xl bg-primary-soft p-5 sm:p-6">
+            <p className="font-display text-2xl font-bold">{praise(summary.correct, summary.checked)}</p>
+            <p className="mt-1">Une fleur ouverte par bonne réponse.</p>
+            <MimosaBranch open={summary.correct} total={summary.checked} />
+          </div>
+        )}
         <dl className="grid grid-cols-2 gap-x-4 gap-y-6 rounded-2xl border border-line bg-surface p-5 sm:grid-cols-3 sm:p-6 lg:grid-cols-5">
           {figures.map(({ label, value }) => (
             <div key={label} className="flex flex-col-reverse justify-end">
@@ -41,6 +52,13 @@ export default async function ReviewSummaryPage({ params }: PageProps<"/review/[
         </dl>
         {summary.again.length > 0 && <WordPanel title="À retravailler" words={summary.again} />}
         {summary.hard.length > 0 && <WordPanel title="Difficiles" words={summary.hard} />}
+        {!needsFirstLesson(overview, true) && (
+          <Panel title="Place aux exercices" description="Entraîne-toi sur tes mots, autant de leçons que tu veux aujourd'hui.">
+            <Link href="/review/lesson" className={buttonClass("primary", "min-h-14 px-8 text-lg")}>
+              Faire les exercices
+            </Link>
+          </Panel>
+        )}
         <Panel title="Prochaine session">
           <p className="mb-5">
             {canContinue
@@ -59,6 +77,14 @@ export default async function ReviewSummaryPage({ params }: PageProps<"/review/[
       </div>
     </>
   );
+}
+
+/** Le message suit le vrai résultat : on félicite une réussite, on encourage après une session difficile. */
+function praise(correct: number, checked: number) {
+  if (correct === checked) return "Sans faute, bravo !";
+  if (correct / checked >= 0.7) return "Belle session !";
+  if (correct > 0) return "Tu as tenu jusqu'au bout.";
+  return "Tu as tenu jusqu'au bout. Ces mots vont revenir bientôt.";
 }
 
 function WordPanel({ title, words }: { title: string; words: Array<{ id: string; lemma: string }> }) {

@@ -10,6 +10,7 @@ import { getDashboard } from "@/modules/dashboard/queries";
 import { isAdmin } from "@/modules/feedback/queries";
 import { GoalsForm } from "@/modules/goals/goals-form";
 import { getGoals } from "@/modules/goals/queries";
+import { LimitsForm } from "@/modules/limits/limits-form";
 import { PreferencesForm, ProfileForm } from "@/modules/profile/profile-forms";
 import { EndTrial } from "@/modules/trial/end-trial";
 import { getAccount } from "@/modules/profile/queries";
@@ -46,6 +47,12 @@ export default async function ProfilePage() {
         </Panel>
         <Panel title="Préférences">
           <PreferencesForm account={account} />
+        </Panel>
+        <Panel
+          title="Écouter et parler"
+          description="Sans son ou sans micro, les exercices s'adaptent. Ce choix est gardé sur cet appareil."
+        >
+          <LimitsForm user={account.id} />
         </Panel>
         {!account.isTrial && (
           <Panel title="Mot de passe">

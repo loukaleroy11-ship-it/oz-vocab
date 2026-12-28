@@ -1,4 +1,4 @@
-const PUBLIC_PATHS = ["/", "/login", "/signup", "/forgot-password", "/privacy"];
+const PUBLIC_PATHS = ["/", "/login", "/signup", "/forgot-password", "/privacy", "/essai"];
 const GUEST_ONLY_PATHS = ["/login", "/signup", "/forgot-password"];
 
 export function isPublicPath(pathname: string) {

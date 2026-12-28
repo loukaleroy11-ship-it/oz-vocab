@@ -9,5 +9,5 @@ export const metadata: Metadata = { title: "Session de révision" };
 export default async function ReviewSessionPage() {
   const [session, account] = await Promise.all([getCurrentSession(), getAccount()]);
   if (!session) redirect("/review");
-  return <ReviewRunner key={session.id} session={session} accent={account.accent} />;
+  return <ReviewRunner key={session.id} session={session} accent={account.accent} user={account.id} />;
 }

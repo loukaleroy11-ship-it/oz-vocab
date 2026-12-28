@@ -9,6 +9,7 @@ import {
   exerciseFor,
   safeDefinition,
   findGap,
+  withoutListening,
   type ReviewItem,
 } from "@/modules/review/domain";
 
@@ -38,6 +39,11 @@ describe("choix de l'exercice", () => {
     expect(["listen", "choose_word"]).toContain(exerciseFor(item({ step: 1 })));
     expect(exerciseFor(item({ step: 2 }))).toBe("definition");
     expect(exerciseFor(item({ step: 3 }))).toBe("gap");
+  });
+
+  it("remplace l'écoute par la même question à l'écrit, et rien d'autre", () => {
+    expect(withoutListening("listen")).toBe("choose_translation");
+    expect(withoutListening("gap")).toBe("gap");
   });
 
   it("varie ensuite, et ne demande jamais ce que la fiche ne contient pas", () => {

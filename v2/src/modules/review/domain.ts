@@ -42,6 +42,13 @@ export type ReviewItem = {
   intervals: Record<Rating, number>;
 };
 
+/** Ce qu'il faut pour afficher l'essentiel d'une fiche. */
+export type CardWord = Pick<
+  ReviewItem,
+  | "word_id" | "lemma" | "kind" | "word_class" | "translation" | "alternatives"
+  | "definition" | "explanation" | "examples" | "pronunciations"
+>;
+
 /** Un exemple où le mot apparaît tel quel, coupé autour de lui. */
 export function findGap(item: Pick<ReviewItem, "lemma" | "examples">) {
   const word = item.lemma.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -50,6 +57,7 @@ export function findGap(item: Pick<ReviewItem, "lemma" | "examples">) {
     const found = pattern.exec(example.en);
     if (!found) continue;
     return {
+      word: found[0],
       before: example.en.slice(0, found.index),
       after: example.en.slice(found.index + found[0].length),
       translation: example.fr,
@@ -85,6 +93,10 @@ export function exerciseFor(item: ReviewItem): Exercise {
   );
   return rotation[item.repetitions % rotation.length];
 }
+
+/** Sans son, la même question se pose à l'écrit : elle ne compte ni comme fausse ni comme écoutée. */
+export const withoutListening = (exercise: Exercise): Exercise =>
+  exercise === "listen" ? "choose_translation" : exercise;
 
 export type Step =
   | { kind: "discover"; item: ReviewItem }
@@ -149,6 +161,13 @@ export function checkTyped(item: Pick<ReviewItem, "lemma" | "pronunciations">, t
   if (accepted.includes(given)) return "right";
   return accepted.some((word) => word.length >= 5 && isOneSlipAway(given, word)) ? "almost" : "wrong";
 }
+
+/**
+ * La première leçon du jour sert à apprendre et à revoir les mots prévus. Les leçons d'exercices
+ * s'ouvrent ensuite, ou tout de suite s'il n'y a rien de prévu.
+ */
+export const needsFirstLesson = (overview: { open_remaining: number; due: number; new: number }, isDone: boolean) =>
+  overview.open_remaining > 0 || (!isDone && overview.due + overview.new > 0);
 
 /** « demain », « dans 4 jours », « dans 2 mois ». */
 export function describeInterval(days: number) {

@@ -107,6 +107,26 @@ export async function getSummary(id: string) {
   };
 }
 
+/** Vrai si une session de révision est déjà terminée aujourd'hui, dans le fuseau de l'utilisateur. */
+export async function hasFinishedToday() {
+  const user = await requireUser();
+  const supabase = await createClient();
+  const [statistics, activity] = await Promise.all([
+    supabase.from("user_statistics").select("today").eq("user_id", user.id).single(),
+    supabase
+      .from("daily_activity")
+      .select("day")
+      .eq("user_id", user.id)
+      .gt("review_sessions", 0)
+      .order("day", { ascending: false })
+      .limit(1)
+      .maybeSingle(),
+  ]);
+  const error = statistics.error ?? activity.error;
+  if (error) throw new Error(`Activité du jour illisible : ${error.message}`);
+  return activity.data !== null && activity.data.day === statistics.data?.today;
+}
+
 /** Prochaine date de révision, tous mots confondus ou pour un seul mot. */
 export async function getNextReview(wordId?: string) {
   await requireUser();

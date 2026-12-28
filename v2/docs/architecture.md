@@ -22,7 +22,8 @@ Aucun écart avec la stack demandée. Deux précisions :
 src/
   app/            Pages et routes. Assemblent les modules, sans logique métier.
   modules/        Un dossier par domaine : auth, profile, goals, dashboard, navigation, roadmap,
-                  vocabulary, placement, review, grammar.
+                  vocabulary, placement, review, games, play, challenge, limits, trial, grammar.
+                  « demo » ne s'ouvre que sur les versions d'essai de Vercel, jamais sur le site.
   components/ui/  Composants réutilisables, sans connaissance du métier.
   lib/            Outils communs : session, Supabase, configuration, sécurité.
   proxy.ts        Premier filtre de chaque requête.

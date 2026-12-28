@@ -4,16 +4,27 @@ import { buttonClass } from "@/components/ui/button";
 import { PageHeader } from "@/components/ui/page-header";
 import { Panel } from "@/components/ui/panel";
 import { getAccount } from "@/modules/profile/queries";
-import { describeReviewDate } from "@/modules/review/domain";
-import { getNextReview, getReviewOverview } from "@/modules/review/queries";
+import { describeReviewDate, needsFirstLesson } from "@/modules/review/domain";
+import { getNextReview, getReviewOverview, hasFinishedToday } from "@/modules/review/queries";
 import { StartReviewButton } from "@/modules/review/start-button";
 import { UpcomingReviews } from "@/modules/review/upcoming";
 
 export const metadata: Metadata = { title: "Réviser" };
 
 export default async function ReviewPage() {
-  const [overview, next, account] = await Promise.all([getReviewOverview(), getNextReview(), getAccount()]);
+  const [overview, next, account, isDone] = await Promise.all([
+    getReviewOverview(),
+    getNextReview(),
+    getAccount(),
+    hasFinishedToday(),
+  ]);
   const inSession = Math.min(overview.due, overview.session_size) + overview.new;
+  const waiting = [
+    overview.due > 0 && `${plural(overview.due, "mot", "mots")} à revoir`,
+    overview.new > 0 && plural(overview.new, "nouveau mot", "nouveaux mots"),
+  ]
+    .filter(Boolean)
+    .join(" et ");
   const hasSchedule = overview.upcoming.some(({ count }) => count > 0);
   return (
     <>
@@ -26,24 +37,43 @@ export default async function ReviewPage() {
             </p>
             <StartReviewButton label="Reprendre" />
           </section>
-        ) : inSession > 0 ? (
+        ) : needsFirstLesson(overview, isDone) ? (
           <section className="space-y-5">
+            <h2 className="text-2xl font-bold">Première leçon du jour</h2>
             <p className="text-xl">
-              {[
-                overview.due > 0 && `${plural(overview.due, "mot", "mots")} à revoir`,
-                overview.new > 0 && plural(overview.new, "nouveau mot", "nouveaux mots"),
-              ]
-                .filter(Boolean)
-                .join(" et ")}
+              {waiting}
               {overview.due > overview.session_size && `, par sessions de ${overview.session_size}`}.
             </p>
-            <StartReviewButton label="Réviser" />
+            <p className="max-w-prose text-muted">
+              Tu apprends d&apos;abord les mots du jour. Les exercices s&apos;ouvrent ensuite, autant de fois que tu veux.
+            </p>
+            <StartReviewButton label="Commencer la leçon" />
+          </section>
+        ) : next ? (
+          <section className="space-y-5">
+            <h2 className="text-2xl font-bold">Leçon d&apos;exercices</h2>
+            <p className="max-w-prose text-xl">
+              {isDone ? "Ta première leçon du jour est faite." : "Rien à réviser pour l'instant."} Entraîne-toi sur tes
+              mots, autant de fois que tu veux.
+            </p>
+            <Link href="/review/lesson" className={buttonClass("primary", "min-h-14 px-8 text-lg")}>
+              Nouvelle leçon
+            </Link>
+            <p className="max-w-prose text-muted">
+              Ces exercices ne changent pas tes dates.
+              {inSession === 0 && ` Prochaine révision ${describeReviewDate(next, account.timezone)}.`}
+            </p>
+            {inSession > 0 && (
+              <div className="space-y-3">
+                <p>Il reste aussi {waiting}.</p>
+                <StartReviewButton label={overview.new > 0 ? "Apprendre d'autres mots" : "Continuer les révisions"} />
+              </div>
+            )}
           </section>
         ) : (
           <section className="space-y-5">
             <p className="text-xl">
               Rien à réviser pour l&apos;instant.
-              {next && ` Prochaine révision ${describeReviewDate(next, account.timezone)}.`}
             </p>
             <Link href="/vocabulary" className={buttonClass("secondary")}>
               Choisir d&apos;autres mots

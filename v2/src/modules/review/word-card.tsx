@@ -2,10 +2,10 @@ import Link from "next/link";
 import type { Accent } from "@/modules/vocabulary/domain";
 import { describeWord } from "@/modules/vocabulary/domain";
 import { ListenButton } from "@/modules/vocabulary/listen";
-import type { ReviewItem } from "./domain";
+import type { CardWord } from "./domain";
 
 /** L'essentiel d'une fiche, montré à la découverte d'un mot et après chaque réponse. */
-export function WordCard({ item, accent }: { item: ReviewItem; accent: Accent }) {
+export function WordCard({ item, accent }: { item: CardWord; accent: Accent }) {
   const pronunciation = item.pronunciations.find((entry) => entry.accent === accent) ?? item.pronunciations[0];
   const [example] = item.examples;
   return (
