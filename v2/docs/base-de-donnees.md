@@ -66,6 +66,9 @@ vrais élèves. La correction se fait dans la base : le navigateur ne reçoit ja
   résultats à ceux de la bibliothèque de référence `py-fsrs`.
 - **Acquis** : un mot l'est une fois le jour 21 réussi. Oublié, il redevient « en cours » jusqu'à ce
   que son intervalle atteigne de nouveau 14 jours.
+- **Mot déjà acquis** : noté « je connais parfaitement », puis mis de côté par `stop_word`. L'application
+  reconnaît ces mots à leur dernière note et les compte comme acquis (`getKnownWords`), sans changement de
+  la base. Quand le catalogue dépassera quelques centaines de mots acquis, un vrai statut sera préférable.
 - **Session** : 20 mots au plus. Les révisions dues passent d'abord, classées par retard, difficulté,
   fréquence, niveau et solidité du souvenir. S'il reste de la place, jusqu'à 10 nouveaux mots
   s'ajoutent : ceux que l'utilisateur a choisis, puis ceux de son niveau dans la limite de son

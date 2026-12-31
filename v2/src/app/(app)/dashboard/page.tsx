@@ -14,26 +14,29 @@ import { EditGoalsLink, TodayGoals } from "@/modules/dashboard/today-goals";
 import { WeekChart } from "@/modules/dashboard/week-chart";
 import { getGoals } from "@/modules/goals/queries";
 import { getAccount } from "@/modules/profile/queries";
+import { getKnownWords } from "@/modules/vocabulary/queries";
 
 export const metadata: Metadata = { title: "Accueil" };
 
 export default async function DashboardPage() {
-  const [account, targets, { stats, levels, activity }, badges] = await Promise.all([
+  const [account, targets, { stats, levels, activity }, badges, known] = await Promise.all([
     getAccount(),
     getGoals(),
     getDashboard(),
     getBadges(),
+    getKnownWords(),
   ]);
   const goals = goalProgress(targets, activity.find((entry) => entry.day === stats.today));
   const level = overallLevel(levels);
-  const isNew = stats.total_sessions === 0 && stats.words_learning + stats.words_acquired === 0;
+  const acquired = stats.words_acquired + known.size;
+  const isNew = stats.total_sessions === 0 && stats.words_learning + acquired === 0;
   const isTested = levels.vocabulary !== undefined;
 
   const next = nextBadge(badges);
 
   const words = [
     { label: "En cours", value: stats.words_learning },
-    { label: "Acquis", value: stats.words_acquired },
+    { label: "Acquis", value: acquired },
     { label: "À réviser", value: stats.words_due },
   ];
   const habits = [

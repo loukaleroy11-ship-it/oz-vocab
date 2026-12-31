@@ -37,9 +37,33 @@ const catalogRows = z.array(
 );
 export type CatalogWord = z.infer<typeof catalogRows>[number];
 
+const setAsideRows = z.array(
+  z.object({ word_id: z.string(), review_history: z.array(z.object({ rating: z.string() })) }),
+);
+
+/**
+ * Mots déclarés acquis : mis de côté juste après « je connais parfaitement ». Ils ne reviennent plus
+ * en révision, mais comptent comme acquis partout où l'utilisateur voit ses mots.
+ */
+export const getKnownWords = cache(async (): Promise<Set<string>> => {
+  const user = await requireUser();
+  const supabase = await createClient();
+  const { data, error } = await supabase
+    .from("user_vocabulary")
+    .select("word_id, review_history (rating)")
+    .eq("user_id", user.id)
+    .eq("status", "suspended")
+    .order("reviewed_at", { referencedTable: "review_history", ascending: false })
+    .limit(1, { referencedTable: "review_history" });
+  if (error) throw new Error(`Mots acquis illisibles : ${error.message}`);
+  const known = setAsideRows.parse(data).filter(({ review_history: [last] }) => last?.rating === "easy");
+  return new Set(known.map(({ word_id }) => word_id));
+});
+
 /** Une page du catalogue, dans l'ordre d'apprentissage. */
 export async function getCatalog(filters: CatalogFilters) {
   await requireUser();
+  const known = await getKnownWords();
   const supabase = await createClient();
   let query = supabase
     .from("vocabulary_catalog")
@@ -48,7 +72,9 @@ export async function getCatalog(filters: CatalogFilters) {
     });
 
   if (filters.list === "suivis") query = query.eq("learning_status", "learning");
-  if (filters.list === "acquis") query = query.eq("learning_status", "acquired");
+  if (filters.list === "acquis") {
+    query = query.or(["learning_status.eq.acquired", ...(known.size ? [`id.in.(${[...known].join()})`] : [])].join());
+  }
   if (filters.list === "perso") query = query.eq("is_personal", true);
   if (filters.level) query = query.eq("cefr_level", filters.level);
   if (filters.frequency) query = query.eq("frequency_band", filters.frequency);
@@ -65,7 +91,10 @@ export async function getCatalog(filters: CatalogFilters) {
     .range(start, start + PAGE_SIZE - 1);
   // PGRST103 : page au-delà de la fin, par exemple après avoir retiré des mots.
   if (error && error.code !== "PGRST103") throw new Error(`Catalogue illisible : ${error.message}`);
-  return { words: catalogRows.parse(data ?? []), total: count ?? 0 };
+  const words = catalogRows
+    .parse(data ?? [])
+    .map((word) => (known.has(word.id) ? { ...word, learning_status: "acquired" as const } : word));
+  return { words, total: count ?? 0 };
 }
 
 const source = z.object({ name: z.string(), url: z.string().nullable(), license: z.string(), description: z.string().nullable() });
@@ -148,7 +177,12 @@ export const getWord = cache(async (id: string) => {
 
   const row = wordRow.parse(data);
   const status = row.user_vocabulary[0]?.status ?? null;
-  return { ...row, isPersonal: row.owner_id !== null, isFollowed: status !== null && status !== "suspended" };
+  return {
+    ...row,
+    isPersonal: row.owner_id !== null,
+    isFollowed: status !== null && status !== "suspended",
+    isKnown: (await getKnownWords()).has(row.id),
+  };
 });
 export type Word = Awaited<ReturnType<typeof getWord>>;
 

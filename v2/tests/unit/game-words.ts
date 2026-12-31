@@ -12,6 +12,7 @@ export const word = (place: number, changes: Partial<GameWord> = {}): GameWord =
   examples: [{ en: `This is word${place} here.`, fr: `Voici mot${place}.` }],
   pronunciations: [],
   isFollowed: false,
+  isSetAside: false,
   reviewedAt: null,
   ...changes,
 });

@@ -69,6 +69,7 @@ const summaryRow = z.object({
       rating,
       answered_correctly: z.boolean().nullable(),
       user_vocabulary: z.object({
+        status: z.string(),
         vocabulary_words: z.object({ id: z.string(), lemma: z.string() }),
       }),
     }),
@@ -84,7 +85,7 @@ export async function getSummary(id: string) {
     .from("review_sessions")
     .select(
       `completed_at, duration_seconds,
-       review_history (rating, answered_correctly, user_vocabulary (vocabulary_words (id, lemma)))`,
+       review_history (rating, answered_correctly, user_vocabulary (status, vocabulary_words (id, lemma)))`,
     )
     .eq("id", id)
     .order("reviewed_at", { referencedTable: "review_history" })
@@ -104,6 +105,9 @@ export async function getSummary(id: string) {
     correct: row.review_history.filter((answer) => answer.answered_correctly).length,
     hard: wordsRated("hard"),
     again: wordsRated("again"),
+    known: row.review_history
+      .filter((answer) => answer.rating === "easy" && answer.user_vocabulary.status === "suspended")
+      .map((answer) => answer.user_vocabulary.vocabulary_words),
   };
 }
 

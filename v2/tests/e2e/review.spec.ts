@@ -30,6 +30,7 @@ test("une session de révision se fait, se reprend et donne un bilan", async ({ 
   await page.waitForURL("/review/session");
 
   const known = new Map<string, string>();
+  let mastered = "";
   for (let done = 0; done < 10; done++) {
     // Fermer puis rouvrir en cours de route : la session reprend au même point.
     if (done === 4) {
@@ -56,7 +57,9 @@ test("une session de révision se fait, se reprend et donne un bilan", async ({ 
       const right = choices.find((choice) => expected === choice || expected.startsWith(`${choice}, `))!;
       await page.getByRole("button", { name: right, exact: true }).click();
       await expect(title(page)).toHaveText("C'est juste.");
-      await page.getByRole("button", { name: done === 1 ? /difficultés/ : "Je connais dans 2 jours" }).click();
+      await expect(page.getByRole("button", { name: /difficultés/ })).toHaveCount(0);
+      if (done === 1) mastered = word;
+      await page.getByRole("button", { name: done === 1 ? "Mot déjà acquis ne revient plus" : "Je connais dans 2 jours" }).click();
     }
   }
 
@@ -66,8 +69,22 @@ test("une session de révision se fait, se reprend et donne un bilan", async ({ 
   await expect(page.getByRole("heading", { name: "À retravailler" })).toBeVisible();
   await expectNoOverflow(page);
 
+  await expect(page.getByRole("region", { name: "Mots acquis" }).getByRole("link")).toHaveText([mastered]);
+
   await page.goto("/dashboard");
   await expect(page.getByText("1 / 1")).toBeVisible();
+  const acquired = page.getByRole("region", { name: "Mes mots" }).getByText("Acquis").locator("..");
+  await expect(acquired).toContainText("1");
+
+  // Un mot déclaré acquis se retrouve dans sa liste, et peut revenir en révision.
+  await page.goto("/vocabulary?liste=acquis");
+  await page.getByRole("main").getByRole("link", { name: new RegExp(`^${mastered}\\b`) }).click();
+  await expect(page.getByText("Mot acquis, il ne revient plus")).toBeVisible();
+  await expectNoOverflow(page);
+  await page.getByRole("button", { name: "Le réviser à nouveau" }).click();
+  await expect(page.getByText("Dans ta liste")).toBeVisible();
+  await page.goto("/vocabulary?liste=acquis");
+  await expect(page.getByRole("main").getByRole("link", { name: new RegExp(`^${mastered}\\b`) })).toHaveCount(0);
   await page.goto("/review");
   await expect(page.getByRole("heading", { name: "Les sept prochains jours" })).toBeVisible();
 });

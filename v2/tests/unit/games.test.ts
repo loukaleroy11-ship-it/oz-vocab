@@ -15,6 +15,11 @@ describe("les mots d'une partie", () => {
     expect(pool.slice(0, 5).every(({ isFollowed }) => isFollowed)).toBe(true);
     expect(pool.slice(5).map(({ lemma }) => lemma)).toEqual(["word5", "word6", "word7"]);
   });
+
+  it("ne reprennent pas un mot déclaré acquis", () => {
+    const list = words.map((item, place) => ({ ...item, isSetAside: place === 5 }));
+    expect(selectPool(list, 8, "a").slice(5).map(({ lemma }) => lemma)).toEqual(["word6", "word7", "word8"]);
+  });
 });
 
 describe("les paires", () => {

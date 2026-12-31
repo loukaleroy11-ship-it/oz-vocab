@@ -5,6 +5,8 @@ import { recordingKey } from "@/modules/vocabulary/recording-key.mjs";
 
 export type GameWord = CardWord & {
   isFollowed: boolean;
+  /** Mot déclaré acquis ou retiré de la liste : il peut servir de mauvaise réponse, jamais de question. */
+  isSetAside: boolean;
   /** Dernière révision, ou null si le mot n'a pas encore été appris. */
   reviewedAt: string | null;
 };
@@ -36,7 +38,7 @@ const isVivid = ({ word_class }: Pick<GameWord, "word_class">) =>
 /** Les mots de l'utilisateur d'abord, puis les premiers du catalogue. « words » suit l'ordre d'apprentissage. */
 export function selectPool(words: readonly GameWord[], size: number, seed: string) {
   const followed = shuffle(words.filter((word) => word.isFollowed), seededRandom(seed));
-  return [...followed, ...words.filter((word) => !word.isFollowed && isVivid(word))].slice(0, size);
+  return [...followed, ...words.filter((word) => !word.isFollowed && !word.isSetAside && isVivid(word))].slice(0, size);
 }
 
 export type GuessRound = { word: GameWord; choices: string[] };

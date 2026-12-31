@@ -13,7 +13,7 @@ import { Petals } from "@/modules/play/petals";
 import { SoundToggle } from "@/modules/play/sound-toggle";
 import { playCue } from "@/modules/play/sounds";
 import type { Accent } from "@/modules/vocabulary/domain";
-import { submitReview } from "./actions";
+import { submitKnownWord, submitReview } from "./actions";
 import { buildSteps, describeInterval, RATINGS, retryStep, withoutListening, type Rating, type ReviewItem } from "./domain";
 import { ExerciseView, type Answer, type Outcome } from "./exercise";
 import type { ReviewSession } from "./queries";
@@ -26,6 +26,9 @@ const VERDICTS: Record<Outcome, string> = {
   open: "Compare avec la fiche. L'idée est-elle la même ?",
 };
 
+/** Une note, ou « known » pour un mot déjà acquis, qui ne doit plus revenir. */
+type Choice = Rating | "known";
+
 export function ReviewRunner({ session, accent, user }: { session: ReviewSession; accent: Accent; user: string }) {
   const router = useRouter();
   const [steps, setSteps] = useState(() => buildSteps(session.items));
@@ -36,7 +39,7 @@ export function ReviewRunner({ session, accent, user }: { session: ReviewSession
   const [streak, setStreak] = useState(0);
   const { limits, change } = useLimits(user);
   const isSilent = limits.cannotListen;
-  const [saving, setSaving] = useState<Rating | null>(null);
+  const [saving, setSaving] = useState<Choice | null>(null);
   const [hasFailed, setHasFailed] = useState(false);
   const heading = useRef<HTMLHeadingElement>(null);
   // Temps écoulé depuis la dernière réponse enregistrée, découverte des mots comprise.
@@ -80,19 +83,20 @@ export function ReviewRunner({ session, accent, user }: { session: ReviewSession
     setAnswer(null);
   };
 
-  const rate = async (rating: Rating) => {
+  const rate = async (rating: Choice) => {
     if (step.kind !== "exercise" || exercise === null || outcome === null) return;
     setSaving(rating);
     setHasFailed(false);
-    const result = await submitReview({
+    const sent = {
       session: session.id,
       word: step.item.id,
-      rating,
       exercise,
       correct: outcome === "open" ? null : outcome !== "wrong",
       response_ms: Date.now() - clock.current,
       operation: operation.current,
-    }).catch(() => "failed" as const);
+    };
+    const sending = rating === "known" ? submitKnownWord(sent, step.item.word_id) : submitReview({ ...sent, rating });
+    const result = await sending.catch(() => "failed" as const);
     setSaving(null);
     if (result === "failed") {
       setHasFailed(true);
@@ -226,21 +230,24 @@ export function ReviewRunner({ session, accent, user }: { session: ReviewSession
 type RatingButtonsProps = {
   item: ReviewItem;
   outcome: Outcome;
-  saving: Rating | null;
-  onRate: (rating: Rating) => void;
+  saving: Choice | null;
+  onRate: (rating: Choice) => void;
 };
 
 /** Chaque bouton annonce quand le mot reviendra. Une réponse fausse ne peut pas être « connue ». */
 function RatingButtons({ item, outcome, saving, onRate }: RatingButtonsProps) {
-  const ratings = RATINGS.filter(({ value }) => outcome !== "wrong" || value === "again" || value === "hard");
-  const suggested = { right: "good", almost: "hard", wrong: "again", open: null }[outcome];
+  const choices: Array<{ value: Choice; label: string; when: string }> = RATINGS.filter(({ value }) =>
+    outcome === "wrong" ? value === "again" || value === "hard" : value !== "hard",
+  ).map(({ value, label }) => ({ value, label, when: describeInterval(item.intervals[value]) }));
+  if (outcome !== "wrong") choices.push({ value: "known", label: "Mot déjà acquis", when: "ne revient plus" });
+  const suggested = { right: "good", almost: "good", wrong: "again", open: null }[outcome];
   return (
     <div role="group" aria-labelledby="rating-title">
       <h2 id="rating-title" className="mb-3 font-semibold">
         Et toi, tu le connaissais ?
       </h2>
       <div className="grid grid-cols-2 gap-2">
-        {ratings.map(({ value, label }) => (
+        {choices.map(({ value, label, when }) => (
           <button
             key={value}
             type="button"
@@ -250,7 +257,7 @@ function RatingButtons({ item, outcome, saving, onRate }: RatingButtonsProps) {
             className={buttonClass(value === suggested ? "primary" : "secondary", "min-h-16 flex-col gap-0 px-3 py-2 leading-tight")}
           >
             {label}
-            <span className="text-sm font-normal">{describeInterval(item.intervals[value])}</span>
+            <span className="text-sm font-normal">{when}</span>
           </button>
         ))}
       </div>

@@ -62,6 +62,7 @@ export async function getGameWords(): Promise<GameWord[]> {
         examples: sense.vocabulary_examples.map(({ text_en, text_fr }) => ({ en: text_en, fr: text_fr })),
         pronunciations: vocabulary_pronunciations,
         isFollowed: followed !== undefined,
+        isSetAside: user_vocabulary.some(({ status }) => status === "suspended"),
         reviewedAt: followed?.review_schedule[0]?.last_reviewed_at ?? null,
       },
     ];

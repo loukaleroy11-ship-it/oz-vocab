@@ -39,3 +39,17 @@ export async function submitReview(answer: ReviewAnswer): Promise<"saved" | "una
   if (!error) return "saved";
   return error.code === "P0002" ? "unavailable" : "failed";
 }
+
+/**
+ * Note le mot « je connais parfaitement », puis le met de côté : il ne reviendra plus.
+ * Après une coupure entre les deux, un nouvel appui reprend sans compter la réponse deux fois.
+ */
+export async function submitKnownWord(answer: Omit<ReviewAnswer, "rating">, wordId: string): Promise<"saved" | "unavailable" | "failed"> {
+  const target = z.uuid().safeParse(wordId);
+  if (!target.success) return "failed";
+  const result = await submitReview({ ...answer, rating: "easy" });
+  if (result !== "saved") return result;
+  const supabase = await createClient();
+  const { error } = await supabase.rpc("stop_word", { target: target.data });
+  return error ? "failed" : "saved";
+}

@@ -56,7 +56,7 @@ export default async function WordPage({ params }: PageProps<"/vocabulary/[id]">
       <div className="space-y-6">
         <Pronunciation items={pronunciations} />
         <div className="flex flex-wrap items-start gap-3">
-          <FollowButton id={word.id} isFollowed={word.isFollowed} />
+          <FollowButton id={word.id} isFollowed={word.isFollowed} isKnown={word.isKnown} />
           {word.isPersonal && (
             <Link href={`/vocabulary/${word.id}/edit`} className={buttonClass("secondary")}>
               <Pencil aria-hidden className="size-5" />

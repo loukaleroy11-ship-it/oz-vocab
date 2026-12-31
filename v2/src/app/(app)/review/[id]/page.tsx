@@ -56,7 +56,14 @@ export default async function ReviewSummaryPage({ params }: PageProps<"/review/[
         </dl>
         {summary.again.length > 0 && <WordPanel title="À retravailler" words={summary.again} />}
         {summary.hard.length > 0 && <WordPanel title="Difficiles" words={summary.hard} />}
-        {!needsFirstLesson(overview, true) && (
+        {summary.known.length > 0 && (
+          <WordPanel
+            title="Mots acquis"
+            description="Ils ne reviendront plus. Ouvre un mot pour le réviser à nouveau."
+            words={summary.known}
+          />
+        )}
+        {next && !needsFirstLesson(overview, true) && (
           <Panel title="Place aux exercices" description="Entraîne-toi sur tes mots, autant de leçons que tu veux aujourd'hui.">
             <Link href="/review/lesson" className={buttonClass("primary", "min-h-14 px-8 text-lg")}>
               Faire les exercices
@@ -91,9 +98,11 @@ function praise(correct: number, checked: number) {
   return "Tu as tenu jusqu'au bout. Ces mots vont revenir bientôt.";
 }
 
-function WordPanel({ title, words }: { title: string; words: Array<{ id: string; lemma: string }> }) {
+type WordPanelProps = { title: string; description?: string; words: Array<{ id: string; lemma: string }> };
+
+function WordPanel({ title, description, words }: WordPanelProps) {
   return (
-    <Panel title={title}>
+    <Panel title={title} description={description}>
       <ul className="flex flex-wrap gap-2">
         {words.map((word) => (
           <li key={word.id}>

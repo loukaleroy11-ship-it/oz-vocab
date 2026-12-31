@@ -73,8 +73,9 @@ export default async function ReviewPage() {
         ) : (
           <section className="space-y-5">
             <p className="text-xl">
-              Rien à réviser pour l&apos;instant.
+              Rien à réviser pour l&apos;instant.{inSession > 0 && ` Tu peux découvrir ${waiting}.`}
             </p>
+            {inSession > 0 && <StartReviewButton label="Apprendre d'autres mots" />}
             <Link href="/vocabulary" className={buttonClass("secondary")}>
               Choisir d&apos;autres mots
             </Link>
