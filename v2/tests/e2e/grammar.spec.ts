@@ -23,6 +23,7 @@ test("lire une leçon, faire ses exercices et retrouver son résultat", async ({
     const choice = Object.keys(choices).find((key) => text.includes(key));
     if (choice) await page.getByRole("button", { name: choices[choice], exact: true }).click();
     else if (text.includes("Remets les mots")) {
+      await expect(page.getByText("Est-ce que ton frère est à la maison ?")).toBeVisible();
       for (const word of ["is", "your", "brother", "at", "home"]) {
         await page.getByRole("group", { name: "Mots à placer" }).getByRole("button", { name: word, exact: true }).click();
       }

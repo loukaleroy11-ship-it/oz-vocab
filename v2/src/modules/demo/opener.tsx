@@ -17,13 +17,13 @@ async function openDemo() {
   return !error && (await prepareDemo(Intl.DateTimeFormat().resolvedOptions().timeZone));
 }
 
-export function DemoOpener() {
+export function DemoOpener({ destination }: { destination: string }) {
   const [hasFailed, setHasFailed] = useState(false);
   const isStarted = useRef(false);
 
   const start = async () => {
     const isReady = await openDemo().catch(() => false);
-    if (isReady) openFresh("/dashboard");
+    if (isReady) openFresh(destination);
     else setHasFailed(true);
   };
   useEffect(() => {
@@ -31,6 +31,8 @@ export function DemoOpener() {
     if (isStarted.current) return;
     isStarted.current = true;
     void start();
+    // La page d'arrivée ne change pas pendant la préparation.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   if (!hasFailed) {

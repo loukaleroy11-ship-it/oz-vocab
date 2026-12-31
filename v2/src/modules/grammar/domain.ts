@@ -39,6 +39,8 @@ export type GrammarExercise = {
   id: string;
   type: "choice" | "write" | "order";
   prompt: { instruction: string; question: string | null; options: string[]; end?: string };
+  /** Sens de la phrase à remettre en ordre. */
+  translation?: string;
 };
 
 export type Correction = { correct: boolean; expected: string; explanation: string };

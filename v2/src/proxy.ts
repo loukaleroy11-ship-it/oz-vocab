@@ -52,6 +52,7 @@ export async function proxy(request: NextRequest) {
   const opensDemo = process.env.VERCEL_ENV === "preview" && (pathname === "/" || !isPublicPath(pathname));
   if (opensDemo && !isSignedIn) {
     destination = new URL("/essai", request.url);
+    if (pathname !== "/" && pathname !== "/dashboard") destination.searchParams.set("vers", pathname + search);
   } else if (opensDemo && pathname === "/") {
     destination = new URL("/dashboard", request.url);
   } else if (!isSignedIn && !isPublicPath(pathname)) {

@@ -71,7 +71,7 @@ why: explication
 ```
 
 Il faut au moins six exercices. À la place des `a:`, on peut mettre `ok: réponse ; autre réponse` pour
-une réponse écrite, ou remplacer `q:` par `order: phrase` pour des mots à remettre dans l'ordre. Dans
+une réponse écrite, ou remplacer `q:` par `order: phrase` et `fr: traduction` pour des mots à remettre dans l'ordre. Dans
 ce cas, `ok:` donne les autres ordres acceptés. Les formes contractées et complètes sont ajoutées
 automatiquement. Les exercices sur les verbes irréguliers viennent de `irregular-verbs.tsv`.
 

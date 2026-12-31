@@ -266,15 +266,21 @@ const GRAMMAR_FILES = [
   { file: "4-avance.txt", section: "advanced" },
 ];
 
+/** Sens de chaque phrase à remettre en ordre, affiché avant la réponse. */
+const orderTranslations = {};
+
 function buildExercise(section, where, slug, position) {
-  const fields = readSection(section, where, { required: ["d", "ask", "why"], optional: ["q", "ok", "order"], repeated: ["a"] });
+  const fields = readSection(section, where, { required: ["d", "ask", "why"], optional: ["q", "ok", "order", "fr"], repeated: ["a"] });
   const at = section[0].where;
   const difficulty = Number(fields.d);
   if (![1, 2, 3].includes(difficulty)) throw new Error(`${at} : difficulté inconnue`);
   const base = { position, difficulty, explanation: fields.why };
   const alternatives = fields.ok?.split(" ; ") ?? [];
 
+  if (Boolean(fields.order) !== Boolean(fields.fr)) throw new Error(`${at} : « order » et « fr » vont ensemble`);
   if (fields.order) {
+    const id = stableId(`grammar|${slug}|${fields.order}`);
+    orderTranslations[id] = fields.fr;
     const sentence = fields.order.replace(/[.?!]$/, "");
     const words = sentence.replaceAll(",", "").split(" ");
     const shuffled = words
@@ -283,7 +289,7 @@ function buildExercise(section, where, slug, position) {
       .map(({ word }) => word);
     if (shuffled.join(" ") === words.join(" ")) shuffled.reverse();
     return {
-      ...base, id: stableId(`grammar|${slug}|${fields.order}`), type: "order",
+      ...base, id, type: "order",
       prompt: { instruction: fields.ask, question: null, options: shuffled, end: fields.order.slice(sentence.length) },
       answers: [fields.order, ...alternatives],
     };
@@ -423,3 +429,8 @@ console.log(`${words.length} fiches : ${count(words, "level")}`);
 console.log(`${questions.length} questions : ${count(questions, "level")}`);
 console.log(`${lessons.length} leçons, ${exerciseIds.length} exercices, ${verbs.length} verbes irréguliers`);
 console.log(`${spoken.size} textes à enregistrer (python scripts/record-audio.py)`);
+// Dans le code plutôt que dans la base : les phrases déjà installées n'ont pas à être réécrites.
+writeFileSync(
+  `${root}src/modules/grammar/order-translations.json`,
+  `${JSON.stringify(orderTranslations, null, 2)}\n`,
+);

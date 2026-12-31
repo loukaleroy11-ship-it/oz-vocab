@@ -111,7 +111,10 @@ export function PracticeRunner({ slug, title, exercises: initial }: PracticeProp
             {correction.correct ? "C'est juste." : "Pas encore. Voici la réponse."}
           </h1>
           <div className="space-y-4 rounded-2xl border border-line bg-surface p-5 sm:p-6">
-            <Solution exercise={exercise} expected={correction.expected} />
+            <div>
+              <Solution exercise={exercise} expected={correction.expected} />
+              {exercise.translation && <p className="mt-1 text-lg text-muted">{exercise.translation}</p>}
+            </div>
             {!correction.correct && given && (
               <p className="text-muted">
                 Ta réponse : <span lang="en">{given}</span>
@@ -140,6 +143,7 @@ export function PracticeRunner({ slug, title, exercises: initial }: PracticeProp
               <Gapped text={exercise.prompt.question} />
             </p>
           )}
+          {exercise.translation && <p className="text-2xl leading-snug font-semibold">{exercise.translation}</p>}
           <AnswerForm key={exercise.id} exercise={exercise} isSending={isSending} onSend={send} />
           {hasFailed && <Notice tone="error">Ta réponse n&apos;est pas partie. Vérifie ta connexion et réessaie.</Notice>}
         </div>

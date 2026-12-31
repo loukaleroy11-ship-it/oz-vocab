@@ -17,8 +17,11 @@ it("refuse une fiche mal écrite, en disant où", () => {
   expect(() => readSection([], "a.txt:1", { required: ["fr"] })).toThrow("« fr » manque");
 });
 
-it("garde seed.sql à jour avec content/", () => {
+it("garde seed.sql et les traductions à jour avec content/", () => {
+  const translations = "src/modules/grammar/order-translations.json";
   const before = readFileSync("supabase/seed.sql", "utf8");
+  const translated = readFileSync(translations, "utf8");
   execFileSync("node", ["scripts/build-content.mjs"]);
+  expect(readFileSync(translations, "utf8") === translated, "lancer npm run content:build").toBe(true);
   expect(readFileSync("supabase/seed.sql", "utf8") === before, "lancer npm run content:build").toBe(true);
 });

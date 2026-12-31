@@ -54,11 +54,13 @@ why: Avec she : doesn't, puis le verbe sans -s.
 d: 2
 ask: Remets les mots dans l'ordre.
 order: where does your friend live?
+fr: Où habite ton ami ?
 why: Mot interrogatif, puis does, puis le sujet, puis le verbe sans -s.
 --
 d: 3
 ask: Remets les mots dans l'ordre.
 order: he never drinks coffee in the evening.
+fr: Il ne boit jamais de café le soir.
 why: Never se place juste avant le verbe.
 ok: in the evening he never drinks coffee
 --
@@ -123,6 +125,7 @@ why: Is + not, puis le verbe en -ing.
 d: 2
 ask: Remets les mots dans l'ordre.
 order: why are you wearing a coat?
+fr: Pourquoi portes-tu un manteau ?
 why: Dans une question, be passe devant le sujet.
 --
 d: 3
@@ -200,6 +203,7 @@ why: Stop double son p : stopped.
 d: 3
 ask: Remets les mots dans l'ordre.
 order: what time did you arrive yesterday?
+fr: À quelle heure es-tu arrivé hier ?
 why: Mot interrogatif, did, sujet, verbe à la forme de base.
 --
 d: 3
@@ -259,6 +263,7 @@ why: Le résultat compte maintenant. Lose, lost, lost.
 d: 2
 ask: Remets les mots dans l'ordre.
 order: have you ever been to Australia?
+fr: Es-tu déjà allé en Australie ?
 why: Have, sujet, ever, puis le participe passé.
 --
 d: 2
@@ -342,6 +347,7 @@ why: Will not se contracte en won't.
 d: 2
 ask: Remets les mots dans l'ordre.
 order: what are you going to do tonight?
+fr: Qu'est-ce que tu vas faire ce soir ?
 why: Be passe devant le sujet, puis going to et le verbe.
 --
 d: 3

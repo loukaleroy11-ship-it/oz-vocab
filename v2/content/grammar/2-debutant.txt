@@ -43,6 +43,7 @@ why: Mes amis, après le verbe : them.
 d: 2
 ask: Remets les mots dans l'ordre.
 order: she gave it to me.
+fr: Elle me l'a donné.
 why: Le pronom complément suit le verbe, puis vient to me.
 --
 d: 2
@@ -97,6 +98,7 @@ why: Avec I, la négation est am not, sans contraction de not.
 d: 2
 ask: Remets les mots dans l'ordre.
 order: is your brother at home?
+fr: Est-ce que ton frère est à la maison ?
 why: Dans une question, be passe devant le sujet.
 --
 d: 2
@@ -151,6 +153,7 @@ why: Doesn't have, sans -s, ou hasn't got.
 d: 2
 ask: Remets les mots dans l'ordre.
 order: does she have a bike?
+fr: Est-ce qu'elle a un vélo ?
 why: Does, le sujet, puis have à sa forme de base.
 --
 d: 2
@@ -400,6 +403,7 @@ err: a car blue = a blue car = L'adjectif se place avant le nom.
 d: 1
 ask: Remets les mots dans l'ordre.
 order: I have a small black dog.
+fr: J'ai un petit chien noir.
 why: Les adjectifs se placent avant le nom, la taille avant la couleur.
 --
 d: 1
@@ -413,12 +417,14 @@ why: Le complément suit directement le verbe.
 d: 1
 ask: Remets les mots dans l'ordre.
 order: we play tennis in the park on Sundays.
+fr: Nous jouons au tennis dans le parc le dimanche.
 why: Le lieu vient avant le temps.
 ok: on Sundays we play tennis in the park ; we play tennis on Sundays in the park
 --
 d: 2
 ask: Remets les mots dans l'ordre.
 order: how do you go to work?
+fr: Comment vas-tu au travail ?
 why: Mot interrogatif, auxiliaire, sujet, verbe.
 --
 d: 2
@@ -432,6 +438,7 @@ why: L'adjectif est invariable.
 d: 3
 ask: Remets les mots dans l'ordre.
 order: my parents often watch old films at night.
+fr: Mes parents regardent souvent de vieux films le soir.
 why: L'adverbe de fréquence se place avant le verbe, l'adjectif avant le nom.
 ok: often my parents watch old films at night ; at night my parents often watch old films
 

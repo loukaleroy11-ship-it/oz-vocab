@@ -6,6 +6,7 @@ import { requireUser } from "@/lib/session";
 import { createClient } from "@/lib/supabase/server";
 import { CEFR_LEVELS } from "@/modules/dashboard/domain";
 import { SECTIONS, type SectionName } from "./domain";
+import orderTranslations from "./order-translations.json";
 
 const level = z.enum(CEFR_LEVELS);
 const section = z.enum(SECTIONS.map(({ value }) => value) as [SectionName, ...SectionName[]]);
@@ -106,7 +107,8 @@ export async function getSeries(slug: string) {
   const supabase = await createClient();
   const { data, error } = await supabase.rpc("grammar_series", { lesson: slug });
   if (error) throw new Error(`Exercices illisibles : ${error.message}`);
-  return exerciseRows.parse(data);
+  const translations: Partial<Record<string, string>> = orderTranslations;
+  return exerciseRows.parse(data).map((exercise) => ({ ...exercise, translation: translations[exercise.id] }));
 }
 
 const verbRows = z.array(

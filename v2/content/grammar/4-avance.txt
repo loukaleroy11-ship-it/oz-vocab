@@ -91,6 +91,7 @@ why: Was, puis le participe passé taken.
 d: 2
 ask: Remets les mots dans l'ordre.
 order: the car was repaired by my uncle.
+fr: La voiture a été réparée par mon oncle.
 why: Sujet, be, participe passé, puis by.
 --
 d: 3
@@ -219,6 +220,7 @@ why: Après despite, le verbe prend -ing.
 d: 2
 ask: Remets les mots dans l'ordre.
 order: the film that we saw was too long.
+fr: Le film que nous avons vu était trop long.
 why: Le nom, la relative « that we saw », puis le verbe principal.
 --
 d: 3

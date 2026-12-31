@@ -46,6 +46,16 @@ async function playLesson(page: Page) {
   return kinds;
 }
 
+test("la démonstration peut s'ouvrir sur une page précise, où la phrase à remettre en ordre est traduite", async ({ page }) => {
+  await page.goto("/essai?vers=/grammar/word-order/practice");
+  await page.waitForURL("/grammar/word-order/practice", { timeout: 30_000 });
+  await expect(title(page)).toHaveText("Remets les mots dans l'ordre.");
+  await expect(page.getByText("J'ai un petit chien noir.")).toBeVisible();
+  await expectNoOverflow(page);
+  await page.goto("/essai?vers=//evil.example");
+  await expect(page).toHaveURL("/dashboard");
+});
+
 test("la démonstration s'ouvre sur l'accueil, puis la journée enchaîne mots et exercices", async ({ page }) => {
   test.setTimeout(150_000);
   await page.goto("/essai");

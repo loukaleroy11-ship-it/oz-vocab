@@ -41,6 +41,7 @@ why: Good est irrégulier : better.
 d: 2
 ask: Remets les mots dans l'ordre.
 order: my flat is not as big as yours.
+fr: Mon appartement n'est pas aussi grand que le tien.
 why: Not as + adjectif + as : « pas aussi … que ».
 ok: yours is not as big as my flat
 --
@@ -93,6 +94,7 @@ why: Bad est irrégulier : the worst.
 d: 2
 ask: Remets les mots dans l'ordre.
 order: what is the biggest city in Australia?
+fr: Quelle est la plus grande ville d'Australie ?
 why: Mot interrogatif, be, puis le superlatif.
 --
 d: 3
@@ -150,6 +152,7 @@ why: C'est interdit : mustn't.
 d: 2
 ask: Remets les mots dans l'ordre.
 order: could you open the window, please?
+fr: Pourrais-tu ouvrir la fenêtre, s'il te plaît ?
 why: Could passe devant le sujet pour une demande polie.
 ok: please could you open the window
 --
@@ -210,6 +213,7 @@ why: Le -y devient -i devant -ly.
 d: 2
 ask: Remets les mots dans l'ordre.
 order: I sometimes work at home.
+fr: Je travaille parfois à la maison.
 why: L'adverbe de fréquence se place avant le verbe.
 ok: sometimes I work at home ; I work at home sometimes
 --
@@ -320,6 +324,7 @@ why: Pas de does, et le verbe reprend son -s.
 d: 2
 ask: Remets les mots dans l'ordre.
 order: could you tell me what this word means?
+fr: Pourrais-tu me dire ce que ce mot veut dire ?
 why: Après what : le sujet, puis le verbe.
 --
 d: 3
@@ -387,4 +392,5 @@ why: To est ici une préposition : le verbe est en -ing.
 d: 3
 ask: Remets les mots dans l'ordre.
 order: she looks after her little brother.
+fr: Elle s'occupe de son petit frère.
 why: Look after, « s'occuper de », ne se sépare pas.
