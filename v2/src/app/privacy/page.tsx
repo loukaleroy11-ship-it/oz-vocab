@@ -30,6 +30,13 @@ export default function PrivacyPage() {
           </p>
         </section>
         <section>
+          <h2 className="text-xl font-semibold">Ta voix</h2>
+          <p className="mt-1">
+            Les exercices au micro t&apos;enregistrent pour que tu puisses te réécouter. Cet enregistrement
+            reste sur ton appareil et disparaît dès que tu passes à la suite. Il n&apos;est envoyé à personne.
+          </p>
+        </section>
+        <section>
           <h2 className="text-xl font-semibold">À quoi ça sert</h2>
           <p className="mt-1">
             À adapter ton apprentissage et à le retrouver sur tous tes appareils. Tes avis servent à

@@ -7,12 +7,12 @@ const OPTIONS: Array<{ name: keyof Limits; label: string; hint: string }> = [
   {
     name: "cannotListen",
     label: "Je ne peux pas écouter",
-    hint: "Les questions d'écoute se posent à l'écrit.",
+    hint: "Les questions d'écoute se posent à l'écrit, et les exercices au micro sont remplacés.",
   },
   {
     name: "cannotSpeak",
     label: "Je ne peux pas parler",
-    hint: "Aucun exercice ne demande encore de parler. Ce choix s'appliquera dès qu'il y en aura.",
+    hint: "Les exercices au micro sont remplacés par des exercices écrits.",
   },
 ];
 

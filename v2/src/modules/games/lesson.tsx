@@ -4,30 +4,44 @@ import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { GameResult, type MissedWord } from "@/modules/play/result";
 import { playCue } from "@/modules/play/sounds";
+import { useLimits } from "@/modules/limits/use-limits";
 import type { Accent } from "@/modules/vocabulary/domain";
-import type { LessonStep } from "./domain";
+import { playableStep, type LessonStep } from "./domain";
 import { LessonFrame } from "./frame";
 import { GapSentence } from "./gap-sentence";
 import { GuessWord } from "./guess-word";
+import { ListenSentence } from "./listen-sentence";
 import { PairsBoard } from "./pairs-board";
+import { SpeakSentence } from "./speak-sentence";
+import { giveUpMicrophone, useMicrophone } from "./use-recorder";
+import { WriteSentence } from "./write-sentence";
 
 const BACK = { href: "/review", label: "Retour à Réviser" };
 
 /** Une leçon d'exercices : elle fait travailler les mots appris sans changer leurs dates. */
-export function Lesson({ steps, accent }: { steps: LessonStep[]; accent: Accent }) {
+export function Lesson({ steps, accent, user }: { steps: LessonStep[]; accent: Accent; user: string }) {
   const router = useRouter();
   const [index, setIndex] = useState(0);
   const [right, setRight] = useState(0);
   const [streak, setStreak] = useState(0);
   const [missed, setMissed] = useState<MissedWord[]>([]);
+  const { limits, change } = useLimits(user);
+  const hasMicrophone = useMicrophone();
+  const step =
+    index < steps.length
+      ? playableStep(steps[index], {
+          canListen: !limits.cannotListen,
+          canSpeak: !limits.cannotSpeak && hasMicrophone,
+        })
+      : null;
   const heading = useRef<HTMLHeadingElement>(null);
   useEffect(() => {
     if (index === 0) return;
     window.scrollTo(0, 0);
     heading.current?.focus({ preventScroll: true });
-  }, [index]);
+  }, [index, step?.kind]);
 
-  if (index === steps.length) {
+  if (step === null) {
     return (
       <GameResult
         title="Leçon terminée !"
@@ -52,12 +66,17 @@ export function Lesson({ steps, accent }: { steps: LessonStep[]; accent: Accent 
     if (index + 1 === steps.length) playCue("finish");
     setIndex(index + 1);
   };
-  const step = steps[index];
+  const answer = (isRight: boolean, word: MissedWord) => {
+    playCue(isRight ? "right" : "wrong", streak + 1);
+    count(isRight, [word]);
+  };
+  // Un réglage changé en route remplace l'exercice : la clé suit son genre.
+  const key = `${index}-${step.kind}`;
   return (
     <LessonFrame done={index} total={steps.length} exit={BACK.href}>
       {step.kind === "guess" ? (
         <GuessWord
-          key={index}
+          key={key}
           title="Que veut dire ce mot dans la phrase ?"
           word={step.word}
           choices={step.choices}
@@ -68,19 +87,50 @@ export function Lesson({ steps, accent }: { steps: LessonStep[]; accent: Accent 
         />
       ) : step.kind === "gap" ? (
         <GapSentence
-          key={index}
+          key={key}
           round={step}
           accent={accent}
           isFirst={index === 0}
+          onAnswer={(isRight) => answer(isRight, step.word)}
+          onContinue={advance}
+        />
+      ) : step.kind === "listen" ? (
+        <ListenSentence
+          key={key}
+          sentence={step.sentence}
+          choices={step.choices}
+          accent={accent}
+          headingRef={heading}
+          onAnswer={(isRight) => answer(isRight, step.word)}
+          onCannotListen={() => change({ cannotListen: true })}
+          onContinue={advance}
+        />
+      ) : step.kind === "speak" ? (
+        <SpeakSentence
+          key={key}
+          sentence={step.sentence}
+          accent={accent}
+          headingRef={heading}
           onAnswer={(isRight) => {
-            playCue(isRight ? "right" : "wrong", streak + 1);
-            count(isRight, [step.word]);
+            answer(isRight, step.word);
+            advance();
           }}
+          onCannotSpeak={() => change({ cannotSpeak: true })}
+          onNoMicrophone={giveUpMicrophone}
+        />
+      ) : step.kind === "write" ? (
+        <WriteSentence
+          key={key}
+          word={step.word}
+          sentence={step.sentence}
+          accent={accent}
+          headingRef={heading}
+          onAnswer={(isRight) => answer(isRight, step.word)}
           onContinue={advance}
         />
       ) : (
         <PairsBoard
-          key={index}
+          key={key}
           board={step.board}
           headingRef={heading}
           onCleared={(wrong) => {

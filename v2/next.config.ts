@@ -27,7 +27,7 @@ const nextConfig: NextConfig = {
           { key: "X-Content-Type-Options", value: "nosniff" },
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
           { key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains" },
-          // Le micro servira à l'expression orale (phase 6).
+          // Le micro sert à se réécouter dans les exercices oraux. Rien n'est envoyé.
           { key: "Permissions-Policy", value: "camera=(), geolocation=(), microphone=(self)" },
           ...(isPublic ? [] : [{ key: "X-Robots-Tag", value: "noindex, nofollow" }]),
         ],

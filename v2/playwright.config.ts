@@ -1,5 +1,10 @@
 import { defineConfig, devices } from "@playwright/test";
 
+/** Un faux micro, déjà autorisé, pour les exercices oraux. */
+const fakeMicrophone = {
+  launchOptions: { args: ["--use-fake-ui-for-media-stream", "--use-fake-device-for-media-stream"] },
+};
+
 const baseURL = "http://localhost:3000";
 
 export default defineConfig({
@@ -11,9 +16,9 @@ export default defineConfig({
   reporter: process.env.CI ? [["list"], ["html", { open: "never" }]] : "list",
   use: { baseURL, locale: "fr-FR", trace: "retain-on-failure" },
   projects: [
-    { name: "ordinateur", use: { ...devices["Desktop Chrome"] } },
-    { name: "tablette", use: { ...devices["Galaxy Tab S4"] } },
-    { name: "android", use: { ...devices["Pixel 7"] } },
+    { name: "ordinateur", use: { ...devices["Desktop Chrome"], ...fakeMicrophone } },
+    { name: "tablette", use: { ...devices["Galaxy Tab S4"], ...fakeMicrophone } },
+    { name: "android", use: { ...devices["Pixel 7"], ...fakeMicrophone } },
     // Moteur de Safari sur iPhone.
     { name: "iphone", use: { ...devices["iPhone 15"] } },
   ],

@@ -2,6 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { buttonClass } from "@/components/ui/button";
 import { Panel } from "@/components/ui/panel";
+import { BadgeIcon, BadgeProgress } from "@/modules/badges/badge-list";
+import { nextBadge } from "@/modules/badges/domain";
+import { NewBadges } from "@/modules/badges/new-badges";
+import { getBadges } from "@/modules/badges/queries";
 import { ChallengeCard } from "@/modules/challenge/challenge-card";
 import { formatDuration, goalProgress, lastSevenDays, overallLevel } from "@/modules/dashboard/domain";
 import { getDashboard } from "@/modules/dashboard/queries";
@@ -14,15 +18,18 @@ import { getAccount } from "@/modules/profile/queries";
 export const metadata: Metadata = { title: "Accueil" };
 
 export default async function DashboardPage() {
-  const [account, targets, { stats, levels, activity }] = await Promise.all([
+  const [account, targets, { stats, levels, activity }, badges] = await Promise.all([
     getAccount(),
     getGoals(),
     getDashboard(),
+    getBadges(),
   ]);
   const goals = goalProgress(targets, activity.find((entry) => entry.day === stats.today));
   const level = overallLevel(levels);
   const isNew = stats.total_sessions === 0 && stats.words_learning + stats.words_acquired === 0;
   const isTested = levels.vocabulary !== undefined;
+
+  const next = nextBadge(badges);
 
   const words = [
     { label: "En cours", value: stats.words_learning },
@@ -47,6 +54,7 @@ export default async function DashboardPage() {
             : "Voici où tu en es."}
         </p>
       </header>
+      <NewBadges user={account.id} badges={badges} />
       <ChallengeCard user={account.id} today={stats.today} />
       <div className="grid gap-6 lg:grid-cols-2">
         <Panel title="Aujourd'hui">
@@ -70,6 +78,24 @@ export default async function DashboardPage() {
           </Panel>
           <Panel title="Ma régularité">
             <Figures items={habits} />
+          </Panel>
+          <Panel title={`Mes badges : ${badges.filter(({ isEarned }) => isEarned).length} sur ${badges.length}`}>
+            {next && (
+              <div className="mb-3 flex items-start gap-4">
+                <BadgeIcon badge={next} />
+                <div className="min-w-0 flex-1">
+                  <p className="font-semibold">Bientôt : {next.title}</p>
+                  <p className="text-muted">{next.goal}</p>
+                  <BadgeProgress badge={next} />
+                </div>
+              </div>
+            )}
+            <Link
+              href="/progress"
+              className="inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4 hover:text-primary-hover"
+            >
+              Voir tous les badges
+            </Link>
           </Panel>
         </div>
         <Panel

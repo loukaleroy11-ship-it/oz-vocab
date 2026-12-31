@@ -61,8 +61,8 @@ export default async function HomePage() {
         </section>
         <p className="rounded-2xl bg-primary-soft p-5">
           <strong>Oz Vocab est en construction.</strong> Tu peux déjà évaluer ton niveau à
-          l&apos;écrit, apprendre tes premiers mots, les réviser et travailler la grammaire. Le
-          professeur IA, l&apos;écoute et l&apos;oral viendront ensuite.
+          l&apos;écrit, apprendre tes premiers mots, les réviser, travailler la grammaire et t&apos;exercer à
+          écouter, parler et écrire. Le professeur IA viendra ensuite.
         </p>
       </main>
       <footer className="py-10">

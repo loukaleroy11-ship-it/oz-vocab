@@ -67,6 +67,20 @@ Apache 2.0). Le site ne dépend donc pas des voix de l'appareil, absentes ou mue
 gens. Celles-ci restent utilisées pour l'accent australien, quand il existe, et pour les mots
 personnels. Si l'accent demandé manque, la page dit lequel est lu à la place.
 
+## Voix et textes libres
+
+Aucune voix n'est analysée : l'enregistrement reste dans la mémoire de la page, sert à se réécouter à
+côté du modèle, puis disparaît. La reconnaissance vocale des navigateurs est écartée, car elle envoie
+la voix à leur éditeur. À l'écrit, une phrase identique au modèle est juste à coup sûr (majuscules,
+ponctuation et formes contractées ne comptent pas) ; sinon le site montre les écarts et la personne
+tranche. `playableStep` remplace un exercice oral par un exercice écrit pour qui ne peut pas écouter
+ou parler, ou n'a pas de micro.
+
+## Badges
+
+`src/modules/badges` les calcule à chaque lecture à partir de cumuls qui ne baissent pas, sans rien
+écrire dans la base. Les leçons d'exercices ne sont pas enregistrées : elles ne comptent donc pas.
+
 ## Règles pour l'IA (phase 6)
 
 Une interface interne unique entre l'application et le fournisseur, pour pouvoir en changer. Chaque

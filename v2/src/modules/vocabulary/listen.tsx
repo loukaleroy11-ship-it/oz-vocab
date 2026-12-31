@@ -2,15 +2,15 @@
 
 import { Volume2 } from "lucide-react";
 import { useState } from "react";
-import { buttonClass } from "@/components/ui/button";
+import { Button, buttonClass } from "@/components/ui/button";
 import { ACCENT_LABELS, type Accent } from "./domain";
 import { speak, useVoices } from "./speech";
 
 export function useListen() {
   useVoices();
   const [message, setMessage] = useState("");
-  const listen = async (text: string, accent: Accent) => {
-    const result = await speak(text, accent);
+  const listen = async (text: string, accent: Accent, rate?: number) => {
+    const result = await speak(text, accent, rate);
     if ("problem" in result) setMessage(result.problem);
     else if (result.accent !== accent) {
       setMessage(
@@ -73,5 +73,39 @@ export function ListenButton({ text, accent }: { text: string; accent: Accent })
         {message}
       </span>
     </>
+  );
+}
+
+type ListenPromptProps = {
+  text: string;
+  accent: Accent;
+  /** Propose aussi une lecture ralentie, utile pour une phrase. */
+  canSlowDown?: boolean;
+  onCannotListen: () => void;
+};
+
+/** Question posée à l'oral : on écoute autant de fois qu'on veut, ou on dit qu'on ne peut pas. */
+export function ListenPrompt({ text, accent, canSlowDown = false, onCannotListen }: ListenPromptProps) {
+  const { listen, message } = useListen();
+  return (
+    <div className="space-y-3">
+      <div className="flex flex-wrap items-center gap-3">
+        <button type="button" onClick={() => listen(text, accent)} className={buttonClass("primary", "min-h-16 px-8 text-lg")}>
+          <Volume2 aria-hidden className="size-6" />
+          Écouter
+        </button>
+        {canSlowDown && (
+          <Button type="button" variant="secondary" onClick={() => listen(text, accent, 0.75)}>
+            Plus lentement
+          </Button>
+        )}
+        <Button type="button" variant="secondary" onClick={onCannotListen}>
+          Je ne peux pas écouter
+        </Button>
+      </div>
+      <p role="status" className="text-base text-muted empty:hidden">
+        {message}
+      </p>
+    </div>
   );
 }

@@ -20,5 +20,5 @@ export default async function LessonPage() {
   if (needsFirstLesson(overview, isDone)) redirect("/review");
   const steps = buildLesson(words, seed);
   if (steps.length === 0) redirect("/review");
-  return <Lesson key={seed} steps={steps} accent={account.accent} />;
+  return <Lesson key={seed} steps={steps} accent={account.accent} user={account.id} />;
 }

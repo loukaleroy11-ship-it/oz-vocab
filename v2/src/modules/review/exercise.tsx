@@ -1,11 +1,10 @@
 "use client";
 
-import { Volume2 } from "lucide-react";
 import { useState, type FormEvent, type ReactNode, type Ref } from "react";
-import { Button, buttonClass } from "@/components/ui/button";
+import { Button } from "@/components/ui/button";
 import { ChoiceButton } from "@/components/ui/choice-button";
 import type { Accent } from "@/modules/vocabulary/domain";
-import { ListenButton, useListen } from "@/modules/vocabulary/listen";
+import { ListenButton, ListenPrompt } from "@/modules/vocabulary/listen";
 import { checkTyped, choicesFor, findGap, safeDefinition, type Exercise, type ReviewItem } from "./domain";
 
 /** « open » : production libre, que l'utilisateur évalue lui-même. */
@@ -114,28 +113,6 @@ function Layout({ title, children }: { title: ReactNode; children: ReactNode }) 
     <div className="space-y-6">
       {title}
       {children}
-    </div>
-  );
-}
-
-type ListenPromptProps = { text: string; accent: Accent; onCannotListen: () => void };
-
-function ListenPrompt({ text, accent, onCannotListen }: ListenPromptProps) {
-  const { listen, message } = useListen();
-  return (
-    <div className="space-y-3">
-      <div className="flex flex-wrap items-center gap-3">
-        <button type="button" onClick={() => listen(text, accent)} className={buttonClass("primary", "min-h-16 px-8 text-lg")}>
-          <Volume2 aria-hidden className="size-6" />
-          Écouter
-        </button>
-        <Button type="button" variant="secondary" onClick={onCannotListen}>
-          Je ne peux pas écouter
-        </Button>
-      </div>
-      <p role="status" className="text-base text-muted empty:hidden">
-        {message}
-      </p>
     </div>
   );
 }

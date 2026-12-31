@@ -4,6 +4,8 @@ import { redirect } from "next/navigation";
 import { buttonClass } from "@/components/ui/button";
 import { PageHeader } from "@/components/ui/page-header";
 import { Panel } from "@/components/ui/panel";
+import { NewBadges } from "@/modules/badges/new-badges";
+import { getBadges } from "@/modules/badges/queries";
 import { FinishParty } from "@/modules/play/finish";
 import { MimosaBranch } from "@/modules/play/mimosa-branch";
 import { getAccount } from "@/modules/profile/queries";
@@ -15,11 +17,12 @@ export const metadata: Metadata = { title: "Bilan de la session" };
 
 export default async function ReviewSummaryPage({ params }: PageProps<"/review/[id]">) {
   const { id } = await params;
-  const [summary, overview, next, account] = await Promise.all([
+  const [summary, overview, next, account, badges] = await Promise.all([
     getSummary(id),
     getReviewOverview(),
     getNextReview(),
     getAccount(),
+    getBadges(),
   ]);
   if (!summary) redirect("/review");
   const canContinue = overview.due + overview.new + overview.open_remaining > 0;
@@ -34,6 +37,7 @@ export default async function ReviewSummaryPage({ params }: PageProps<"/review/[
     <>
       <PageHeader title="Session terminée" description="Tes réponses ont fixé la prochaine date de chaque mot." />
       <FinishParty session={id} />
+      <NewBadges user={account.id} badges={badges} />
       <div className="space-y-6">
         {summary.checked > 0 && (
           <div className="rounded-2xl bg-primary-soft p-5 sm:p-6">

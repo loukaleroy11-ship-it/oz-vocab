@@ -11,8 +11,10 @@
 | 3 ter | Essai sans compte, transformable en compte sans perdre la progression | Fait |
 | 4 | Révision espacée : sessions de 20 mots, algorithme adaptatif, bilan | Faite |
 | 5 | Grammaire et conjugaison : 29 leçons, 346 exercices, 80 verbes irréguliers | Faite |
+| 5 bis | Leçons d'exercices : deviner, paires, mot à trou, écoute, voix, traduction écrite | Fait |
+| 5 ter | Badges calculés sur les résultats enregistrés | Fait |
 | 6 | Professeur IA, à l'écrit et à la voix, propositions pour les mots personnels | À faire |
-| 7 | Compréhension et expression, parties orale et rédaction du test de niveau | À faire |
+| 7 | Compréhension et expression longues, parties orale et rédaction du test de niveau | À faire |
 | 8 | Progression, évaluations, bilans mensuels | À faire |
 | 9 | Installation sur téléphone et mode hors connexion | À faire |
 | 10 | Tests de sécurité et de charge, mise en production | À faire |
