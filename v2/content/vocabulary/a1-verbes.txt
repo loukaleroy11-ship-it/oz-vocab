@@ -1,0 +1,393 @@
+# be | verb | irregular
+fr: être
+def: used to say who or what someone is, or how they are
+exp: Verbe le plus courant de l'anglais. Il décrit une identité, un état, un lieu ou un âge.
+use: Au présent : I am, you are, he/she/it is, we are, they are. Il relie le sujet à un nom, à un adjectif ou à un lieu.
+gram: Pas de « do » dans les questions et les négations : Are you ready? She isn't here. Passé : was, were. Participe passé : been.
+err: L'âge se dit avec « be », pas avec « have » : I am 20.
+ex: I am tired today. = Je suis fatigué aujourd'hui.
+ex: She is twenty years old. = Elle a vingt ans.
+col: be late = être en retard
+col: be hungry = avoir faim
+col: be right = avoir raison
+-- 
+fr: auxiliaire (forme en -ing)
+def: used with an -ing verb to talk about something happening now
+exp: Suivi d'un verbe en -ing, « be » montre qu'une action est en train de se passer.
+use: Sujet + am/is/are + verbe en -ing.
+gram: C'est la construction du Present Continuous.
+ex: They are watching a film. = Ils regardent un film.
+col: be going to do something = aller faire quelque chose
+
+# have | verb | irregular
+fr: avoir ; posséder
+def: to own something, or to be with something
+exp: Indique la possession, la famille ou une caractéristique.
+use: Sujet + have, ou has avec he, she et it, puis un nom.
+gram: Au présent, questions et négations avec « do » : Do you have a car? I don't have time. Passé et participe passé : had.
+err: He has, jamais « he haves ».
+ex: We have two children. = Nous avons deux enfants.
+col: have time = avoir le temps
+col: have a cold = avoir un rhume
+--
+fr: prendre ; passer
+def: to eat, drink or do something
+exp: Avec un repas, une boisson ou certaines activités, « have » remplace « prendre » ou « passer ».
+use: Sujet + have + repas, boisson ou activité.
+gram: Dans ce sens, la forme en -ing est possible : I'm having lunch.
+err: On dit « have a shower » ou « take a shower », pas « do a shower ».
+ex: I have breakfast at seven. = Je prends mon petit-déjeuner à sept heures.
+col: have lunch = déjeuner
+col: have a good time = passer un bon moment
+
+# do | verb | irregular
+fr: faire
+def: to perform an action or an activity
+exp: S'emploie pour une activité, une tâche ou un travail, sans préciser le résultat.
+use: Sujet + do, ou does avec he, she et it, puis l'activité.
+gram: Passé : did. Participe passé : done.
+err: Ne confonds pas avec « make », qui signifie plutôt fabriquer : do your homework, make a cake.
+ex: What are you doing this weekend? = Qu'est-ce que tu fais ce week-end ?
+col: do your homework = faire ses devoirs
+col: do the dishes = faire la vaisselle
+--
+fr: auxiliaire (questions et négations)
+def: used to make questions and negative sentences
+exp: Dans ce rôle, « do » ne se traduit pas. Il sert à construire la question ou la négation.
+use: Question : do/does + sujet + verbe. Négation : don't/doesn't + verbe.
+gram: Le verbe qui suit reste à la base verbale : Does she work? et non « Does she works? ».
+ex: Do you like coffee? = Est-ce que tu aimes le café ?
+col: don't worry = ne t'inquiète pas
+
+# go | verb | irregular
+fr: aller ; partir
+def: to move or travel to another place
+exp: Exprime un déplacement vers un autre endroit que celui où l'on est.
+use: go + to + lieu : go to school. Pas de « to » devant home, here et there.
+gram: Passé : went. Participe passé : gone. Pour une activité : go + verbe en -ing (go swimming).
+err: On dit « go home », pas « go to home ».
+ex: I go to work by bus. = Je vais au travail en bus.
+col: go home = rentrer chez soi
+col: go shopping = faire les magasins
+col: go to bed = aller se coucher
+
+# get | verb | irregular
+fr: obtenir ; recevoir ; aller chercher
+def: to receive, buy or find something
+exp: Verbe très courant à l'oral, dont le sens dépend du mot qui suit. Ici, une chose arrive en ta possession.
+use: get + nom.
+gram: Passé : got. Participe passé : got, ou gotten en anglais américain.
+ex: I got your message. = J'ai reçu ton message.
+col: get a job = trouver un travail
+col: get a ticket = se procurer un billet
+--
+fr: devenir
+def: to become
+exp: Suivi d'un adjectif, « get » exprime un changement d'état.
+use: get + adjectif.
+ex: It's getting dark. = Il commence à faire nuit.
+col: get tired = se fatiguer
+col: get married = se marier
+--
+fr: arriver
+def: to arrive at a place
+exp: Suivi d'un lieu, « get » signifie y arriver.
+use: get + to + lieu, sans « to » devant home, here et there.
+ex: What time did you get home? = À quelle heure es-tu rentré ?
+col: get to work = arriver au travail
+
+# make | verb | irregular
+fr: faire ; fabriquer ; préparer
+def: to create or prepare something
+exp: S'emploie quand l'action produit un résultat : un objet, un repas, un bruit.
+use: make + nom.
+gram: Passé et participe passé : made.
+err: Ne confonds pas avec « do », pour une activité ou une tâche : make dinner, do the shopping.
+ex: He is making dinner. = Il prépare le dîner.
+col: make a cake = faire un gâteau
+col: make a mistake = faire une erreur
+col: make a decision = prendre une décision
+--
+fr: rendre ; faire (provoquer)
+def: to cause someone or something to feel or do something
+exp: Indique la cause d'un sentiment ou d'une réaction.
+use: make + personne + adjectif, ou make + personne + verbe.
+gram: Le verbe qui suit n'a pas de « to » : You make me laugh.
+ex: This song makes me happy. = Cette chanson me rend heureux.
+col: make someone laugh = faire rire quelqu'un
+
+# take | verb | irregular
+fr: prendre ; emporter
+def: to get something with your hands, or to carry it with you
+exp: Indique qu'on saisit un objet ou qu'on l'emporte ailleurs.
+use: take + nom. Pour préciser la destination : take + nom + to + lieu.
+gram: Passé : took. Participe passé : taken.
+err: « Bring » signifie apporter vers la personne qui parle ; « take », emporter ailleurs.
+ex: Take your umbrella. = Prends ton parapluie.
+col: take a photo = prendre une photo
+col: take the bus = prendre le bus
+--
+fr: prendre (du temps)
+def: to need an amount of time
+exp: Sert à dire combien de temps dure une action ou un trajet.
+use: It takes + durée + to + verbe.
+ex: It takes twenty minutes to walk there. = Il faut vingt minutes pour y aller à pied.
+col: take a long time = prendre longtemps
+
+# come | verb | irregular
+fr: venir ; arriver
+def: to move towards the person who is speaking
+exp: Exprime un mouvement vers la personne qui parle ou vers celle à qui l'on parle.
+use: come + to + lieu, ou come + with + personne. Pas de « to » devant home et here.
+gram: Passé : came. Participe passé : come.
+err: « Come from » indique l'origine : I come from France.
+ex: Can you come to my party? = Peux-tu venir à ma fête ?
+col: come from = venir de
+col: come back = revenir
+col: come in = entrer
+
+# see | verb | irregular
+fr: voir
+def: to notice something with your eyes
+exp: Ce que les yeux perçoivent, sans effort particulier.
+use: see + nom. Souvent avec « can » : I can see the sea.
+gram: Passé : saw. Participe passé : seen.
+err: Pour une action volontaire, on emploie « look at » ou « watch » : watch TV, et non « see TV ».
+ex: I can see the beach from my window. = Je vois la plage depuis ma fenêtre.
+col: see a doctor = voir un médecin
+col: see a film = voir un film
+--
+fr: comprendre
+def: to understand
+exp: À l'oral, « I see » montre qu'on a compris.
+use: Seul dans « I see », ou suivi d'une explication.
+ex: I see what you mean. = Je vois ce que tu veux dire.
+col: I see = je vois, je comprends
+
+# know | verb | irregular
+fr: savoir ; connaître
+def: to have information in your mind, or to be familiar with a person or place
+exp: Un seul verbe anglais pour « savoir » et « connaître ».
+use: know + nom, know + that + phrase, ou know how to + verbe.
+gram: Passé : knew. Participe passé : known. Pas de forme en -ing : I know, et non « I am knowing ».
+err: Le « k » ne se prononce pas.
+ex: Do you know her name? = Connais-tu son nom ?
+ex: I know how to swim. = Je sais nager.
+col: I don't know = je ne sais pas
+col: know how to do something = savoir faire quelque chose
+
+# think | verb | irregular
+fr: penser ; croire
+def: to have an opinion or an idea
+exp: Sert à donner son avis ou à parler de ce qu'on a en tête.
+use: think + (that) + phrase pour une opinion ; think about + nom ou verbe en -ing pour une réflexion.
+gram: Passé et participe passé : thought.
+err: « Penser à » se dit « think about » ou « think of », pas « think to ».
+ex: I think it's a good idea. = Je pense que c'est une bonne idée.
+col: I think so = je crois que oui
+col: think about something = penser à quelque chose
+
+# want | verb
+fr: vouloir
+def: to feel that you would like to have or do something
+exp: Exprime un désir de façon directe.
+use: want + nom, ou want + to + verbe. Pour demander poliment, on préfère « I would like ».
+gram: want + personne + to + verbe : I want you to come.
+err: « Je veux que tu viennes » ne se dit pas « I want that you come ».
+ex: I want to learn English. = Je veux apprendre l'anglais.
+col: want to do something = vouloir faire quelque chose
+
+# need | verb
+fr: avoir besoin de
+def: to have to have something because it is necessary
+exp: Exprime une nécessité.
+use: need + nom, ou need + to + verbe.
+gram: Pas de « of » : I need help. La forme en -ing ne s'emploie pas dans ce sens.
+err: On ne dit pas « I have need of ».
+ex: I need a new phone. = J'ai besoin d'un nouveau téléphone.
+col: need help = avoir besoin d'aide
+col: need to do something = avoir besoin de faire quelque chose
+
+# like | verb
+fr: aimer ; aimer bien
+def: to think that someone or something is nice
+exp: Exprime un goût ou une sympathie. C'est moins fort que « love ».
+use: like + nom, ou like + verbe en -ing.
+gram: Would like (I'd like) sert à demander poliment : I'd like a coffee.
+err: L'adverbe se place à la fin : I like tea very much, et non « I like very much tea ».
+ex: I like cooking. = J'aime cuisiner.
+col: like doing something = aimer faire quelque chose
+col: would like = aimerait, voudrait
+
+# give | verb | irregular
+fr: donner ; offrir
+def: to let someone have something
+exp: Transmettre une chose à quelqu'un.
+use: give + personne + chose, ou give + chose + to + personne.
+gram: Passé : gave. Participe passé : given.
+err: Pas de « to » quand la personne vient en premier : Give me the key.
+ex: She gave me a book. = Elle m'a donné un livre.
+col: give advice = donner des conseils
+col: give someone a hand = donner un coup de main à quelqu'un
+
+# say | verb | irregular
+fr: dire
+def: to speak words
+exp: S'emploie pour rapporter des paroles, sans forcément préciser à qui l'on parle.
+use: say + paroles, say + that + phrase, say + chose + to + personne.
+gram: Passé et participe passé : said, prononcé /sed/.
+err: On dit « He told me » ou « He said to me », pas « He said me ».
+ex: She said she was tired. = Elle a dit qu'elle était fatiguée.
+col: say hello = dire bonjour
+col: say sorry = s'excuser
+
+# tell | verb | irregular
+fr: dire (à quelqu'un) ; raconter
+def: to give information to someone by speaking or writing
+exp: On précise presque toujours à qui l'on parle.
+use: tell + personne + information.
+gram: Passé et participe passé : told. Pour un ordre : tell + personne + to + verbe.
+err: Pas de « to » devant la personne : Tell me, et non « Tell to me ».
+ex: Tell me about your holiday. = Raconte-moi tes vacances.
+col: tell the truth = dire la vérité
+col: tell a story = raconter une histoire
+
+# speak | verb | irregular
+fr: parler
+def: to use your voice to say words, or to be able to use a language
+exp: S'emploie surtout pour les langues, et dans des situations un peu formelles.
+use: speak + langue ; speak to + personne.
+gram: Passé : spoke. Participe passé : spoken.
+err: Pas de « the » devant une langue : She speaks English.
+ex: Do you speak French? = Parlez-vous français ?
+col: speak English = parler anglais
+col: speak slowly = parler lentement
+
+# eat | verb | irregular
+fr: manger
+def: to put food in your mouth and swallow it
+exp: L'action de se nourrir.
+use: eat + aliment, ou eat seul.
+gram: Passé : ate. Participe passé : eaten.
+err: Pour un repas, « have » est plus naturel : have breakfast.
+ex: We usually eat at eight. = Nous mangeons en général à vingt heures.
+col: eat out = manger au restaurant
+col: eat healthily = manger sainement
+
+# drink | verb | irregular
+fr: boire
+def: to take liquid into your mouth and swallow it
+exp: Sans complément, « drink » peut vouloir dire boire de l'alcool.
+use: drink + boisson.
+gram: Passé : drank. Participe passé : drunk.
+ex: I drink a lot of water. = Je bois beaucoup d'eau.
+col: drink coffee = boire du café
+
+# live | verb
+say: 1, 2
+fr: habiter ; vivre
+def: to have your home in a place
+exp: Sert à dire où l'on habite, ou simplement qu'on est en vie.
+use: live + in + ville ou pays ; live + at + adresse ; live + with + personne.
+err: Ne confonds pas avec « leave » (partir), dont le « i » est long.
+ex: I live in Perth. = J'habite à Perth.
+col: live alone = vivre seul
+col: live abroad = vivre à l'étranger
+
+# learn | verb
+fr: apprendre
+def: to get new knowledge or a new skill
+exp: C'est l'élève qui « learn ». Le professeur, lui, « teach ».
+use: learn + nom, ou learn + to + verbe.
+gram: Passé et participe passé : learned, ou learnt en anglais britannique et australien.
+err: « Il m'apprend l'anglais » se dit « He teaches me English ».
+ex: She is learning to drive. = Elle apprend à conduire.
+col: learn a language = apprendre une langue
+col: learn by heart = apprendre par cœur
+
+# understand | verb | irregular
+fr: comprendre
+def: to know what something means
+exp: Saisir le sens d'une phrase, d'une idée ou d'une situation.
+use: understand + nom ou personne, ou understand + why, how, what.
+gram: Passé et participe passé : understood. Pas de forme en -ing dans l'usage courant.
+ex: Sorry, I don't understand. = Désolé, je ne comprends pas.
+col: understand the question = comprendre la question
+
+# help | verb
+fr: aider
+def: to make it easier for someone to do something
+exp: Apporter son aide à quelqu'un.
+use: help + personne + verbe, avec ou sans « to ».
+gram: Can't help + verbe en -ing : ne pas pouvoir s'empêcher de.
+ex: Can you help me find my keys? = Peux-tu m'aider à trouver mes clés ?
+col: help someone do something = aider quelqu'un à faire quelque chose
+
+# work | verb
+fr: travailler
+def: to do a job, especially to earn money
+exp: Exercer une activité professionnelle ou fournir un effort.
+use: work + for + employeur ; work + as + a + métier ; work + in + lieu ou secteur.
+err: Devant un métier, il faut « a » : I work as a waiter.
+ex: He works in a restaurant. = Il travaille dans un restaurant.
+col: work hard = travailler dur
+col: work from home = travailler de chez soi
+--
+fr: fonctionner ; marcher
+def: to operate correctly
+exp: Pour une machine ou une solution, « work » veut dire que ça marche.
+use: Chose + work.
+ex: My phone doesn't work. = Mon téléphone ne marche pas.
+col: it works = ça marche
+
+# find | verb | irregular
+fr: trouver
+def: to discover something you are looking for, or by chance
+exp: Le résultat de la recherche. L'action de chercher se dit « look for ».
+use: find + nom, ou find + nom + adjectif pour un avis.
+gram: Passé et participe passé : found.
+ex: I can't find my wallet. = Je ne trouve pas mon portefeuille.
+col: find a job = trouver un travail
+col: find it difficult = trouver cela difficile
+
+# buy | verb | irregular
+fr: acheter
+def: to get something by paying money for it
+exp: Obtenir une chose en échange d'argent.
+use: buy + chose ; buy + personne + chose.
+gram: Passé et participe passé : bought.
+ex: I need to buy some bread. = Je dois acheter du pain.
+col: buy a ticket = acheter un billet
+col: buy something online = acheter quelque chose en ligne
+ant: sell = vendre
+
+# pay | verb | irregular
+fr: payer
+def: to give money for something
+exp: Donner de l'argent en échange d'un produit, d'un service ou d'un travail.
+use: pay + for + chose achetée ; pay + personne ou facture.
+gram: Passé et participe passé : paid.
+err: On dit « pay for the meal », pas « pay the meal ».
+ex: Can I pay by card? = Est-ce que je peux payer par carte ?
+col: pay by card = payer par carte
+col: pay the bill = payer l'addition
+
+# wait | verb
+fr: attendre
+def: to stay in a place until something happens
+exp: Rester sur place ou patienter jusqu'à un événement.
+use: wait + for + personne ou chose.
+err: Le « for » est obligatoire : I'm waiting for you, et non « I'm waiting you ».
+ex: Wait for me! = Attends-moi !
+col: wait a minute = attends une minute
+col: wait for the bus = attendre le bus
+
+# ask | verb
+fr: demander ; poser une question
+def: to say something to get information or help
+exp: Sert à poser une question ou à demander un service.
+use: ask + personne ; ask + for + chose voulue ; ask + personne + to + verbe.
+err: « Poser une question » se dit « ask a question », sans « for ».
+ex: Can I ask you a question? = Est-ce que je peux te poser une question ?
+col: ask a question = poser une question
+col: ask for help = demander de l'aide

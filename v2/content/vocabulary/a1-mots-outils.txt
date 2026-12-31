@@ -1,0 +1,341 @@
+# the | determiner
+fr: le ; la ; les ; l'
+def: used before a noun when it is clear which one you mean
+exp: Article défini, le même au masculin, au féminin, au singulier et au pluriel.
+use: Devant un nom déjà connu ou unique : the sun, the door.
+gram: Prononcé /ðə/ devant une consonne et /ði/ devant une voyelle.
+err: Pas de « the » pour parler en général : I like music, et non « I like the music ».
+ex: Close the door, please. = Ferme la porte, s'il te plaît.
+col: the same = le même, la même
+col: the first = le premier, la première
+
+# a | determiner
+fr: un ; une
+def: used before a noun when it is not clear which one you mean, or when you mention it for the first time
+exp: Article indéfini, pour une chose parmi d'autres. Devant un son de voyelle, il devient « an ».
+use: a + nom singulier dénombrable : a book, an apple.
+gram: C'est le son qui compte : an hour (h muet), a university (son « you »).
+err: L'article est obligatoire devant un métier : She is a nurse.
+ex: I have a dog and an old cat. = J'ai un chien et un vieux chat.
+col: a lot = beaucoup
+col: a few = quelques
+
+# I | pronoun
+fr: je ; moi
+def: used by the person speaking to talk about himself or herself
+exp: Désigne la personne qui parle, comme sujet du verbe.
+use: Toujours avant le verbe.
+gram: Toujours en majuscule, même au milieu d'une phrase. Complément : me. Possessif : my.
+err: Après une préposition, on emploie « me » : with me.
+ex: My sister and I live together. = Ma sœur et moi vivons ensemble.
+col: I am = je suis
+
+# you | pronoun
+fr: tu ; vous ; toi ; te
+def: used to talk to one person or to several people
+exp: Un seul mot pour « tu » et « vous », au singulier et au pluriel.
+use: Sujet ou complément : You are right. I see you.
+gram: Toujours suivi d'un verbe au pluriel : you are. Possessif : your.
+ex: Are you ready? = Es-tu prêt ?
+col: thank you = merci
+col: see you = à plus tard
+--
+fr: on
+def: people in general
+exp: Sert à parler des gens en général.
+use: Sujet d'une phrase générale.
+ex: You can swim here in summer. = On peut se baigner ici en été.
+col: you never know = on ne sait jamais
+
+# it | pronoun
+fr: il ; elle ; ça ; le ; la
+def: used to talk about a thing, an animal or a situation
+exp: Remplace une chose, un animal ou une idée déjà mentionnés.
+use: Sujet ou complément : It is new. I like it.
+gram: Sert aussi de sujet pour l'heure, la météo et les distances : It's raining.
+err: Le sujet est obligatoire : It is cold, et non « Is cold ».
+ex: Where is my phone? It's on the table. = Où est mon téléphone ? Il est sur la table.
+col: it's cold = il fait froid
+col: it's five o'clock = il est cinq heures
+
+# this | determiner
+fr: ce ; cet ; cette
+def: used for a person or thing that is near you
+exp: Désigne ce qui est proche de la personne qui parle, dans l'espace ou dans le temps.
+use: this + nom singulier.
+gram: Pluriel : these.
+err: On dit « these books », pas « this books ».
+ex: This coffee is too hot. = Ce café est trop chaud.
+col: this morning = ce matin
+col: this week = cette semaine
+
+# that | determiner
+fr: ce ; cet ; cette (là-bas)
+def: used for a person or thing that is not near you
+exp: Désigne ce qui est éloigné, ou déjà connu de celui qui écoute.
+use: that + nom singulier.
+gram: Pluriel : those.
+ex: Who is that man over there? = Qui est cet homme là-bas ?
+col: that day = ce jour-là
+col: at that time = à cette époque
+
+# and | conjunction
+fr: et
+def: used to join words or parts of sentences
+exp: Ajoute un élément à un autre.
+use: Entre deux mots ou deux phrases. Dans une liste, avant le dernier élément.
+ex: I'd like fish and chips. = Je voudrais un poisson-frites.
+col: and so on = et ainsi de suite
+
+# but | conjunction | connector
+fr: mais
+def: used to add something different or surprising
+exp: Introduit une opposition ou une limite.
+use: Entre deux phrases ou deux adjectifs.
+ex: It's small but comfortable. = C'est petit mais confortable.
+col: but also = mais aussi
+
+# because | conjunction | connector
+fr: parce que ; car
+def: used to give a reason
+exp: Répond à la question « why? ».
+use: because + sujet + verbe.
+gram: Devant un nom seul, on emploie « because of » : because of the rain.
+err: On ne dit pas « because the rain ».
+ex: I'm tired because I worked late. = Je suis fatigué parce que j'ai travaillé tard.
+col: because of = à cause de
+
+# or | conjunction | connector
+fr: ou ; ou bien
+def: used to give a choice
+exp: Présente deux possibilités.
+use: Entre deux choix. Après une négation, il se traduit par « ni ».
+ex: Would you like tea or coffee? = Voulez-vous du thé ou du café ?
+col: either ... or = soit ... soit
+col: or else = sinon
+
+# so | conjunction | connector
+fr: donc ; alors
+def: used to say that something is the result of something else
+exp: Introduit une conséquence, souvent à l'oral.
+use: Entre deux phrases, après une virgule.
+err: Ne confonds pas avec « so » + adjectif, qui signifie « si, tellement ».
+ex: It was raining, so we stayed at home. = Il pleuvait, donc nous sommes restés à la maison.
+col: and so = et donc
+
+# in | preposition
+fr: dans ; en ; à
+def: inside a place, an area or a period of time
+exp: Pour un espace fermé, une ville, un pays, un mois ou une année.
+use: in the box, in Paris, in July, in 2020, in the morning.
+err: On dit « at night », pas « in the night », pour parler de la nuit en général.
+ex: The milk is in the fridge. = Le lait est dans le frigo.
+col: in the morning = le matin
+col: in English = en anglais
+--
+fr: dans (un délai)
+def: after a period of time
+exp: Indique le temps qui reste avant un événement.
+use: in + durée.
+ex: The train leaves in ten minutes. = Le train part dans dix minutes.
+col: in a minute = dans une minute
+
+# on | preposition
+fr: sur
+def: touching the top or the surface of something
+exp: Indique un contact avec une surface.
+use: on the table, on the wall.
+ex: Your keys are on the table. = Tes clés sont sur la table.
+col: on the left = à gauche
+col: on the phone = au téléphone
+--
+fr: le (un jour précis)
+def: used with days and dates
+exp: Devant un jour ou une date, « on » se traduit par « le » ou ne se traduit pas.
+use: on + jour ou date : on Monday, on 5 May.
+err: Pas de « on » devant next, last et this : I'll see you next Monday.
+ex: The shop is closed on Sundays. = Le magasin est fermé le dimanche.
+col: on Friday = vendredi
+col: on my birthday = le jour de mon anniversaire
+
+# at | preposition
+fr: à
+def: used for an exact place or an exact time
+exp: Indique un point précis, dans l'espace ou dans le temps.
+use: at six o'clock, at the station, at home, at work.
+err: Pour une ville ou un pays, on emploie « in » : in London.
+ex: Let's meet at the station at six. = Retrouvons-nous à la gare à six heures.
+col: at night = la nuit
+col: at the moment = en ce moment
+col: at the end = à la fin
+
+# to | preposition
+fr: à ; vers ; en
+def: in the direction of a place, person or thing
+exp: Indique la destination d'un mouvement ou la personne qui reçoit.
+use: go to + lieu, talk to + personne.
+gram: Ne le confonds pas avec le « to » placé devant un verbe : I want to go.
+err: Pas de « to » devant « home » après un verbe de mouvement : go home.
+ex: She is flying to Sydney tomorrow. = Elle prend l'avion pour Sydney demain.
+col: from Monday to Friday = du lundi au vendredi
+col: next to = à côté de
+
+# for | preposition
+fr: pour
+def: used to say who gets something or what it is used for
+exp: Indique le destinataire ou l'usage.
+use: for + personne ou chose.
+err: Pour exprimer un but avec un verbe, on emploie « to » : I came to help, et non « I came for help you ».
+ex: This present is for you. = Ce cadeau est pour toi.
+col: for example = par exemple
+col: for free = gratuitement
+--
+fr: pendant ; depuis
+def: used to say how long something lasts
+exp: Indique une durée.
+use: for + durée. Avec le Present Perfect, il se traduit par « depuis ».
+err: « Since » s'emploie avec un point de départ (since 2020), « for » avec une durée (for two years).
+ex: I have lived here for three years. = J'habite ici depuis trois ans.
+col: for a long time = longtemps
+
+# with | preposition
+fr: avec
+def: together with someone, or using something
+exp: Indique la compagnie, l'outil ou une caractéristique.
+use: with + personne ou objet.
+ex: I live with my brother. = J'habite avec mon frère.
+col: with pleasure = avec plaisir
+ant: without = sans
+
+# from | preposition
+fr: de ; depuis
+def: used to say where someone or something starts or comes from
+exp: Indique le point de départ ou l'origine.
+use: from + lieu, personne ou heure.
+err: Pour l'appartenance, on emploie « of » ou « 's » : my friend's car.
+ex: I'm from France. = Je viens de France.
+col: far from = loin de
+col: from time to time = de temps en temps
+
+# of | preposition
+fr: de
+def: used to say that something belongs to or is part of something
+exp: Relie deux noms : partie, quantité ou contenu.
+use: nom + of + nom : a cup of tea, the end of the film.
+err: Avec une personne, on préfère « 's » : my father's car, et non « the car of my father ».
+ex: I'd like a cup of tea. = J'aimerais une tasse de thé.
+col: a piece of cake = une part de gâteau
+col: most of = la plupart de
+
+# what | pronoun
+fr: que ; quoi ; qu'est-ce que
+def: used to ask for information about something
+exp: Sert à interroger sur une chose, une action ou une idée.
+use: What + auxiliaire + sujet + verbe ?
+gram: « What » devant un nom signifie « quel » : What time is it?
+ex: What do you want to eat? = Qu'est-ce que tu veux manger ?
+col: What about you? = Et toi ?
+col: What happened? = Que s'est-il passé ?
+
+# who | pronoun
+fr: qui
+def: used to ask about a person
+exp: Sert à interroger sur une personne.
+use: Quand « who » est le sujet, pas de « do » : Who lives here?
+err: Ne confonds pas « who's » (who is) et « whose » (à qui).
+ex: Who is your favourite singer? = Qui est ton chanteur préféré ?
+col: Who knows? = Qui sait ?
+
+# where | adverb
+fr: où
+def: used to ask about a place
+exp: Sert à interroger sur un lieu.
+use: Where + auxiliaire + sujet + verbe ?
+ex: Where do you live? = Où habites-tu ?
+col: Where are you from? = D'où viens-tu ?
+
+# when | adverb
+fr: quand
+def: used to ask about the time something happens
+exp: Sert à interroger sur un moment.
+use: When + auxiliaire + sujet + verbe ?
+ex: When does the film start? = Quand commence le film ?
+col: since when = depuis quand
+
+# how | adverb
+fr: comment
+def: used to ask about the way something is done, or about someone's health
+exp: Sert à interroger sur la manière ou sur l'état.
+use: How + auxiliaire + sujet + verbe ? Avec un adjectif, il signifie « à quel point » : How old, how far.
+ex: How do you spell your name? = Comment s'écrit ton nom ?
+col: how much = combien (indénombrable, prix)
+col: how many = combien (dénombrable)
+col: how often = à quelle fréquence
+
+# some | determiner
+fr: du ; de la ; des ; quelques
+def: an amount or number that is not exact
+exp: Une quantité indéfinie.
+use: some + indénombrable ou pluriel, surtout dans les phrases affirmatives.
+gram: Dans une question, « some » s'emploie pour offrir ou demander : Would you like some tea?
+err: Dans une négation, on emploie « any » : I don't have any milk.
+ex: We need some bread. = Il nous faut du pain.
+col: some people = certaines personnes
+col: some more = encore un peu
+
+# my | determiner
+fr: mon ; ma ; mes
+def: belonging to me
+exp: Possessif de la personne qui parle.
+use: my + nom, au singulier comme au pluriel.
+err: Pas de « s » au pluriel : my friends.
+ex: My parents live in Bordeaux. = Mes parents habitent à Bordeaux.
+col: my own = mon propre, ma propre
+
+# very | adverb
+fr: très
+def: used to make an adjective or adverb stronger
+exp: Renforce un adjectif ou un adverbe.
+use: very + adjectif ou adverbe. Avec un verbe : very much, à la fin.
+err: On ne dit pas « I very like » mais « I really like » ou « I like it very much ».
+ex: The water is very cold. = L'eau est très froide.
+col: very much = beaucoup
+col: very well = très bien
+
+# here | adverb
+fr: ici
+def: in or to this place
+exp: L'endroit où se trouve la personne qui parle.
+use: Après le verbe, sans « to » : Come here.
+ex: I've worked here since May. = Je travaille ici depuis mai.
+col: Here you are = tenez, voilà
+ant: there = là, là-bas
+
+# now | adverb
+fr: maintenant
+def: at this time
+exp: Le moment présent.
+use: En début ou en fin de phrase. Souvent avec le Present Continuous.
+ex: I'm busy now. = Je suis occupé maintenant.
+col: right now = tout de suite, en ce moment
+col: from now on = désormais
+
+# always | adverb
+fr: toujours
+def: every time, or all the time
+exp: Indique qu'une action se répète à chaque fois.
+use: Avant le verbe, mais après « be » : I always walk, I am always late.
+err: « Toujours » au sens de « encore » se dit « still » : He is still here.
+ex: She always arrives early. = Elle arrive toujours en avance.
+col: as always = comme toujours
+ant: never = jamais
+
+# never | adverb
+fr: jamais ; ne ... jamais
+def: not at any time
+exp: Indique qu'une action n'arrive à aucun moment.
+use: Avant le verbe, mais après « be ».
+err: Le verbe reste affirmatif : I never smoke, et non « I don't never smoke ».
+ex: I have never been to Japan. = Je ne suis jamais allé au Japon.
+col: never again = plus jamais
+ant: always = toujours

@@ -1,0 +1,292 @@
+# time | noun
+fr: temps ; heure
+def: what we measure in minutes, hours and days
+exp: Désigne la durée ou l'heure. Le temps qu'il fait se dit « weather ».
+use: Souvent sans article dans le sens de durée : I don't have time.
+gram: Indénombrable dans le sens de durée : much time, a lot of time.
+ex: What time is it? = Quelle heure est-il ?
+col: on time = à l'heure
+col: spend time = passer du temps
+--
+fr: fois
+def: an occasion when something happens
+exp: Sert à compter des occasions.
+use: How many times? Au-delà de deux : three times, four times.
+gram: Dénombrable dans ce sens. On dit « once » pour une fois et « twice » pour deux fois.
+ex: I've been to London three times. = Je suis allé à Londres trois fois.
+col: the first time = la première fois
+col: every time = chaque fois
+
+# day | noun
+fr: jour ; journée
+def: a period of 24 hours, or the time when it is light
+exp: Désigne le jour du calendrier ou la partie claire de la journée.
+use: Avec « on » pour un jour précis : on Monday, on my first day.
+gram: Pluriel : days.
+ex: Have a nice day! = Bonne journée !
+col: every day = tous les jours
+col: all day = toute la journée
+col: day off = jour de congé
+
+# week | noun
+fr: semaine
+def: a period of seven days
+exp: Les sept jours du calendrier.
+use: Sans préposition avec this, last et next : I start next week.
+gram: Pluriel : weeks. « Twice a week » : deux fois par semaine.
+err: On dit « next week », pas « the next week », pour parler de la semaine prochaine.
+ex: I work five days a week. = Je travaille cinq jours par semaine.
+col: next week = la semaine prochaine
+col: last week = la semaine dernière
+
+# year | noun
+fr: an ; année
+def: a period of twelve months
+exp: Un seul mot anglais pour « an » et « année ».
+use: Pour l'âge : I'm thirty years old. Pour une date : in the year 2000.
+gram: Pas de « s » quand le mot sert d'adjectif : a two-year contract.
+ex: I moved here two years ago. = J'ai emménagé ici il y a deux ans.
+col: last year = l'année dernière
+col: Happy New Year = bonne année
+
+# person | noun
+fr: personne
+def: a man, woman or child
+exp: Un être humain, quel que soit son âge ou son sexe.
+use: Au singulier surtout. Au pluriel, on emploie « people ».
+err: « Persons » existe, mais se limite à des textes officiels.
+ex: She's a very kind person. = C'est une personne très gentille.
+col: the right person = la bonne personne
+
+# people | noun
+fr: gens ; personnes
+def: more than one person
+exp: C'est le pluriel courant de « person ».
+use: Toujours suivi d'un verbe au pluriel : People are friendly here.
+gram: Pas de « s » dans ce sens : two people.
+err: On dit « people are », pas « people is ».
+ex: There were many people on the beach. = Il y avait beaucoup de monde sur la plage.
+col: young people = les jeunes
+col: a lot of people = beaucoup de gens
+
+# man | noun
+fr: homme
+def: an adult male person
+exp: Un homme adulte.
+use: a man, the man.
+gram: Pluriel irrégulier : men.
+ex: The man in the blue shirt is my uncle. = L'homme à la chemise bleue est mon oncle.
+col: a young man = un jeune homme
+ant: woman = femme
+
+# woman | noun
+fr: femme
+def: an adult female person
+exp: Une femme adulte. L'épouse se dit « wife ».
+use: a woman, the woman.
+gram: Pluriel irrégulier : women, prononcé /ˈwɪmɪn/.
+ex: That woman is my teacher. = Cette femme est ma professeure.
+col: a young woman = une jeune femme
+ant: man = homme
+
+# child | noun
+fr: enfant
+def: a young person who is not yet an adult
+exp: Un jeune être humain, ou le fils ou la fille de quelqu'un. À l'oral, on dit souvent « kid ».
+use: a child, an only child.
+gram: Pluriel irrégulier : children.
+err: « Childrens » n'existe pas.
+ex: They have one child. = Ils ont un enfant.
+col: an only child = un enfant unique
+syn: kid = gamin, enfant
+
+# friend | noun
+fr: ami ; amie
+def: a person you know well and like
+exp: Le mot est le même au masculin et au féminin.
+use: a friend of mine : un de mes amis.
+gram: Pluriel : friends. Make friends : se faire des amis.
+ex: She's my best friend. = C'est ma meilleure amie.
+col: best friend = meilleur ami
+col: make friends = se faire des amis
+
+# family | noun
+fr: famille
+def: a group of people who are related to each other
+exp: Les parents, les enfants et les proches.
+use: Souvent avec un possessif : my family.
+gram: Pluriel : families. En anglais britannique, le verbe peut être au pluriel : My family are here.
+ex: My family lives in Lyon. = Ma famille vit à Lyon.
+col: a big family = une grande famille
+
+# house | noun
+fr: maison
+def: a building where people live
+exp: Le bâtiment. Le foyer, le « chez soi », se dit « home ».
+use: in the house, at my house.
+gram: Pluriel : houses.
+ex: They bought a house near the sea. = Ils ont acheté une maison près de la mer.
+col: move house = déménager
+
+# home | noun
+fr: maison ; foyer ; chez-soi
+def: the place where you live
+exp: L'endroit où l'on vit, avec une idée affective.
+use: at home : à la maison. Go home et come home s'emploient sans « to ».
+err: On dit « at home », pas « at the home ».
+ex: I'm staying at home tonight. = Je reste à la maison ce soir.
+col: at home = à la maison
+col: leave home = quitter la maison
+
+# work | noun
+fr: travail
+def: the job you do, or the place where you do it
+exp: L'activité professionnelle, l'effort, ou le lieu de travail.
+use: at work : au travail. Go to work, sans « the ».
+gram: Indénombrable : some work, et non « a work ». Pour un emploi : a job.
+ex: I finish work at five. = Je finis le travail à dix-sept heures.
+col: go to work = aller au travail
+col: hard work = un travail difficile, des efforts
+
+# job | noun
+fr: emploi ; travail
+def: the work you do regularly to earn money
+exp: Un poste précis, qu'on peut compter, contrairement à « work ».
+use: a job as + a + métier : a job as a cook.
+gram: Pluriel : jobs.
+ex: He is looking for a job. = Il cherche un emploi.
+col: a part-time job = un emploi à temps partiel
+col: Good job! = bon travail !
+
+# water | noun
+fr: eau
+def: the clear liquid that falls as rain and that we drink
+exp: L'eau, au robinet, en bouteille ou dans la mer.
+use: some water, a glass of water.
+gram: Indénombrable : pas de « a water », sauf en commandant (a bottle of water est plus sûr).
+ex: Could I have a glass of water, please? = Pourrais-je avoir un verre d'eau, s'il vous plaît ?
+col: a bottle of water = une bouteille d'eau
+col: tap water = eau du robinet
+
+# food | noun
+fr: nourriture ; cuisine
+def: things that people or animals eat
+exp: Tout ce qui se mange, ou la cuisine d'un pays.
+use: some food, Italian food.
+gram: Indénombrable le plus souvent.
+ex: I love Thai food. = J'adore la cuisine thaïlandaise.
+col: fast food = restauration rapide
+col: healthy food = nourriture saine
+
+# money | noun
+fr: argent
+def: the coins and notes that you use to buy things
+exp: L'argent qui sert à payer. Le métal se dit « silver ».
+use: some money, a lot of money.
+gram: Indénombrable : how much money, et non « how many moneys ».
+err: Le verbe est au singulier : The money is on the table.
+ex: I don't have enough money. = Je n'ai pas assez d'argent.
+col: save money = économiser
+col: spend money = dépenser de l'argent
+col: earn money = gagner de l'argent
+
+# car | noun
+fr: voiture
+def: a road vehicle with four wheels and an engine
+exp: Un véhicule pour quelques personnes.
+use: by car : en voiture, sans article.
+gram: Pluriel : cars.
+ex: We went there by car. = Nous y sommes allés en voiture.
+col: drive a car = conduire une voiture
+col: car park = parking
+
+# school | noun
+fr: école
+def: a place where children go to learn
+exp: Du primaire au lycée. Aux États-Unis, le mot peut aussi désigner l'université.
+use: at school, go to school : sans « the » quand on y va comme élève.
+gram: Pluriel : schools.
+ex: The children are at school. = Les enfants sont à l'école.
+col: go to school = aller à l'école
+col: primary school = école primaire
+
+# beach | noun
+fr: plage
+def: an area of sand or small stones next to the sea
+exp: Le bord de mer où l'on se baigne et se repose.
+use: on the beach : sur la plage ; go to the beach.
+gram: Pluriel : beaches.
+err: Le son est long, /iː/. Avec un « i » court, on entend une insulte.
+ex: Let's go to the beach! = Allons à la plage !
+col: on the beach = sur la plage
+
+# name | noun
+fr: nom
+def: the word that a person or thing is called by
+exp: Le nom d'une personne ou d'une chose. First name : prénom. Surname ou last name : nom de famille.
+use: My name is + nom.
+gram: Pluriel : names.
+ex: What's your name? = Comment t'appelles-tu ?
+col: first name = prénom
+col: last name = nom de famille
+
+# country | noun
+fr: pays
+def: an area of land that has its own government
+exp: Un État, comme la France ou l'Australie.
+use: in + pays, sans article le plus souvent : in France.
+gram: Pluriel : countries.
+ex: Which countries have you visited? = Quels pays as-tu visités ?
+col: a foreign country = un pays étranger
+--
+fr: campagne
+def: land that is outside towns and cities
+exp: Avec « the », le mot désigne la campagne, par opposition à la ville.
+use: in the country.
+ex: They live in the country. = Ils vivent à la campagne.
+col: in the country = à la campagne
+
+# city | noun
+fr: ville ; grande ville
+def: a large town
+exp: Une ville importante. Une petite ville se dit « town ».
+use: in the city, the city centre.
+gram: Pluriel : cities.
+ex: Sydney is the largest city in Australia. = Sydney est la plus grande ville d'Australie.
+col: city centre = centre-ville
+
+# thing | noun
+fr: chose
+def: an object, an idea or an action that you do not name exactly
+exp: Mot passe-partout, comme « chose » ou « truc ».
+use: a thing, things to do.
+gram: Pluriel : things.
+ex: I have a lot of things to do. = J'ai beaucoup de choses à faire.
+col: the first thing = la première chose
+col: the same thing = la même chose
+
+# way | noun
+fr: façon ; manière
+def: how you do something
+exp: La manière de faire une chose.
+use: the way to + verbe, a way of + verbe en -ing.
+ex: This is the best way to learn. = C'est la meilleure façon d'apprendre.
+col: in this way = de cette façon
+--
+fr: chemin ; direction
+def: the road or path you take to get somewhere
+exp: L'itinéraire pour aller quelque part.
+use: the way to + lieu.
+ex: Can you tell me the way to the station? = Pouvez-vous m'indiquer le chemin de la gare ?
+col: on the way = en chemin
+col: lose your way = se perdre
+
+# question | noun
+fr: question
+def: a sentence that asks for information
+exp: Même mot et même sens qu'en français, avec une prononciation différente.
+use: ask a question ; a question about + sujet.
+gram: Pluriel : questions.
+err: On dit « ask a question », pas « make a question ».
+ex: Does anyone have a question? = Est-ce que quelqu'un a une question ?
+col: answer a question = répondre à une question

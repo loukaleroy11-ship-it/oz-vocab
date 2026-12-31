@@ -1,0 +1,153 @@
+# get up | verb | phrasal | A1
+fr: se lever
+def: to get out of bed, or to stand up
+exp: Se mettre debout, surtout le matin en sortant du lit.
+use: Sans complément : I get up at seven.
+gram: Passé : got up. Ne se sépare pas dans ce sens.
+err: « Wake up » veut dire se réveiller, « get up » se lever.
+ex: I get up at six every day. = Je me lève à six heures tous les jours.
+col: get up early = se lever tôt
+
+# wake up | verb | phrasal | A1
+fr: se réveiller ; réveiller
+def: to stop sleeping, or to make someone stop sleeping
+exp: Passer du sommeil à l'éveil, ou réveiller quelqu'un.
+use: wake up seul, ou wake + personne + up.
+gram: Passé : woke up. Séparable ; avec un pronom, la séparation est obligatoire : wake me up.
+err: On dit « wake me up », pas « wake up me ».
+ex: Can you wake me up at eight? = Peux-tu me réveiller à huit heures ?
+col: wake up late = se réveiller tard
+
+# look for | verb | phrasal | A1
+fr: chercher
+def: to try to find someone or something
+exp: L'action de chercher. Quand on trouve, on emploie « find ».
+use: look for + nom ou pronom.
+gram: Inséparable : look for it, et non « look it for ».
+ex: I'm looking for my glasses. = Je cherche mes lunettes.
+col: look for a job = chercher un travail
+
+# turn off | verb | phrasal | A2
+fr: éteindre ; couper
+def: to stop a machine, a light or water
+exp: Arrêter un appareil, une lumière ou un robinet.
+use: turn off + nom, ou turn + nom + off.
+gram: Séparable ; avec un pronom, la séparation est obligatoire : turn it off.
+err: On ne dit pas « close the light ».
+ex: Turn off the lights before you leave. = Éteins les lumières avant de partir.
+col: turn off the tap = fermer le robinet
+ant: turn on = allumer
+
+# grow up | verb | phrasal | A2
+fr: grandir
+def: to change from a child to an adult
+exp: Devenir adulte, ou passer son enfance quelque part.
+use: grow up + in + lieu.
+gram: Passé : grew up. Participe passé : grown up. Sans complément.
+err: Pour élever un enfant, on dit « bring up » ou « raise ».
+ex: I grew up in a small village. = J'ai grandi dans un petit village.
+col: grow up together = grandir ensemble
+
+# find out | verb | phrasal | B1
+fr: découvrir ; se renseigner
+def: to get information about something
+exp: Obtenir une information qu'on n'avait pas.
+use: find out + nom, find out + about + sujet, find out + why ou how.
+gram: Passé : found out.
+err: Pour un objet perdu, on emploie « find » seul.
+ex: I found out that he was married. = J'ai découvert qu'il était marié.
+col: find out the truth = découvrir la vérité
+
+# give up | verb | phrasal | B1
+fr: abandonner ; arrêter
+def: to stop trying, or to stop doing something you do often
+exp: Renoncer à un effort, ou arrêter une habitude.
+use: give up seul, give up + nom, ou give up + verbe en -ing.
+gram: Passé : gave up. Séparable avec un nom ou un pronom : give it up.
+err: On dit « give up smoking », pas « give up to smoke ».
+ex: Don't give up! = N'abandonne pas !
+col: give up smoking = arrêter de fumer
+
+# look forward to | verb | phrasal | B1
+fr: avoir hâte de ; attendre avec impatience
+def: to feel happy about something that is going to happen
+exp: Exprime le plaisir d'attendre un événement. Très courant à la fin d'un e-mail.
+use: look forward to + nom ou verbe en -ing.
+gram: Ici, « to » est une préposition : le verbe qui suit prend -ing.
+err: On dit « I look forward to meeting you », pas « to meet you ».
+ex: I'm looking forward to the holidays. = J'ai hâte d'être en vacances.
+col: look forward to hearing from you = dans l'attente de votre réponse
+
+# of course | other | expression | A1
+fr: bien sûr
+def: used to say yes, or to show that something is clear or not surprising
+exp: Réponse positive et polie, ou évidence.
+use: Seul comme réponse, ou en début de phrase.
+err: S'écrit en deux mots. Le contraire est « of course not ».
+ex: Can I sit here? Of course! = Je peux m'asseoir ici ? Bien sûr !
+col: of course not = bien sûr que non
+
+# How are you? | other | expression | A1
+fr: Comment vas-tu ? ; Comment allez-vous ?
+def: used to ask about someone's health, or simply to be friendly
+exp: Salutation de politesse. On attend en général une réponse courte.
+use: Après « hello ». Réponse habituelle : I'm fine, thanks. And you?
+err: Ne confonds pas avec « How old are you? », qui demande l'âge.
+ex: Hi Emma, how are you? = Salut Emma, comment vas-tu ?
+col: I'm fine, thanks = ça va bien, merci
+
+# See you later! | other | expression | A1
+register: informal
+fr: À plus tard !
+def: used to say goodbye to someone you will see again
+exp: Façon amicale de dire au revoir, même sans rendez-vous précis.
+use: En fin de conversation. On peut remplacer « later » : See you tomorrow!
+ex: I have to go. See you later! = Je dois y aller. À plus tard !
+col: see you soon = à bientôt
+col: see you tomorrow = à demain
+
+# by the way | other | expression | B1
+fr: au fait ; à propos
+def: used to add a new subject to a conversation
+exp: Change de sujet ou ajoute une information en passant.
+use: En début de phrase, suivi d'une virgule. BTW dans les messages.
+ex: By the way, did you call your mother? = Au fait, as-tu appelé ta mère ?
+col: oh, by the way = ah, au fait
+
+# it depends | other | expression | A2
+fr: ça dépend
+def: used when the answer is not always the same
+exp: Réponse prudente quand plusieurs réponses sont possibles.
+use: Seul, ou suivi de « on » + nom.
+err: On dit « It depends on the weather », pas « of the weather ».
+ex: It depends on the weather. = Ça dépend du temps.
+col: it depends on = ça dépend de
+
+# never mind | other | expression | B1
+register: informal
+fr: ce n'est pas grave ; laisse tomber
+def: used to tell someone not to worry, or that something is not important
+exp: Rassure, ou met fin à une demande devenue inutile.
+use: Seul, en réponse.
+ex: Never mind, we'll take the next bus. = Ce n'est pas grave, on prendra le prochain bus.
+col: never mind that = oublie ça
+
+# no worries | other | expression | A2
+register: informal
+region: en-AU, en-GB
+fr: pas de souci ; de rien
+def: used to say that something is not a problem, or to answer thank you
+exp: Très courant en Australie, pour répondre à un merci ou à une excuse.
+use: Seul, en réponse. Dans un cadre formel, on préfère « You're welcome ».
+ex: Thanks for your help! No worries. = Merci pour ton aide ! Pas de souci.
+col: no worries, mate = pas de souci, mon ami
+syn: no problem = pas de problème
+
+# as soon as possible | other | expression | B1
+fr: dès que possible
+def: at the earliest possible time
+exp: Exprime l'urgence. Souvent abrégé en « ASAP » dans les e-mails.
+use: En fin de phrase.
+err: Seul, l'ordre « Do it ASAP » peut sembler sec : ajoute « please ».
+ex: Please call me as soon as possible. = Merci de m'appeler dès que possible.
+col: as soon as = dès que
